@@ -1,4 +1,5 @@
-// What the browser tests share. Every file has a browser of its own, so that they can run at the same time
+// What the browser tests share. Every file has a browser of its own. They run one after the other, since a machine without a graphics card
+// draws the camp so slowly that several at once would run out of time
 import { after, before } from "node:test"
 import { chromium } from "playwright"
 import { serve } from "../../scripts/serve.mjs"

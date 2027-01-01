@@ -3,7 +3,8 @@ import assert from "node:assert/strict"
 import { describe, test } from "node:test"
 import { ALL, campOf, open, press, screens } from "./page.mjs"
 
-describe("The fire", { concurrency: 2 }, () => {
+// One at a time: what moves here needs frames, and a machine without a graphics card has few
+describe("The fire", { concurrency: 1 }, () => {
     test("Holding it lights up the sky", async () => {
         const { page, problems, close } = await open(screens.phone)
         const box = await page.locator(".flames").boundingBox()
@@ -12,15 +13,13 @@ describe("The fire", { concurrency: 2 }, () => {
         await page.waitForFunction(
             () => document.querySelector(".seat span").textContent === "This seat is yours",
             null,
-            {
-                timeout: 20_000,
-            },
+            { timeout: 45_000 },
         )
         await page.mouse.up()
         await page.waitForFunction(
             () => Number(getComputedStyle(document.querySelector(".scene")).getPropertyValue("--dawn")) > 0.9,
             null,
-            { timeout: 20_000 },
+            { timeout: 45_000 },
         )
         assert.deepEqual(problems, [])
         await close()
@@ -59,6 +58,8 @@ describe("The fire", { concurrency: 2 }, () => {
         await touch("pointerup")
         await page.waitForFunction(
             () => Number(getComputedStyle(document.querySelector(".scene")).getPropertyValue("--fuel")) > 0.05,
+            null,
+            { timeout: 45_000 },
         )
         await close()
     })

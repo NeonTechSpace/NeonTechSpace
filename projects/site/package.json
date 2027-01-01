@@ -13,7 +13,7 @@
         "share": "node scripts/share.mjs",
         "still": "node scripts/still.mjs",
         "test": "node --test tests/*.test.mjs",
-        "test:browser": "node --test tests/browser/*.test.mjs",
+        "test:browser": "node --test --test-concurrency=1 tests/browser/*.test.mjs",
         "check": "pnpm run build && pnpm run test"
     },
     "dependencies": {
