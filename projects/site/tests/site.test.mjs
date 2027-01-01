@@ -23,7 +23,8 @@ test("Search engines find one title, one description and the site's one address"
         description.length >= 70 && description.length <= 165,
         `The description has ${description.length} characters`,
     )
-    assert.doesNotMatch(home, /<meta name="robots"/)
+    assert.match(home, /<meta name="robots" content="max-image-preview:large"/)
+    assert.doesNotMatch(home, /noindex/)
     assert.match(lost, /<meta name="robots" content="noindex/)
 })
 

@@ -49,7 +49,7 @@ The originals are in [art-source](/projects/site/art-source/), and the site only
 | `pnpm run scene`                   | The packs of the camp, from `art-source/scene`, and their list. It takes a minute                                      |
 | `pnpm run build && pnpm run still` | The camp at rest, which shows first and where there is no script. Build again afterwards                               |
 | `pnpm run icons`                   | The icons for browser tabs and home screens, from the logo                                                             |
-| `pnpm run build && pnpm run share` | The picture that link previews show, taken from the opening itself                                                     |
+| `pnpm run build && pnpm run share` | The picture that link previews show, and `art-source/github-social.jpg` for the repository's settings on GitHub        |
 
 The campfire, the robot, the conductor and the objects come from Fluxerly.js and NeonFlux. The conductor's living face in [conductor-face.js](/projects/site/src/scripts/conductor-face.js) is NeonFlux's, with other colors for its sparks and an idle look toward the fire
 

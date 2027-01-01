@@ -6,7 +6,7 @@ export const cafeUrl = "https://git.cafe/neontechspace"
 export const sponsorUrl = "https://github.com/sponsors/Neonsy"
 
 export const shareImage = {
-    url: new URL("/og-image.png", siteUrl).href,
+    url: new URL("/og-image.jpg", siteUrl).href,
     width: 1200,
     height: 630,
     alt: "NeonTechSpace. A campfire by a lake at night, with the conductor of Fluxerly.js and the robot of NeonFlux sitting at it",
