@@ -1,0 +1,16 @@
+---
+// The conductor of Fluxerly.js. The picture is him at rest, and src/scripts/conductor-face.js gives him his living face.
+// The night and the fire lie on him as in the painting.
+// `watch` is where he looks when nobody moves, from -1 to 1 to the right and down
+import { conductor as passes } from "../scene.json"
+
+const { watch } = Astro.props
+---
+
+<span class="conductor" data-conductor data-watch={watch}>
+    <span class="fx-conductor" data-fx-conductor>
+        <img class="fx-art" src="/art/conductor/mascot.webp" width="584" height="838" alt="" draggable="false" data-fx-mascot />
+        {passes.map(({ name, place, opacity }) => <img class={`fx-shade fx-${name}`} {...{ [/blaze|dance/.test(name) ? "data-late" : "src"]: `/art/conductor/${name}.avif` }} alt="" draggable="false" style={`${place};--most:${opacity}`} />)}
+        <span class="fx-face" style="left:7.449%;top:41.885%;width:84.932%;height:48.628%" data-fx-face></span>
+    </span>
+</span>

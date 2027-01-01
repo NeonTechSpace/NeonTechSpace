@@ -1,0 +1,16 @@
+packages:
+    - site
+
+overrides:
+    # Miniflare pins ws below the fixes for several ways to exhaust it
+    "miniflare>ws": 8.23.4
+    # SVGO and css-select still require 7, which has no patched selector parser
+    "css-what@7.0.0": 8.1.0
+    # css-select still requires 3, which has no fix for slow handling of deeply nested documents
+    "domutils@3.2.2": 4.1.2
+
+allowBuilds:
+    esbuild@0.27.0: true
+    esbuild@0.28.2: true
+    # Wrangler's local runtime, which `pnpm run preview` uses
+    workerd@1.20261216.1: true

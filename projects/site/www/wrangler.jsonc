@@ -1,0 +1,15 @@
+{
+    "$schema": "../node_modules/wrangler/config-schema.json",
+    // Sends www.neontechspace.com to the site's one address. A worker of its own, so the site itself stays plain files
+    "name": "neontechspace-www",
+    "main": "worker.js",
+    "compatibility_date": "2026-12-01",
+    "workers_dev": false,
+    "preview_urls": false,
+    "routes": [
+        {
+            "pattern": "www.neontechspace.com",
+            "custom_domain": true,
+        },
+    ],
+}

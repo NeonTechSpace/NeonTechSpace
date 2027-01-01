@@ -1,0 +1,28 @@
+---
+import toys from "../toys.json"
+import "../styles/toys.css"
+
+const { of } = Astro.props
+const { ratio, parts } = toys[of]
+const hinged = of === "door" || of === "gavel"
+const luminous = ["cursor", "lines", "signal", "pulse"]
+---
+
+<span class="toy" data-toy={of} aria-hidden="true" style={`--ratio:${ratio};aspect-ratio:${ratio}`}>
+    <span class="toy-body" style={hinged ? `--paint:url("${parts[0].src}")` : undefined}>
+        {
+            parts.map(({ part, src, width, height, left, top, wide, high, aroundX, aroundY, action }) => (
+                <span
+                    class={`toy-part toy-${part}`}
+                    data-action={action}
+                    style={`left:${left}%;top:${top}%;width:${wide}%;height:${high}%;transform-origin:${aroundX}% ${aroundY}%`}
+                >
+                    <img class="toy-paint" {src} {width} {height} alt="" draggable="false" loading="lazy" fetchpriority="low" decoding="async" />
+                    {luminous.includes(action) && (
+                        <img class="toy-lit" {src} {width} {height} alt="" draggable="false" loading="lazy" fetchpriority="low" decoding="async" />
+                    )}
+                </span>
+            ))
+        }
+    </span>
+</span>

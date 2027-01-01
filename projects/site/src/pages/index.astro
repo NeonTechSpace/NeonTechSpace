@@ -1,0 +1,52 @@
+---
+// One place: the fire by the lake, and on the ground below it who is behind this, the projects and how to join in.
+// The words are in content/, one Markdown file each
+import { getCollection, getEntry, render } from "astro:content"
+import Camp from "../components/Camp.astro"
+import Foot from "../components/Foot.astro"
+import Ledge from "../components/Ledge.astro"
+import Project from "../components/Project.astro"
+import Page from "../layouts/Page.astro"
+import camp from "../packs/camp.pack?url"
+import robot from "../packs/robot.avif?url"
+import { graphOf } from "../seo.js"
+
+const projects = (await getCollection("projects")).sort((a, b) => a.data.order - b.data.order)
+const [opening, seat, join] = await Promise.all(["opening", "seat", "join"].map((id) => getEntry("words", id)))
+const [Opening, Seat, Join] = (await Promise.all([opening, seat, join].map(render))).map(({ Content }) => Content)
+const { title, description } = opening.data
+const [first, ...others] = join.data.links
+---
+
+<Page title={`${title} · Open-source projects by Neonsy`} {description} graph={graphOf({ description, projects })}>
+    {/* What the first look needs starts to load with the page, before any script has been read */}
+    <link slot="head" rel="preload" href={robot} as="image" type="image/avif" />
+    <link slot="head" rel="preload" href={camp} as="fetch" crossorigin="anonymous" />
+    <a class="skip-link" href="#seat">Skip the camp</a>
+    <main>
+        <Camp {title} {projects}>
+            <Opening />
+        </Camp>
+        <section class="hello" id="seat">
+            <h2>{seat.data.title}</h2>
+            <div><Seat /></div>
+        </section>
+        <Ledge class="projects">
+            {projects.map((project) => <Project {project} />)}
+        </Ledge>
+        <Ledge class="join" id="join" flip>
+            <h2>{join.data.title}</h2>
+            <div>
+                <Join />
+                <div class="ways">
+                    <a class="main warm" href={first.href}>{first.name}</a>
+                    {others.map(({ name, href }) => <a class="quiet" {href}>{name}</a>)}
+                </div>
+            </div>
+        </Ledge>
+    </main>
+    <Foot />
+    <script>
+        import "../scripts/camp.js"
+    </script>
+</Page>

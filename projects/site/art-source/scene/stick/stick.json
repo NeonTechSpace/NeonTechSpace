@@ -1,0 +1,50 @@
+[
+ {
+  "file": "stick-with-marshmallows.webp",
+  "name": "Stick with marshmallows",
+  "x": 2037,
+  "y": 1077,
+  "w": 427,
+  "h": 170,
+  "blend": "normal",
+  "opacity": 1.0,
+  "g": [
+   0,
+   0,
+   525
+  ],
+  "role": "figure"
+ },
+ {
+  "file": "low-stick.webp",
+  "name": "Firelight on the stick",
+  "x": 2037,
+  "y": 1078,
+  "w": 426,
+  "h": 169,
+  "blend": "normal",
+  "opacity": 0.62,
+  "g": [
+   0,
+   0,
+   525
+  ],
+  "role": "figure"
+ },
+ {
+  "file": "big-stick.webp",
+  "name": "Big firelight on the stick",
+  "x": 2037,
+  "y": 1077,
+  "w": 427,
+  "h": 170,
+  "blend": "normal",
+  "opacity": 0.95,
+  "g": [
+   0,
+   0,
+   525
+  ],
+  "role": "firelight-big"
+ }
+]

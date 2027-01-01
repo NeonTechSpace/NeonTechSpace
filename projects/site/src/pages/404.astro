@@ -1,0 +1,22 @@
+---
+import { getEntry, render } from "astro:content"
+import art from "../art.json"
+import Figure from "../components/Figure.astro"
+import Page from "../layouts/Page.astro"
+
+const lost = await getEntry("words", "lost")
+const { Content } = await render(lost)
+---
+
+<Page title={`${lost.data.title} · NeonTechSpace`} description={lost.data.title} noindex>
+    <main class="lost">
+        <a class="campfire" href="/" style={`aspect-ratio:${art.campfire.ratio}`} aria-label="Back to camp">
+            <Figure of="campfire" only={["ground"]} />
+            <span class="flames"><Figure of="campfire" only={["flame-outer", "flame-middle", "flame-inner"]} /></span>
+            <Figure of="campfire" only={["logs", "stones-front"]} />
+        </a>
+        <h1>{lost.data.title}</h1>
+        <Content />
+        <a class="main warm" href="/">Back to camp</a>
+    </main>
+</Page>

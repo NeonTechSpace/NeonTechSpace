@@ -1,0 +1,117 @@
+---
+import art from "../art.json"
+import { robot as most } from "../scene.json"
+import "../styles/toys.css"
+
+import blaze from "../packs/robot-blaze.avif?url"
+import dance from "../packs/robot-dance.avif?url"
+import key from "../packs/key.avif?url"
+import sheet from "../packs/robot.avif?url"
+
+// The front and side of the marshmallows use the same picture. As one turns edge-on, we see the other
+const { stick } = art
+// All parts lie on one sheet, and the light of the large fire on two more of the same kind
+const paint = (name, light) => {
+    const { left, top, wide, high, size, place } = art.robot.parts.find(({ part }) => part === name)
+    return {
+        class: `robot-part robot-${name} ${light ? `robot-${light}` : "robot-own"}`,
+        style: `left:${left}%;top:${top}%;width:${wide}%;height:${high}%;background-size:${size};background-position:${place}`,
+    }
+}
+const turning = art.robot.key
+---
+
+<span class="robot" data-robot aria-hidden="true" style={`aspect-ratio:${art.robot.ratio};--most:${most};--sheet:url(${sheet});--blaze-sheet:url(${blaze});--dance-sheet:url(${dance});--key:url(${key})`}>
+    <span class="robot-joint" data-joint="hop">
+        <i {...paint("left-foot")}></i>
+        <i {...paint("left-foot", "blaze")}></i>
+        <i {...paint("left-foot", "dance")}></i>
+        <i {...paint("left-leg")} data-joint="leftLeg"></i>
+        <i {...paint("left-leg", "blaze")} data-joint="leftLeg"></i>
+        <i {...paint("left-leg", "dance")} data-joint="leftLeg"></i>
+        <i {...paint("right-foot")}></i>
+        <i {...paint("right-foot", "blaze")}></i>
+        <i {...paint("right-foot", "dance")}></i>
+        <i {...paint("right-leg")} data-joint="rightLeg"></i>
+        <i {...paint("right-leg", "blaze")} data-joint="rightLeg"></i>
+        <i {...paint("right-leg", "dance")} data-joint="rightLeg"></i>
+        <span class="robot-joint" data-joint="hips">
+            <span class="robot-joint" data-joint="chest">
+                <span class="robot-joint" data-joint="reach">
+                    <i {...paint("left-shoulder")}></i>
+                    <i {...paint("left-shoulder", "blaze")}></i>
+                    <i {...paint("left-shoulder", "dance")}></i>
+                    <span class="robot-joint" data-joint="elbow">
+                        <span class="robot-joint" data-joint="grip">
+                            <img class="robot-stick" data-joint="stick" src="/art/robot/stick.avif" {...stick} alt="" draggable="false" />
+                            <img class="robot-stick robot-blaze" data-joint="stick" data-late="/art/robot/stick-blaze.avif" {...stick} alt="" draggable="false" />
+                            <img class="robot-stick robot-side" data-joint="side" src="/art/robot/stick.avif" {...stick} alt="" draggable="false" />
+                            <i {...paint("left-claw")}></i>
+                            <i {...paint("left-claw", "blaze")}></i>
+                            <i {...paint("left-claw", "dance")}></i>
+                        </span>
+                        <i {...paint("left-forearm")}></i>
+                        <i {...paint("left-forearm", "blaze")}></i>
+                        <i {...paint("left-forearm", "dance")}></i>
+                    </span>
+                </span>
+                <i {...paint("body")}></i>
+                <i {...paint("body", "blaze")}></i>
+                <i {...paint("body", "dance")}></i>
+                <i {...paint("medallion")}></i>
+                <i {...paint("medallion", "blaze")}></i>
+                <i {...paint("medallion", "dance")}></i>
+                <i {...paint("chest-shade")}></i>
+                <i {...paint("chest-shade", "blaze")}></i>
+                <i {...paint("chest-shade", "dance")}></i>
+                <span class="robot-joint" data-joint="neck">
+                    <i {...paint("neck")}></i>
+                    <i {...paint("neck", "blaze")}></i>
+                    <i {...paint("neck", "dance")}></i>
+                    <span class="robot-joint" data-joint="head">
+                        <i {...paint("head")}></i>
+                        <i {...paint("head", "blaze")}></i>
+                        <i {...paint("head", "dance")}></i>
+                        <i {...paint("face")}></i>
+                        <i {...paint("face", "blaze")}></i>
+                        <i {...paint("face", "dance")}></i>
+                        <i {...paint("screen")}></i>
+                        <i {...paint("screen", "blaze")}></i>
+                        <i {...paint("screen", "dance")}></i>
+                        <i {...paint("left-eye")} data-joint="leftEye"></i>
+                        <i {...paint("left-eye", "blaze")} data-joint="leftEye"></i>
+                        <i {...paint("left-eye", "dance")} data-joint="leftEye"></i>
+                        <i {...paint("right-eye")} data-joint="rightEye"></i>
+                        <i {...paint("right-eye", "blaze")} data-joint="rightEye"></i>
+                        <i {...paint("right-eye", "dance")} data-joint="rightEye"></i>
+                        <span class="robot-joint" data-joint="mast">
+                            <i {...paint("antenna")}></i>
+                            <i {...paint("antenna", "blaze")}></i>
+                            <i {...paint("antenna", "dance")}></i>
+                            <i {...paint("antenna-star")} data-joint="star"></i>
+                            <i {...paint("antenna-star", "blaze")} data-joint="star"></i>
+                            <i {...paint("antenna-star", "dance")} data-joint="star"></i>
+                        </span>
+                        <i {...paint("axle")}></i>
+                        <i {...paint("axle", "blaze")}></i>
+                        <i {...paint("axle", "dance")}></i>
+                        <i class="robot-key" data-key={`${turning.columns} ${turning.rows}`} style={`left:${turning.left}%;top:${turning.top}%;width:${turning.wide}%;height:${turning.high}%;background-size:${turning.columns * 100}% ${turning.rows * 100}%`}></i>
+                    </span>
+                </span>
+                <span class="robot-joint" data-joint="balance">
+                    <i {...paint("right-shoulder")}></i>
+                    <i {...paint("right-shoulder", "blaze")}></i>
+                    <i {...paint("right-shoulder", "dance")}></i>
+                    <span class="robot-joint" data-joint="wave">
+                        <i {...paint("right-claw")} data-joint="wrist"></i>
+                        <i {...paint("right-claw", "blaze")} data-joint="wrist"></i>
+                        <i {...paint("right-claw", "dance")} data-joint="wrist"></i>
+                        <i {...paint("right-forearm")}></i>
+                        <i {...paint("right-forearm", "blaze")}></i>
+                        <i {...paint("right-forearm", "dance")}></i>
+                    </span>
+                </span>
+            </span>
+        </span>
+    </span>
+</span>

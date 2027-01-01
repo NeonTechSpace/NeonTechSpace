@@ -1,0 +1,3067 @@
+{
+ "fireHeat": "heat runs 0 to 3: +0.62 per piece at landing plus a short kick, falls with exp(-t/16s) while wood burns, exp(-t/5s) after. flames: scaleX 1+.13*heat, scaleY 1+heat*(.20+.035*n) from their foot, n = 0 outer, 1 middle, 2 inner. role firelight-big: opacity = opacity*min(1,(heat/2.3)^.8), invisible at heat 0. role firelight-dance: same, times 0..1 from .5+.5*(.55*sin(t/310)+.35*sin(t/137+2)+.25*sin(t/71)), t in ms, so the shadows on the figures jump with the flame. role firelight: opacity*(.90+.10*min(heat,1.5)) plus flicker",
+ "woodReturns": "new pieces are tossed in from outside the picture on the right, 0.30 s apart, bottom row first (1 to 4, 5 to 7, 8), each 0.62 s, from X+1150 Z-240, arc 150, turning 250 degrees, small hop on landing. They never fade in",
+ "movement": "One camera offset (k sideways, u up/down) for everything, same frame, one easing. Every picture has g=[A,B,C] in artboard pixels: shift = A*x + B*y + C, x' = x + k*shift, y' = y + u*shift. With transform-origin at the artboard's 0,0 that is matrix(1+k*A, u*A, k*B, 1+u*B, k*C, u*C). Reference uses k up to 0.075 and u up to 0.0175. Never move a solid thing with the ground's g, its height would lean",
+ "artboard": [
+  3840,
+  2160
+ ],
+ "horizonY": 1050,
+ "camera": {
+  "eye": 543,
+  "lens": 1900,
+  "middleX": 1920,
+  "project": "s = 1900/z, x = 1920 + X*s, y = 1050 + (543 - Y)*s, size on screen = s"
+ },
+ "hole": {
+  "middle": [
+   1912,
+   672
+  ],
+  "diskWidth": 1930,
+  "ballRadius": 230
+ },
+ "fire": {
+  "flamesMiddle": [
+   1911,
+   1360
+  ],
+  "flamesFoot": [
+   1912,
+   1496
+  ],
+  "groundMiddle": [
+   1911,
+   1525
+  ]
+ },
+ "throw": {
+  "from_": [
+   [
+    339.9860664220586,
+    20.240000000000002,
+    1526.3579741822916
+   ],
+   [
+    365.3286888073529,
+    20.240000000000002,
+    1488.7859913940972
+   ],
+   [
+    390.6713111926471,
+    20.240000000000002,
+    1451.2140086059028
+   ],
+   [
+    416.0139335779414,
+    20.240000000000002,
+    1413.6420258177084
+   ],
+   [
+    352.65737761470575,
+    58.52,
+    1507.5719827881944
+   ],
+   [
+    378.0,
+    58.52,
+    1470.0
+   ],
+   [
+    403.34262238529425,
+    58.52,
+    1432.4280172118056
+   ],
+   [
+    378.0,
+    96.80000000000001,
+    1470.0
+   ]
+  ],
+  "to": [
+   [
+    6,
+    112,
+    2120,
+    -13
+   ],
+   [
+    -62,
+    86,
+    2104,
+    17
+   ],
+   [
+    58,
+    90,
+    2100,
+    -24
+   ],
+   [
+    -8,
+    132,
+    2112,
+    8
+   ]
+  ],
+  "seconds": 0.8,
+  "holdFirst": 0.14,
+  "arc": 165,
+  "spin": "one turn backwards at constant speed, ends at the 4th number in degrees",
+  "note": "the piece keeps its look from stack to fire, goes behind the front stones once it has passed the ring edge, its shadow in the stack fades with the count",
+  "log": {
+   "file": "fire/feed-log.webp",
+   "burnt": "fire/feed-log-burnt.webp",
+   "middle": [
+    220,
+    73
+   ]
+  }
+ },
+ "woodButton": {
+  "box": [
+   2250,
+   1568,
+   353,
+   246
+  ],
+  "label": "Put a piece of wood on the fire",
+  "note": "no visible text, the stack is the button"
+ },
+ "texts": [
+  {
+   "id": "title",
+   "text": "NeonTechSpace",
+   "g": [
+    0,
+    0,
+    0
+   ],
+   "middle": [
+    1920,
+    186
+   ],
+   "align": "center",
+   "size": 204,
+   "weight": 700,
+   "color": "#f6f1ff"
+  },
+  {
+   "id": "line",
+   "text": "Open-source projects by Neonsy, and a place to build them together",
+   "g": [
+    0,
+    0,
+    0
+   ],
+   "middle": [
+    1920,
+    328
+   ],
+   "align": "center",
+   "size": 61,
+   "weight": 500,
+   "color": "#f6f1ff"
+  },
+  {
+   "id": "fluxerly",
+   "text": "Fluxerly.js / Build a bot",
+   "g": [
+    0,
+    0,
+    665
+   ],
+   "middle": [
+    1060,
+    1715
+   ],
+   "align": "center",
+   "size": 96,
+   "weight": 700,
+   "color": "#f6f1ff"
+  },
+  {
+   "id": "neonflux",
+   "text": "NeonFlux / Run a bot",
+   "g": [
+    0,
+    0,
+    665
+   ],
+   "middle": [
+    2888,
+    1715
+   ],
+   "align": "center",
+   "size": 96,
+   "weight": 700,
+   "color": "#f6f1ff"
+  },
+  {
+   "id": "seat",
+   "text": "I saved you a seat",
+   "g": [
+    0,
+    0,
+    1002
+   ],
+   "middle": [
+    1747,
+    2052
+   ],
+   "align": "center",
+   "size": 67,
+   "weight": 600,
+   "color": "#ffe6bd"
+  }
+ ],
+ "layers": [
+  {
+   "order": 1,
+   "file": "wide/01-night-sky.webp",
+   "name": "Night sky",
+   "contains": [
+    "Night sky"
+   ],
+   "x": -180,
+   "y": -60,
+   "w": 4200,
+   "h": 1140,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.0,
+   "role": "sky"
+  },
+  {
+   "order": 2,
+   "file": "wide/02-nebula-in-cut-paper.webp",
+   "name": "Nebula in cut paper",
+   "contains": [
+    "Nebula in cut paper"
+   ],
+   "x": -180,
+   "y": -60,
+   "w": 4200,
+   "h": 1038,
+   "blend": "screen",
+   "opacity": 0.62,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.01
+  },
+  {
+   "order": 3,
+   "file": "wide/03-stars-far.webp",
+   "name": "Stars, far",
+   "contains": [
+    "Stars, far"
+   ],
+   "x": -173,
+   "y": -59,
+   "w": 4188,
+   "h": 1031,
+   "blend": "normal",
+   "opacity": 0.85,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.01
+  },
+  {
+   "order": 4,
+   "file": "wide/04-stars-near.webp",
+   "name": "Stars, near",
+   "contains": [
+    "Stars, near",
+    "Evening light on the horizon"
+   ],
+   "x": -180,
+   "y": -60,
+   "w": 4200,
+   "h": 1130,
+   "blend": "screen",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.03
+  },
+  {
+   "order": 5,
+   "file": "wide/05-air-round-the-planet.webp",
+   "name": "Air round the planet",
+   "contains": [
+    "Air round the planet"
+   ],
+   "x": -180,
+   "y": -60,
+   "w": 3674,
+   "h": 2280,
+   "blend": "screen",
+   "opacity": 0.4,
+   "g": [
+    0.0,
+    0.0,
+    26.0
+   ],
+   "kind": "sky",
+   "depth": 0.05
+  },
+  {
+   "order": 6,
+   "file": "wide/06-ringed-planet.webp",
+   "name": "Ringed planet",
+   "contains": [
+    "Ringed planet"
+   ],
+   "x": -180,
+   "y": 534,
+   "w": 1367,
+   "h": 696,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    26.0
+   ],
+   "kind": "sky",
+   "depth": 0.05
+  },
+  {
+   "order": 7,
+   "file": "wide/07-night-side-of-the-planet.webp",
+   "name": "Night side of the planet",
+   "contains": [
+    "Night side of the planet"
+   ],
+   "x": -180,
+   "y": 535,
+   "w": 1072,
+   "h": 694,
+   "blend": "multiply",
+   "opacity": 0.62,
+   "g": [
+    0.0,
+    0.0,
+    26.0
+   ],
+   "kind": "sky",
+   "depth": 0.05
+  },
+  {
+   "order": 8,
+   "file": "wide/08-light-of-the-hole-on-the-planet.webp",
+   "name": "Light of the hole on the planet",
+   "contains": [
+    "Light of the hole on the planet",
+    "Haze in front of the planet"
+   ],
+   "x": -180,
+   "y": 527,
+   "w": 4200,
+   "h": 748,
+   "blend": "screen",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    26.0
+   ],
+   "kind": "sky",
+   "depth": 0.05
+  },
+  {
+   "order": 9,
+   "file": "wide/09-violet-air-round-the-hole.webp",
+   "name": "Violet air round the hole",
+   "contains": [
+    "Violet air round the hole",
+    "Gold light of the rim"
+   ],
+   "x": -180,
+   "y": -60,
+   "w": 4200,
+   "h": 2280,
+   "blend": "screen",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.03
+  },
+  {
+   "order": 10,
+   "file": "wide/10-disk-half-behind-the-hole.webp",
+   "name": "Disk, half behind the hole",
+   "contains": [
+    "Disk, half behind the hole"
+   ],
+   "x": 956,
+   "y": 374,
+   "w": 1909,
+   "h": 484,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.03,
+   "role": "hole"
+  },
+  {
+   "order": 11,
+   "file": "wide/11-ball-of-the-hole-with-its-gold-rim.webp",
+   "name": "Ball of the hole with its gold rim",
+   "contains": [
+    "Ball of the hole with its gold rim"
+   ],
+   "x": 1684,
+   "y": 436,
+   "w": 455,
+   "h": 450,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.03,
+   "role": "hole"
+  },
+  {
+   "order": 12,
+   "file": "wide/12-disk-half-in-front.webp",
+   "name": "Disk, half in front",
+   "contains": [
+    "Disk, half in front"
+   ],
+   "x": 957,
+   "y": 487,
+   "w": 1910,
+   "h": 485,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.03,
+   "role": "hole"
+  },
+  {
+   "order": 13,
+   "file": "wide/13-cyan-light-of-the-disk.webp",
+   "name": "Cyan light of the disk",
+   "contains": [
+    "Cyan light of the disk",
+    "Haze over the ends of the disk",
+    "Shine of the moon"
+   ],
+   "x": -180,
+   "y": -60,
+   "w": 4200,
+   "h": 2185,
+   "blend": "screen",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.03
+  },
+  {
+   "order": 14,
+   "file": "wide/14-gem-moon.webp",
+   "name": "Gem moon",
+   "contains": [
+    "Gem moon"
+   ],
+   "x": 3219,
+   "y": 319,
+   "w": 224,
+   "h": 252,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.02
+  },
+  {
+   "order": 15,
+   "file": "wide/15-night-side-of-the-moon.webp",
+   "name": "Night side of the moon",
+   "contains": [
+    "Night side of the moon"
+   ],
+   "x": 3220,
+   "y": 320,
+   "w": 223,
+   "h": 251,
+   "blend": "multiply",
+   "opacity": 0.45,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.02
+  },
+  {
+   "order": 16,
+   "file": "wide/16-light-of-the-hole-on-the-moon.webp",
+   "name": "Light of the hole on the moon",
+   "contains": [
+    "Light of the hole on the moon",
+    "Thin cloud across the moon"
+   ],
+   "x": -180,
+   "y": 321,
+   "w": 4200,
+   "h": 384,
+   "blend": "screen",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.02
+  },
+  {
+   "order": 17,
+   "file": "wide/17-wide-light-on-the-horizon.webp",
+   "name": "Wide light on the horizon",
+   "contains": [
+    "Wide light on the horizon"
+   ],
+   "x": -180,
+   "y": 339,
+   "w": 4200,
+   "h": 1423,
+   "blend": "screen",
+   "opacity": 0.42,
+   "g": [
+    0.0,
+    0.0,
+    41.6
+   ],
+   "kind": "sky",
+   "depth": 0.08
+  },
+  {
+   "order": 18,
+   "file": "wide/18-mist-on-the-horizon.webp",
+   "name": "Mist on the horizon",
+   "contains": [
+    "Mist on the horizon"
+   ],
+   "x": -180,
+   "y": 888,
+   "w": 4200,
+   "h": 248,
+   "blend": "screen",
+   "opacity": 0.62,
+   "g": [
+    0.0,
+    0.0,
+    52.0
+   ],
+   "kind": "sky",
+   "depth": 0.1
+  },
+  {
+   "order": 19,
+   "file": "wide/19-wave-far-and-rose.webp",
+   "name": "Wave, far and rose",
+   "contains": [
+    "Wave, far and rose"
+   ],
+   "x": -180,
+   "y": 1036,
+   "w": 4200,
+   "h": 195,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane",
+   "role": "wave",
+   "repeatX": 901,
+   "depth": 0.14
+  },
+  {
+   "order": 20,
+   "file": "wide/20-wave-middle-and-cyan.webp",
+   "name": "Wave, middle and cyan",
+   "contains": [
+    "Wave, middle and cyan"
+   ],
+   "x": -180,
+   "y": 1090,
+   "w": 4200,
+   "h": 296,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane",
+   "role": "wave",
+   "repeatX": 1352,
+   "depth": 0.2
+  },
+  {
+   "order": 21,
+   "file": "wide/21-wave-near-and-blue.webp",
+   "name": "Wave, near and blue",
+   "contains": [
+    "Wave, near and blue"
+   ],
+   "x": -180,
+   "y": 1164,
+   "w": 4200,
+   "h": 414,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane",
+   "role": "wave",
+   "repeatX": 1884,
+   "depth": 0.28
+  },
+  {
+   "order": 22,
+   "file": "wide/22-mirror-of-the-sky-in-the-water.webp",
+   "name": "Mirror of the sky in the water",
+   "contains": [
+    "Mirror of the sky in the water",
+    "Column of light under the hole"
+   ],
+   "x": -180,
+   "y": 1036,
+   "w": 4200,
+   "h": 344,
+   "blend": "screen",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    14.0
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 23,
+   "file": "wide/23-ring-on-the-water.webp",
+   "name": "Ring on the water",
+   "contains": [
+    "Ring on the water"
+   ],
+   "x": 1171,
+   "y": 1067,
+   "w": 1476,
+   "h": 120,
+   "blend": "normal",
+   "opacity": 0.8,
+   "g": [
+    0.0,
+    0.0,
+    14.0
+   ],
+   "kind": "solid",
+   "role": "water-ring"
+  },
+  {
+   "order": 24,
+   "file": "wide/24-big-firelight-on-the-lake.webp",
+   "name": "Big firelight on the lake",
+   "contains": [
+    "Big firelight on the lake"
+   ],
+   "x": -110,
+   "y": 1036,
+   "w": 3998,
+   "h": 344,
+   "blend": "screen",
+   "opacity": 0.8,
+   "g": [
+    0.0,
+    0.0,
+    60.0
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 25,
+   "file": "wide/25-glints-of-the-hole.webp",
+   "name": "Glints of the hole",
+   "contains": [
+    "Glints of the hole",
+    "Glints of the planet",
+    "Mist on the water"
+   ],
+   "x": -180,
+   "y": 986,
+   "w": 4200,
+   "h": 394,
+   "blend": "screen",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane"
+  },
+  {
+   "order": 26,
+   "file": "wide/26-ground.webp",
+   "name": "Ground",
+   "contains": [
+    "Ground",
+    "Dug pit with ash",
+    "Night over the outer ground",
+    "Cyan light of the sky on the shore"
+   ],
+   "x": -180,
+   "y": 1189,
+   "w": 4200,
+   "h": 1031,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane"
+  },
+  {
+   "order": 27,
+   "file": "wide/27-pool-of-firelight.webp",
+   "name": "Pool of firelight",
+   "contains": [
+    "Pool of firelight"
+   ],
+   "x": -83,
+   "y": 1319,
+   "w": 4070,
+   "h": 901,
+   "blend": "screen",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane",
+   "role": "firelight"
+  },
+  {
+   "order": 28,
+   "file": "wide/28-shadows-on-the-ground.webp",
+   "name": "Shadows on the ground",
+   "contains": [
+    "Shadows on the ground"
+   ],
+   "x": 22,
+   "y": 1427,
+   "w": 3823,
+   "h": 793,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane"
+  },
+  {
+   "order": 29,
+   "file": "wide/29-big-firelight-on-the-ground.webp",
+   "name": "Big firelight on the ground",
+   "contains": [
+    "Big firelight on the ground"
+   ],
+   "x": -180,
+   "y": 1258,
+   "w": 4200,
+   "h": 962,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane",
+   "role": "firelight-big"
+  },
+  {
+   "order": 30,
+   "file": "wide/30-breath-of-mist-over-the-grass.webp",
+   "name": "Breath of mist over the grass",
+   "contains": [
+    "Breath of mist over the grass"
+   ],
+   "x": -180,
+   "y": 1195,
+   "w": 4200,
+   "h": 269,
+   "blend": "screen",
+   "opacity": 0.3,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane"
+  },
+  {
+   "order": 31,
+   "file": "wide/31-reeds-behind-in-the-haze.webp",
+   "name": "Reeds behind, in the haze",
+   "contains": [
+    "Reeds behind, in the haze",
+    "Reeds on the left",
+    "Night side of reeds on the left",
+    "Firelight on reeds on the left"
+   ],
+   "x": -180,
+   "y": 322,
+   "w": 1030,
+   "h": 1146,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    340.0
+   ],
+   "kind": "stand",
+   "footY": 1390
+  },
+  {
+   "order": 32,
+   "file": "wide/32-big-firelight-on-reeds-on-the-left.webp",
+   "name": "Big firelight on reeds on the left",
+   "contains": [
+    "Big firelight on reeds on the left"
+   ],
+   "x": -180,
+   "y": 322,
+   "w": 1030,
+   "h": 1146,
+   "blend": "normal",
+   "opacity": 0.9,
+   "g": [
+    0.0,
+    0.0,
+    340.0
+   ],
+   "kind": "stand",
+   "footY": 1390,
+   "role": "firelight-big"
+  },
+  {
+   "order": 33,
+   "file": "wide/33-stones-on-the-left.webp",
+   "name": "Stones on the left",
+   "contains": [
+    "Stones on the left",
+    "Night side of stones on the left",
+    "Firelight on stones on the left"
+   ],
+   "x": 48,
+   "y": 1087,
+   "w": 1122,
+   "h": 472,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    450.0
+   ],
+   "kind": "stand",
+   "footY": 1500
+  },
+  {
+   "order": 34,
+   "file": "wide/34-big-firelight-on-stones-on-the-left.webp",
+   "name": "Big firelight on stones on the left",
+   "contains": [
+    "Big firelight on stones on the left"
+   ],
+   "x": 50,
+   "y": 1087,
+   "w": 1120,
+   "h": 472,
+   "blend": "normal",
+   "opacity": 0.9,
+   "g": [
+    0.0,
+    0.0,
+    450.0
+   ],
+   "kind": "stand",
+   "footY": 1500,
+   "role": "firelight-big"
+  },
+  {
+   "order": 35,
+   "file": "wide/35-reeds-behind-in-the-haze.webp",
+   "name": "Reeds behind, in the haze",
+   "contains": [
+    "Reeds behind, in the haze",
+    "Reeds on the right",
+    "Night side of reeds on the right",
+    "Firelight on reeds on the right"
+   ],
+   "x": 2925,
+   "y": 513,
+   "w": 1095,
+   "h": 943,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    330.0
+   ],
+   "kind": "stand",
+   "footY": 1380
+  },
+  {
+   "order": 36,
+   "file": "wide/36-big-firelight-on-reeds-on-the-right.webp",
+   "name": "Big firelight on reeds on the right",
+   "contains": [
+    "Big firelight on reeds on the right"
+   ],
+   "x": 3066,
+   "y": 513,
+   "w": 954,
+   "h": 943,
+   "blend": "normal",
+   "opacity": 0.9,
+   "g": [
+    0.0,
+    0.0,
+    330.0
+   ],
+   "kind": "stand",
+   "footY": 1380,
+   "role": "firelight-big"
+  },
+  {
+   "order": 37,
+   "file": "wide/37-stones-on-the-right.webp",
+   "name": "Stones on the right",
+   "contains": [
+    "Stones on the right",
+    "Night side of stones on the right",
+    "Firelight on stones on the right"
+   ],
+   "x": 2770,
+   "y": 1047,
+   "w": 1050,
+   "h": 532,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    450.0
+   ],
+   "kind": "stand",
+   "footY": 1500
+  },
+  {
+   "order": 38,
+   "file": "wide/38-big-firelight-on-stones-on-the-right.webp",
+   "name": "Big firelight on stones on the right",
+   "contains": [
+    "Big firelight on stones on the right"
+   ],
+   "x": 2770,
+   "y": 1047,
+   "w": 1049,
+   "h": 532,
+   "blend": "normal",
+   "opacity": 0.9,
+   "g": [
+    0.0,
+    0.0,
+    450.0
+   ],
+   "kind": "stand",
+   "footY": 1500,
+   "role": "firelight-big"
+  },
+  {
+   "order": 39,
+   "file": "wide/39-big-firelight-in-the-air.webp",
+   "name": "Big firelight in the air",
+   "contains": [
+    "Big firelight in the air"
+   ],
+   "x": -180,
+   "y": -60,
+   "w": 4200,
+   "h": 2280,
+   "blend": "screen",
+   "opacity": 0.6,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525,
+   "role": "firelight-big"
+  },
+  {
+   "order": 40,
+   "file": "wide/40-stones-behind-the-fire.webp",
+   "name": "Stones behind the fire",
+   "contains": [
+    "Stones behind the fire"
+   ],
+   "x": 1579,
+   "y": 1406,
+   "w": 682,
+   "h": 135,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    435.56697
+   ],
+   "kind": "plane"
+  },
+  {
+   "order": 41,
+   "file": "wide/41-big-firelight-on-the-stones-behind.webp",
+   "name": "Big firelight on the stones behind",
+   "contains": [
+    "Big firelight on the stones behind"
+   ],
+   "x": 1579,
+   "y": 1406,
+   "w": 682,
+   "h": 135,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    435.56697
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 42,
+   "file": "wide/42-outer-flame.webp",
+   "name": "Outer flame",
+   "contains": [
+    "Outer flame",
+    "Deeper colour in the outer flame"
+   ],
+   "x": 1726,
+   "y": 1045,
+   "w": 357,
+   "h": 463,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525,
+   "role": "flame-1"
+  },
+  {
+   "order": 43,
+   "file": "wide/43-middle-flame.webp",
+   "name": "Middle flame",
+   "contains": [
+    "Middle flame",
+    "Deeper colour in the middle flame"
+   ],
+   "x": 1780,
+   "y": 1177,
+   "w": 251,
+   "h": 326,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525,
+   "role": "flame-2"
+  },
+  {
+   "order": 44,
+   "file": "wide/44-inner-flame.webp",
+   "name": "Inner flame",
+   "contains": [
+    "Inner flame",
+    "Deeper colour in the inner flame"
+   ],
+   "x": 1839,
+   "y": 1305,
+   "w": 133,
+   "h": 194,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525,
+   "role": "flame-3"
+  },
+  {
+   "order": 45,
+   "file": "wide/45-logs-press-into-the-ash.webp",
+   "name": "Logs press into the ash",
+   "contains": [
+    "Logs press into the ash"
+   ],
+   "x": 1677,
+   "y": 1497,
+   "w": 475,
+   "h": 96,
+   "blend": "multiply",
+   "opacity": 0.9,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525
+  },
+  {
+   "order": 46,
+   "file": "wide/46-logs.webp",
+   "name": "Logs",
+   "contains": [
+    "Logs",
+    "Soot on the logs"
+   ],
+   "x": 1703,
+   "y": 1394,
+   "w": 425,
+   "h": 159,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525
+  },
+  {
+   "order": 47,
+   "file": "wide/47-embers-light-the-logs-from-below.webp",
+   "name": "Embers light the logs from below",
+   "contains": [
+    "Embers light the logs from below"
+   ],
+   "x": 1703,
+   "y": 1448,
+   "w": 425,
+   "h": 105,
+   "blend": "screen",
+   "opacity": 0.75,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525,
+   "role": "firelight"
+  },
+  {
+   "order": 48,
+   "file": "wide/48-stones-in-front-of-the-fire-left.webp",
+   "name": "Stones in front of the fire, left",
+   "contains": [
+    "Stones in front of the fire, left"
+   ],
+   "x": 1547,
+   "y": 1461,
+   "w": 220,
+   "h": 151,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    502.05982
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 49,
+   "file": "wide/49-big-firelight-on-the-stones-left.webp",
+   "name": "Big firelight on the stones, left",
+   "contains": [
+    "Big firelight on the stones, left"
+   ],
+   "x": 1548,
+   "y": 1461,
+   "w": 219,
+   "h": 151,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    502.05982
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 50,
+   "file": "wide/50-stones-in-front-of-the-fire-right.webp",
+   "name": "Stones in front of the fire, right",
+   "contains": [
+    "Stones in front of the fire, right"
+   ],
+   "x": 2114,
+   "y": 1490,
+   "w": 160,
+   "h": 94,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    498.24477
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 51,
+   "file": "wide/51-big-firelight-on-the-stones-right.webp",
+   "name": "Big firelight on the stones, right",
+   "contains": [
+    "Big firelight on the stones, right"
+   ],
+   "x": 2114,
+   "y": 1490,
+   "w": 160,
+   "h": 94,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    498.24477
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 52,
+   "file": "wide/52-stones-in-front-of-the-fire-front.webp",
+   "name": "Stones in front of the fire, front",
+   "contains": [
+    "Stones in front of the fire, front"
+   ],
+   "x": 1701,
+   "y": 1510,
+   "w": 515,
+   "h": 128,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    -0.03842,
+    0.0,
+    614.83696
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 53,
+   "file": "wide/53-big-firelight-on-the-stones-front.webp",
+   "name": "Big firelight on the stones, front",
+   "contains": [
+    "Big firelight on the stones, front"
+   ],
+   "x": 1701,
+   "y": 1510,
+   "w": 514,
+   "h": 127,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    -0.03842,
+    0.0,
+    614.83696
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 54,
+   "file": "wide/54-moss-and-pebbles-at-the-ring.webp",
+   "name": "Moss and pebbles at the ring",
+   "contains": [
+    "Moss and pebbles at the ring"
+   ],
+   "x": 1462,
+   "y": 1485,
+   "w": 881,
+   "h": 174,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane"
+  },
+  {
+   "order": 55,
+   "file": "wide/55-plant-1.webp",
+   "name": "Plant 1",
+   "contains": [
+    "Plant 1"
+   ],
+   "x": 1558,
+   "y": 1471,
+   "w": 49,
+   "h": 41,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    456.1008
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 56,
+   "file": "wide/56-big-firelight-on-plant-1.webp",
+   "name": "Big firelight on plant 1",
+   "contains": [
+    "Big firelight on plant 1"
+   ],
+   "x": 1558,
+   "y": 1472,
+   "w": 49,
+   "h": 40,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    456.1008
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 57,
+   "file": "wide/57-plant-2.webp",
+   "name": "Plant 2",
+   "contains": [
+    "Plant 2"
+   ],
+   "x": 2241,
+   "y": 1475,
+   "w": 53,
+   "h": 47,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    466.41049
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 58,
+   "file": "wide/58-big-firelight-on-plant-2.webp",
+   "name": "Big firelight on plant 2",
+   "contains": [
+    "Big firelight on plant 2"
+   ],
+   "x": 2241,
+   "y": 1475,
+   "w": 53,
+   "h": 47,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    466.41049
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 59,
+   "file": "wide/59-plant-3.webp",
+   "name": "Plant 3",
+   "contains": [
+    "Plant 3"
+   ],
+   "x": 1512,
+   "y": 1497,
+   "w": 68,
+   "h": 56,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    496.96532
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 60,
+   "file": "wide/60-big-firelight-on-plant-3.webp",
+   "name": "Big firelight on plant 3",
+   "contains": [
+    "Big firelight on plant 3"
+   ],
+   "x": 1513,
+   "y": 1497,
+   "w": 67,
+   "h": 56,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    496.96532
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 61,
+   "file": "wide/61-plant-4.webp",
+   "name": "Plant 4",
+   "contains": [
+    "Plant 4"
+   ],
+   "x": 2245,
+   "y": 1508,
+   "w": 74,
+   "h": 58,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    510.23739
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 62,
+   "file": "wide/62-big-firelight-on-plant-4.webp",
+   "name": "Big firelight on plant 4",
+   "contains": [
+    "Big firelight on plant 4"
+   ],
+   "x": 2245,
+   "y": 1509,
+   "w": 74,
+   "h": 57,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    510.23739
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 63,
+   "file": "wide/63-plant-5.webp",
+   "name": "Plant 5",
+   "contains": [
+    "Plant 5"
+   ],
+   "x": 2141,
+   "y": 1563,
+   "w": 51,
+   "h": 42,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    548.7766
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 64,
+   "file": "wide/64-big-firelight-on-plant-5.webp",
+   "name": "Big firelight on plant 5",
+   "contains": [
+    "Big firelight on plant 5"
+   ],
+   "x": 2141,
+   "y": 1563,
+   "w": 51,
+   "h": 41,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    548.7766
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 65,
+   "file": "wide/65-hot-core.webp",
+   "name": "Hot core",
+   "contains": [
+    "Hot core"
+   ],
+   "x": 1674,
+   "y": 1115,
+   "w": 475,
+   "h": 451,
+   "blend": "screen",
+   "opacity": 0.2,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525,
+   "role": "firelight"
+  },
+  {
+   "order": 66,
+   "file": "wide/66-halo-of-the-fire.webp",
+   "name": "Halo of the fire",
+   "contains": [
+    "Halo of the fire"
+   ],
+   "x": 706,
+   "y": 192,
+   "w": 2411,
+   "h": 2028,
+   "blend": "screen",
+   "opacity": 0.4,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525,
+   "role": "firelight"
+  },
+  {
+   "order": 67,
+   "file": "wide/67-smoke.webp",
+   "name": "Smoke",
+   "contains": [
+    "Smoke"
+   ],
+   "x": 1789,
+   "y": -60,
+   "w": 469,
+   "h": 1257,
+   "blend": "screen",
+   "opacity": 0.34,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525,
+   "role": "air"
+  },
+  {
+   "order": 68,
+   "file": "wide/68-embers-far.webp",
+   "name": "Embers, far",
+   "contains": [
+    "Embers, far"
+   ],
+   "x": 1259,
+   "y": 36,
+   "w": 2028,
+   "h": 1283,
+   "blend": "screen",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525,
+   "role": "air"
+  },
+  {
+   "order": 69,
+   "file": "wide/69-embers-near.webp",
+   "name": "Embers, near",
+   "contains": [
+    "Embers, near"
+   ],
+   "x": 1368,
+   "y": 14,
+   "w": 1827,
+   "h": 1228,
+   "blend": "screen",
+   "opacity": 0.9,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525,
+   "role": "air"
+  },
+  {
+   "order": 70,
+   "file": "wide/70-wide-glow-in-the-air.webp",
+   "name": "Wide glow in the air",
+   "contains": [
+    "Wide glow in the air"
+   ],
+   "x": -180,
+   "y": -60,
+   "w": 4200,
+   "h": 2280,
+   "blend": "screen",
+   "opacity": 0.17,
+   "g": [
+    0.0,
+    0.0,
+    475.0
+   ],
+   "kind": "stand",
+   "footY": 1525,
+   "role": "firelight"
+  },
+  {
+   "order": 71,
+   "file": "wide/71-conductor-head-and-room-behind-the-glass.webp",
+   "name": "Conductor, head and room behind the glass",
+   "contains": [
+    "Conductor, head and room behind the glass"
+   ],
+   "x": 854,
+   "y": 1026,
+   "w": 599,
+   "h": 527,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    543.0
+   ],
+   "kind": "stand",
+   "footY": 1593
+  },
+  {
+   "order": 72,
+   "file": "wide/72-conductor-face-in-front-of-the-room.webp",
+   "name": "Conductor, face in front of the room",
+   "contains": [
+    "Conductor, face in front of the room"
+   ],
+   "x": 934,
+   "y": 1126,
+   "w": 429,
+   "h": 244,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    543.0
+   ],
+   "kind": "stand",
+   "footY": 1593,
+   "role": "face"
+  },
+  {
+   "order": 73,
+   "file": "wide/73-conductor-front-glass-cap-and-bow.webp",
+   "name": "Conductor, front glass, cap and bow",
+   "contains": [
+    "Conductor, front glass, cap and bow"
+   ],
+   "x": 862,
+   "y": 726,
+   "w": 584,
+   "h": 864,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    543.0
+   ],
+   "kind": "stand",
+   "footY": 1593
+  },
+  {
+   "order": 74,
+   "file": "wide/74-night-side-of-conductor.webp",
+   "name": "Night side of conductor",
+   "contains": [
+    "Night side of conductor"
+   ],
+   "x": 853,
+   "y": 726,
+   "w": 571,
+   "h": 864,
+   "blend": "multiply",
+   "opacity": 0.6,
+   "g": [
+    0.0,
+    0.0,
+    543.0
+   ],
+   "kind": "stand",
+   "footY": 1593,
+   "role": "figure"
+  },
+  {
+   "order": 75,
+   "file": "wide/75-firelight-on-conductor.webp",
+   "name": "Firelight on conductor",
+   "contains": [
+    "Firelight on conductor"
+   ],
+   "x": 854,
+   "y": 726,
+   "w": 600,
+   "h": 864,
+   "blend": "normal",
+   "opacity": 0.62,
+   "g": [
+    0.0,
+    0.0,
+    543.0
+   ],
+   "kind": "stand",
+   "footY": 1593,
+   "role": "figure"
+  },
+  {
+   "order": 76,
+   "file": "wide/76-big-firelight-on-conductor.webp",
+   "name": "Big firelight on conductor",
+   "contains": [
+    "Big firelight on conductor"
+   ],
+   "x": 854,
+   "y": 725,
+   "w": 600,
+   "h": 865,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    543.0
+   ],
+   "kind": "stand",
+   "footY": 1593,
+   "role": "firelight-big"
+  },
+  {
+   "order": 77,
+   "file": "wide/77-big-firelight-on-conductor-dancing.webp",
+   "name": "Big firelight on conductor, dancing",
+   "contains": [
+    "Big firelight on conductor, dancing"
+   ],
+   "x": 854,
+   "y": 725,
+   "w": 600,
+   "h": 865,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    543.0
+   ],
+   "kind": "stand",
+   "footY": 1593,
+   "role": "firelight-dance"
+  },
+  {
+   "order": 78,
+   "file": "wide/78-stick-with-marshmallows.webp",
+   "name": "Stick with marshmallows",
+   "contains": [
+    "Stick with marshmallows"
+   ],
+   "x": 2037,
+   "y": 1077,
+   "w": 427,
+   "h": 170,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    525.0
+   ],
+   "kind": "stand",
+   "footY": 1575,
+   "role": "figure"
+  },
+  {
+   "order": 79,
+   "file": "wide/79-robot.webp",
+   "name": "Robot",
+   "contains": [
+    "Robot"
+   ],
+   "x": 2325,
+   "y": 761,
+   "w": 772,
+   "h": 848,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    525.0
+   ],
+   "kind": "stand",
+   "footY": 1575,
+   "role": "figure"
+  },
+  {
+   "order": 80,
+   "file": "wide/80-night-side-of-robot.webp",
+   "name": "Night side of robot",
+   "contains": [
+    "Night side of robot"
+   ],
+   "x": 2332,
+   "y": 764,
+   "w": 763,
+   "h": 841,
+   "blend": "multiply",
+   "opacity": 0.6,
+   "g": [
+    0.0,
+    0.0,
+    525.0
+   ],
+   "kind": "stand",
+   "footY": 1575,
+   "role": "figure"
+  },
+  {
+   "order": 81,
+   "file": "wide/81-firelight-on-robot.webp",
+   "name": "Firelight on robot",
+   "contains": [
+    "Firelight on robot"
+   ],
+   "x": 2325,
+   "y": 762,
+   "w": 772,
+   "h": 846,
+   "blend": "normal",
+   "opacity": 0.62,
+   "g": [
+    0.0,
+    0.0,
+    525.0
+   ],
+   "kind": "stand",
+   "footY": 1575,
+   "role": "figure"
+  },
+  {
+   "order": 82,
+   "file": "wide/82-big-firelight-on-robot.webp",
+   "name": "Big firelight on robot",
+   "contains": [
+    "Big firelight on robot"
+   ],
+   "x": 2325,
+   "y": 761,
+   "w": 772,
+   "h": 848,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    525.0
+   ],
+   "kind": "stand",
+   "footY": 1575,
+   "role": "firelight-big"
+  },
+  {
+   "order": 83,
+   "file": "wide/83-big-firelight-on-robot-dancing.webp",
+   "name": "Big firelight on robot, dancing",
+   "contains": [
+    "Big firelight on robot, dancing"
+   ],
+   "x": 2325,
+   "y": 761,
+   "w": 772,
+   "h": 848,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    525.0
+   ],
+   "kind": "stand",
+   "footY": 1575,
+   "role": "firelight-dance"
+  },
+  {
+   "order": 84,
+   "file": "wide/84-earth-at-the-feet-of-the-robot.webp",
+   "name": "Earth at the feet of the robot",
+   "contains": [
+    "Earth at the feet of the robot"
+   ],
+   "x": 2413,
+   "y": 1513,
+   "w": 537,
+   "h": 125,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    525.0
+   ],
+   "kind": "stand",
+   "footY": 1575,
+   "role": "figure"
+  },
+  {
+   "order": 85,
+   "file": "wide/85-crumbs-at-the-feet.webp",
+   "name": "Crumbs at the feet",
+   "contains": [
+    "Crumbs at the feet"
+   ],
+   "x": 841,
+   "y": 1559,
+   "w": 2056,
+   "h": 74,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane"
+  },
+  {
+   "order": 86,
+   "file": "wide/86-plant-11.webp",
+   "name": "Plant 11",
+   "contains": [
+    "Plant 11"
+   ],
+   "x": 866,
+   "y": 1517,
+   "w": 57,
+   "h": 55,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    516.0
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 87,
+   "file": "wide/87-plant-12.webp",
+   "name": "Plant 12",
+   "contains": [
+    "Plant 12"
+   ],
+   "x": 1416,
+   "y": 1540,
+   "w": 50,
+   "h": 41,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    525.0
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 88,
+   "file": "wide/88-plant-13.webp",
+   "name": "Plant 13",
+   "contains": [
+    "Plant 13"
+   ],
+   "x": 2372,
+   "y": 1533,
+   "w": 40,
+   "h": 38,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    516.0
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 89,
+   "file": "wide/89-plant-14.webp",
+   "name": "Plant 14",
+   "contains": [
+    "Plant 14"
+   ],
+   "x": 2806,
+   "y": 1567,
+   "w": 59,
+   "h": 47,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    558.0
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 90,
+   "file": "wide/90-bench-bark-side.webp",
+   "name": "Bench, bark side",
+   "contains": [
+    "Bench, bark side"
+   ],
+   "x": 1353,
+   "y": 1637,
+   "w": 863,
+   "h": 337,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.20738,
+    0.00923,
+    437.12599
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 91,
+   "file": "wide/91-big-firelight-on-the-bench-bark.webp",
+   "name": "Big firelight on the bench, bark",
+   "contains": [
+    "Big firelight on the bench, bark"
+   ],
+   "x": 1354,
+   "y": 1637,
+   "w": 861,
+   "h": 337,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.20738,
+    0.00923,
+    437.12599
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 92,
+   "file": "wide/92-bench-cut-end.webp",
+   "name": "Bench, cut end",
+   "contains": [
+    "Bench, cut end"
+   ],
+   "x": 2118,
+   "y": 1703,
+   "w": 87,
+   "h": 259,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    -1.33099,
+    -0.0,
+    3734.72793
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 93,
+   "file": "wide/93-big-firelight-on-the-bench-end.webp",
+   "name": "Big firelight on the bench, end",
+   "contains": [
+    "Big firelight on the bench, end"
+   ],
+   "x": 2118,
+   "y": 1703,
+   "w": 87,
+   "h": 259,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    -1.33099,
+    -0.0,
+    3734.72793
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 94,
+   "file": "wide/94-bench-seat.webp",
+   "name": "Bench, seat",
+   "contains": [
+    "Bench, seat"
+   ],
+   "x": 1382,
+   "y": 1593,
+   "w": 817,
+   "h": 176,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    -0.0,
+    1.25404,
+    -1316.74365
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 95,
+   "file": "wide/95-big-firelight-on-the-bench-top.webp",
+   "name": "Big firelight on the bench, top",
+   "contains": [
+    "Big firelight on the bench, top"
+   ],
+   "x": 1382,
+   "y": 1593,
+   "w": 816,
+   "h": 176,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    -0.0,
+    1.25404,
+    -1316.74365
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 96,
+   "file": "wide/96-mug-of-tea.webp",
+   "name": "Mug of tea",
+   "contains": [
+    "Mug of tea"
+   ],
+   "x": 1853,
+   "y": 1579,
+   "w": 134,
+   "h": 131,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    796.10196
+   ],
+   "kind": "plane"
+  },
+  {
+   "order": 97,
+   "file": "wide/97-big-firelight-on-the-mug.webp",
+   "name": "Big firelight on the mug",
+   "contains": [
+    "Big firelight on the mug"
+   ],
+   "x": 1853,
+   "y": 1579,
+   "w": 133,
+   "h": 131,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    796.10196
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 98,
+   "file": "wide/98-grass-and-pebbles-at-the-bench.webp",
+   "name": "Grass and pebbles at the bench",
+   "contains": [
+    "Grass and pebbles at the bench"
+   ],
+   "x": 1228,
+   "y": 1748,
+   "w": 1011,
+   "h": 309,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane"
+  },
+  {
+   "order": 99,
+   "file": "wide/99-plant-6.webp",
+   "name": "Plant 6",
+   "contains": [
+    "Plant 6"
+   ],
+   "x": 1365,
+   "y": 1696,
+   "w": 89,
+   "h": 72,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    711.0539
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 100,
+   "file": "wide/100-big-firelight-on-plant-6.webp",
+   "name": "Big firelight on plant 6",
+   "contains": [
+    "Big firelight on plant 6"
+   ],
+   "x": 1365,
+   "y": 1696,
+   "w": 89,
+   "h": 72,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    711.0539
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 101,
+   "file": "wide/101-plant-7.webp",
+   "name": "Plant 7",
+   "contains": [
+    "Plant 7"
+   ],
+   "x": 1439,
+   "y": 1790,
+   "w": 55,
+   "h": 43,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    777.57843
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 102,
+   "file": "wide/102-big-firelight-on-plant-7.webp",
+   "name": "Big firelight on plant 7",
+   "contains": [
+    "Big firelight on plant 7"
+   ],
+   "x": 1439,
+   "y": 1790,
+   "w": 55,
+   "h": 43,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    777.57843
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 103,
+   "file": "wide/103-plant-8.webp",
+   "name": "Plant 8",
+   "contains": [
+    "Plant 8"
+   ],
+   "x": 1453,
+   "y": 1805,
+   "w": 48,
+   "h": 39,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    788.37232
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 104,
+   "file": "wide/104-big-firelight-on-plant-8.webp",
+   "name": "Big firelight on plant 8",
+   "contains": [
+    "Big firelight on plant 8"
+   ],
+   "x": 1453,
+   "y": 1805,
+   "w": 48,
+   "h": 39,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    788.37232
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 105,
+   "file": "wide/105-plant-9.webp",
+   "name": "Plant 9",
+   "contains": [
+    "Plant 9"
+   ],
+   "x": 2034,
+   "y": 1908,
+   "w": 90,
+   "h": 68,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    918.9074
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 106,
+   "file": "wide/106-big-firelight-on-plant-9.webp",
+   "name": "Big firelight on plant 9",
+   "contains": [
+    "Big firelight on plant 9"
+   ],
+   "x": 2034,
+   "y": 1908,
+   "w": 90,
+   "h": 68,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    918.9074
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 107,
+   "file": "wide/107-plant-10.webp",
+   "name": "Plant 10",
+   "contains": [
+    "Plant 10"
+   ],
+   "x": 2151,
+   "y": 1899,
+   "w": 58,
+   "h": 61,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    903.43998
+   ],
+   "kind": "solid"
+  },
+  {
+   "order": 108,
+   "file": "wide/108-big-firelight-on-plant-10.webp",
+   "name": "Big firelight on plant 10",
+   "contains": [
+    "Big firelight on plant 10"
+   ],
+   "x": 2151,
+   "y": 1899,
+   "w": 57,
+   "h": 61,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    0.0,
+    0.0,
+    903.43998
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 109,
+   "file": "wide/109-steam-from-the-mug.webp",
+   "name": "Steam from the mug",
+   "contains": [
+    "Steam from the mug"
+   ],
+   "x": 1847,
+   "y": 1313,
+   "w": 105,
+   "h": 299,
+   "blend": "screen",
+   "opacity": 0.42,
+   "g": [
+    0.0,
+    0.0,
+    796.10196
+   ],
+   "kind": "plane",
+   "role": "air"
+  },
+  {
+   "order": 110,
+   "file": "wide/110-shadow-of-the-firewood-row-1.webp",
+   "name": "Shadow of the firewood, row 1",
+   "contains": [
+    "Shadow of the firewood, row 1"
+   ],
+   "x": 2246,
+   "y": 1676,
+   "w": 504,
+   "h": 232,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane",
+   "role": "firewood-shadow-row-1"
+  },
+  {
+   "order": 111,
+   "file": "wide/111-shadow-of-the-firewood-row-2.webp",
+   "name": "Shadow of the firewood, row 2",
+   "contains": [
+    "Shadow of the firewood, row 2"
+   ],
+   "x": 2331,
+   "y": 1722,
+   "w": 664,
+   "h": 295,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane",
+   "role": "firewood-shadow-row-2"
+  },
+  {
+   "order": 112,
+   "file": "wide/112-shadow-of-the-firewood-row-3.webp",
+   "name": "Shadow of the firewood, row 3",
+   "contains": [
+    "Shadow of the firewood, row 3"
+   ],
+   "x": 2484,
+   "y": 1796,
+   "w": 890,
+   "h": 364,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    1.0,
+    -1050.0
+   ],
+   "kind": "plane",
+   "role": "firewood-shadow-row-3"
+  },
+  {
+   "order": 113,
+   "file": "wide/113-firewood-1.webp",
+   "name": "Firewood 1",
+   "contains": [
+    "Firewood 1"
+   ],
+   "x": 2247,
+   "y": 1651,
+   "w": 197,
+   "h": 103,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    -0.28238,
+    0.0,
+    1337.60176
+   ],
+   "kind": "solid",
+   "role": "firewood-1"
+  },
+  {
+   "order": 114,
+   "file": "wide/114-big-firelight-on-firewood-1.webp",
+   "name": "Big firelight on firewood 1",
+   "contains": [
+    "Big firelight on firewood 1"
+   ],
+   "x": 2247,
+   "y": 1651,
+   "w": 197,
+   "h": 103,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    -0.28238,
+    0.0,
+    1337.60176
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 115,
+   "file": "wide/115-firewood-2.webp",
+   "name": "Firewood 2",
+   "contains": [
+    "Firewood 2"
+   ],
+   "x": 2280,
+   "y": 1667,
+   "w": 211,
+   "h": 108,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    -0.29481,
+    0.0,
+    1396.45793
+   ],
+   "kind": "solid",
+   "role": "firewood-2"
+  },
+  {
+   "order": 116,
+   "file": "wide/116-big-firelight-on-firewood-2.webp",
+   "name": "Big firelight on firewood 2",
+   "contains": [
+    "Big firelight on firewood 2"
+   ],
+   "x": 2280,
+   "y": 1667,
+   "w": 211,
+   "h": 108,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    -0.29481,
+    0.0,
+    1396.45793
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 117,
+   "file": "wide/117-firewood-3.webp",
+   "name": "Firewood 3",
+   "contains": [
+    "Firewood 3"
+   ],
+   "x": 2332,
+   "y": 1684,
+   "w": 210,
+   "h": 101,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    -0.30838,
+    0.0,
+    1460.73199
+   ],
+   "kind": "solid",
+   "role": "firewood-3"
+  },
+  {
+   "order": 118,
+   "file": "wide/118-big-firelight-on-firewood-3.webp",
+   "name": "Big firelight on firewood 3",
+   "contains": [
+    "Big firelight on firewood 3"
+   ],
+   "x": 2332,
+   "y": 1684,
+   "w": 210,
+   "h": 101,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    -0.30838,
+    0.0,
+    1460.73199
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 119,
+   "file": "wide/119-firewood-4.webp",
+   "name": "Firewood 4",
+   "contains": [
+    "Firewood 4"
+   ],
+   "x": 2367,
+   "y": 1702,
+   "w": 219,
+   "h": 103,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    -0.32325,
+    0.0,
+    1531.20813
+   ],
+   "kind": "solid",
+   "role": "firewood-4"
+  },
+  {
+   "order": 120,
+   "file": "wide/120-big-firelight-on-firewood-4.webp",
+   "name": "Big firelight on firewood 4",
+   "contains": [
+    "Big firelight on firewood 4"
+   ],
+   "x": 2367,
+   "y": 1702,
+   "w": 218,
+   "h": 103,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    -0.32325,
+    0.0,
+    1531.20813
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 121,
+   "file": "wide/121-firewood-5.webp",
+   "name": "Firewood 5",
+   "contains": [
+    "Firewood 5"
+   ],
+   "x": 2278,
+   "y": 1609,
+   "w": 181,
+   "h": 102,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    -0.28846,
+    0.0,
+    1366.39635
+   ],
+   "kind": "solid",
+   "role": "firewood-5"
+  },
+  {
+   "order": 122,
+   "file": "wide/122-big-firelight-on-firewood-5.webp",
+   "name": "Big firelight on firewood 5",
+   "contains": [
+    "Big firelight on firewood 5"
+   ],
+   "x": 2278,
+   "y": 1609,
+   "w": 181,
+   "h": 102,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    -0.28846,
+    0.0,
+    1366.39635
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 123,
+   "file": "wide/123-firewood-6.webp",
+   "name": "Firewood 6",
+   "contains": [
+    "Firewood 6"
+   ],
+   "x": 2310,
+   "y": 1624,
+   "w": 185,
+   "h": 109,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    -0.30144,
+    0.0,
+    1427.87202
+   ],
+   "kind": "solid",
+   "role": "firewood-6"
+  },
+  {
+   "order": 124,
+   "file": "wide/124-big-firelight-on-firewood-6.webp",
+   "name": "Big firelight on firewood 6",
+   "contains": [
+    "Big firelight on firewood 6"
+   ],
+   "x": 2310,
+   "y": 1624,
+   "w": 185,
+   "h": 109,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    -0.30144,
+    0.0,
+    1427.87202
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 125,
+   "file": "wide/125-firewood-7.webp",
+   "name": "Firewood 7",
+   "contains": [
+    "Firewood 7"
+   ],
+   "x": 2365,
+   "y": 1642,
+   "w": 187,
+   "h": 102,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    -0.31564,
+    0.0,
+    1495.14002
+   ],
+   "kind": "solid",
+   "role": "firewood-7"
+  },
+  {
+   "order": 126,
+   "file": "wide/126-big-firelight-on-firewood-7.webp",
+   "name": "Big firelight on firewood 7",
+   "contains": [
+    "Big firelight on firewood 7"
+   ],
+   "x": 2365,
+   "y": 1642,
+   "w": 187,
+   "h": 102,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    -0.31564,
+    0.0,
+    1495.14002
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 127,
+   "file": "wide/127-firewood-8.webp",
+   "name": "Firewood 8",
+   "contains": [
+    "Firewood 8"
+   ],
+   "x": 2320,
+   "y": 1580,
+   "w": 183,
+   "h": 94,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    -0.30144,
+    0.0,
+    1427.87202
+   ],
+   "kind": "solid",
+   "role": "firewood-8"
+  },
+  {
+   "order": 128,
+   "file": "wide/128-big-firelight-on-firewood-8.webp",
+   "name": "Big firelight on firewood 8",
+   "contains": [
+    "Big firelight on firewood 8"
+   ],
+   "x": 2320,
+   "y": 1580,
+   "w": 183,
+   "h": 94,
+   "blend": "normal",
+   "opacity": 0.95,
+   "g": [
+    -0.30144,
+    0.0,
+    1427.87202
+   ],
+   "kind": "solid",
+   "role": "firelight-big"
+  },
+  {
+   "order": 129,
+   "file": "wide/129-leaves-on-the-left.webp",
+   "name": "Leaves on the left",
+   "contains": [
+    "Leaves on the left"
+   ],
+   "x": -180,
+   "y": 1179,
+   "w": 838,
+   "h": 1041,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    1600.0
+   ],
+   "kind": "front",
+   "depth": 1.3
+  },
+  {
+   "order": 130,
+   "file": "wide/130-firelight-on-leaves-on-the-left.webp",
+   "name": "Firelight on leaves on the left",
+   "contains": [
+    "Firelight on leaves on the left"
+   ],
+   "x": -180,
+   "y": 1231,
+   "w": 833,
+   "h": 988,
+   "blend": "screen",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    1600.0
+   ],
+   "kind": "front",
+   "depth": 1.3
+  },
+  {
+   "order": 131,
+   "file": "wide/131-leaves-on-the-right.webp",
+   "name": "Leaves on the right",
+   "contains": [
+    "Leaves on the right"
+   ],
+   "x": 3202,
+   "y": 1309,
+   "w": 818,
+   "h": 911,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    1600.0
+   ],
+   "kind": "front",
+   "depth": 1.3
+  },
+  {
+   "order": 132,
+   "file": "wide/132-firelight-on-leaves-on-the-right.webp",
+   "name": "Firelight on leaves on the right",
+   "contains": [
+    "Firelight on leaves on the right"
+   ],
+   "x": 3212,
+   "y": 1348,
+   "w": 692,
+   "h": 865,
+   "blend": "screen",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    1600.0
+   ],
+   "kind": "front",
+   "depth": 1.3
+  },
+  {
+   "order": 133,
+   "file": "wide/133-bloom.webp",
+   "name": "Bloom",
+   "contains": [
+    "Bloom",
+    "Cool corners",
+    "Warm middle"
+   ],
+   "x": -180,
+   "y": -60,
+   "w": 4200,
+   "h": 2280,
+   "blend": "screen",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "kind": "grade"
+  },
+  {
+   "order": 134,
+   "file": "wide/134-darker-rim.webp",
+   "name": "Darker rim",
+   "contains": [
+    "Darker rim"
+   ],
+   "x": -180,
+   "y": -60,
+   "w": 4200,
+   "h": 2280,
+   "blend": "multiply",
+   "opacity": 0.66,
+   "g": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "kind": "grade"
+  }
+ ]
+}

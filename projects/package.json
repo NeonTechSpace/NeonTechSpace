@@ -1,0 +1,19 @@
+{
+    "name": "neontechspace-workspace",
+    "private": true,
+    "packageManager": "pnpm@12.23.0",
+    "scripts": {
+        "build": "pnpm --filter @neontechspace/site run build",
+        "check": "pnpm run format:check && pnpm --filter @neontechspace/site run check",
+        "dev": "pnpm --filter @neontechspace/site run dev",
+        "format": "prettier --write . ../docs ../.github ../AGENTS.md",
+        "format:check": "prettier --check . ../docs ../.github ../AGENTS.md"
+    },
+    "engines": {
+        "node": ">=26.13.0 <27"
+    },
+    "devDependencies": {
+        "prettier": "3.10.3",
+        "yaml": "2.9.1"
+    }
+}

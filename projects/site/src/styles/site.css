@@ -1,0 +1,195 @@
+@import "./camp.css";
+@import "./ground.css";
+
+@font-face {
+    font-family: "Outfit";
+    src: url("../fonts/outfit.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+}
+/* Takes the same room as Outfit until it arrives, with the measures Fluxerly.js uses */
+@font-face {
+    font-family: "Outfit Fallback";
+    font-weight: 100 599;
+    src: local("Arial"), local("Liberation Sans"), local("Helvetica Neue");
+    size-adjust: 99.4%;
+    ascent-override: 100.6%;
+    descent-override: 26.2%;
+    line-gap-override: 0%;
+}
+@font-face {
+    font-family: "Outfit Fallback";
+    font-weight: 600 900;
+    src: local("Arial Bold"), local("Liberation Sans Bold"), local("Helvetica Neue Bold"), local("Arial");
+    size-adjust: 94%;
+    ascent-override: 106.4%;
+    descent-override: 27.66%;
+    line-gap-override: 0%;
+}
+/* Holds only the letters of NeonFlux's name */
+@font-face {
+    font-family: "Bricolage Name";
+    src: url("../fonts/bricolage-name.woff2") format("woff2");
+    font-weight: 200 800;
+    font-display: swap;
+}
+
+:root {
+    color-scheme: dark;
+    --night: #070818;
+    --ink: #f1f3ff;
+    --soft: #c3c8e6;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --side: max(5.5vw, env(safe-area-inset-left), env(safe-area-inset-right), (100vw - max(1120px, 76vw)) / 2);
+    scrollbar-color: rgb(157 188 255 / 0.26) transparent;
+}
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+html {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+}
+html:not([data-still]) {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    background: var(--night);
+    color: var(--ink);
+    font:
+        400 clamp(1.0625rem, 0.96rem + 0.32vw, 2rem) / 1.45 "Outfit",
+        "Outfit Fallback",
+        system-ui,
+        sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: anywhere;
+}
+:focus-visible {
+    outline: 3px solid #8ef1f7;
+    outline-offset: 4px;
+    border-radius: 10px;
+}
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+.skip-link {
+    position: fixed;
+    top: 0;
+    transform: translateY(-110%);
+    left: 12px;
+    z-index: 5;
+    padding: 10px 18px;
+    border-radius: 12px;
+    background: #46e3ef;
+    color: #04051a;
+    font-weight: 600;
+}
+.skip-link:focus {
+    top: max(12px, env(safe-area-inset-top));
+    transform: none;
+}
+h2,
+h3 {
+    margin: 0;
+    font-weight: 650;
+    letter-spacing: -0.028em;
+    line-height: 1.08;
+    text-wrap: balance;
+}
+h2 {
+    font-size: clamp(1.8rem, 1.3rem + 2vw, 5rem);
+}
+p {
+    text-wrap: pretty;
+}
+
+/* ---------- names in the projects' own typefaces ---------- */
+.mark {
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+.mark.fluxerly span {
+    color: #46e3ef;
+}
+.mark.neonflux {
+    font-family: "Bricolage Name", "Outfit", "Outfit Fallback", sans-serif;
+    font-weight: 680;
+}
+.mark.neonflux span {
+    background: linear-gradient(90deg, #8ab0ff, #b98fff 55%, #ff86c6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* ---------- what can be pressed ---------- */
+.ways {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px clamp(14px, 4vw, 26px);
+}
+.main {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 0.6em clamp(14px, 4vw, 26px);
+    max-width: 100%;
+    text-align: center;
+    border-radius: 16px;
+    corner-shape: squircle;
+    background: color-mix(in srgb, rgb(var(--c)) 65%, white);
+    box-shadow: 0 4px 26px -8px rgb(var(--c) / 0.42);
+    color: #09091e;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 120ms ease;
+}
+.main.warm {
+    background: #ffc877;
+    box-shadow: none;
+    color: #2a1405;
+}
+.main:active {
+    transform: scale(0.98);
+}
+.quiet,
+.go {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    min-width: 44px;
+    color: var(--soft);
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: rgb(195 200 230 / 0.4);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 0.28em;
+}
+.go {
+    color: color-mix(in srgb, rgb(var(--c)) 55%, white);
+    text-decoration-color: rgb(var(--c) / 0.4);
+}
+@media (hover: hover) {
+    .main:hover {
+        background: color-mix(in srgb, rgb(var(--c)) 45%, white);
+    }
+    .main.warm:hover {
+        background: #ffd899;
+    }
+    .quiet:hover,
+    .go:hover {
+        color: #fff;
+        text-decoration-color: currentColor;
+    }
+}

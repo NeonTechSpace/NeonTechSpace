@@ -1,0 +1,209 @@
+.toy,
+.robot {
+    position: relative;
+    display: block;
+    isolation: isolate;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+.toy-body,
+.robot-joint {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+.toy {
+    container-type: size;
+}
+/* A row may cap the height on a tall toy. Fit all its layers to the same painting */
+.toy-body {
+    margin: auto;
+    width: min(100cqw, 100cqh * var(--ratio));
+    height: min(100cqh, 100cqw / var(--ratio));
+}
+.toy-paint,
+.toy-lit {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+.toy-lit {
+    opacity: 0;
+    filter: brightness(1.48) drop-shadow(0 0 3px #abffff);
+}
+.toy-part,
+.toy-paint,
+.toy-lit,
+.robot-part {
+    position: absolute;
+    display: block;
+    max-width: none;
+    max-height: none;
+    padding: 0;
+    border: 0;
+    pointer-events: none;
+    object-fit: contain;
+}
+.toy::before,
+.robot::before {
+    content: "";
+    position: absolute;
+    inset: -35%;
+    background: radial-gradient(closest-side, rgb(var(--c, 82 206 255) / 0.6), transparent);
+    opacity: var(--toy-light, 0);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.robot {
+    cursor: pointer;
+}
+/* The still painting includes reflected light where his eyes used to be. In motion, show
+   the original clean glass underneath there, and carry the light with the eyes */
+.robot[data-awake] .robot-screen.robot-own {
+    mask-image:
+        radial-gradient(ellipse 20% 39% at 24% 45%, transparent 64%, #000),
+        radial-gradient(ellipse 20% 39% at 72% 57%, transparent 66%, #000);
+    mask-composite: intersect;
+}
+.robot[data-awake] :is(.robot-left-eye, .robot-right-eye).robot-own {
+    filter: drop-shadow(0 0 calc(var(--unit, 0.4px) * 9) #58f9fc75);
+}
+.robot-side {
+    opacity: 0;
+}
+/* In its place in the painting, see art-source/scene/stick/stick.json */
+.robot-stick {
+    position: absolute;
+    left: -37.71%;
+    top: 37.2%;
+    width: 55.53%;
+    height: auto;
+    max-width: none;
+    pointer-events: none;
+    /* His hand */
+    transform-origin: 97% 90%;
+}
+.robot-own {
+    background-image: var(--sheet);
+}
+/* The big light of the fire on each of his parts, which moves with it. It loads once the camp is there, see src/scripts/camp.js */
+.lit .robot-part.robot-blaze {
+    background-image: var(--blaze-sheet);
+}
+.lit .robot-part.robot-dance {
+    background-image: var(--dance-sheet);
+}
+.robot-blaze {
+    opacity: calc(var(--blaze, 0) * var(--most));
+}
+.robot-dance {
+    opacity: calc(var(--dance, 0) * var(--most));
+}
+.robot[data-awake] .robot-stick {
+    filter: brightness(calc(1 - var(--toast) * 0.22)) sepia(calc(var(--toast) * 0.5))
+        saturate(calc(1 + var(--toast) * 0.6));
+}
+/* Every joint spans the whole painting. These are the bolts in the painting's own coordinates */
+.robot [data-joint="hop"] {
+    transform-origin: 50% 98%;
+}
+.robot-left-leg,
+.robot-right-leg {
+    transform-origin: 50% 77%;
+}
+.robot [data-joint="hips"] {
+    transform-origin: 49.8% 79%;
+}
+.robot [data-joint="chest"] {
+    transform-origin: 49% 77%;
+}
+.robot [data-joint="reach"] {
+    transform-origin: 29.7% 59%;
+}
+.robot [data-joint="elbow"] {
+    transform-origin: 28% 60%;
+}
+.robot [data-joint="grip"] {
+    transform-origin: 14.8% 55%;
+}
+.robot [data-joint="neck"] {
+    transform-origin: 50% 53%;
+}
+.robot [data-joint="head"] {
+    transform-origin: 49.8% 50%;
+}
+.robot [data-joint="mast"] {
+    transform-origin: 58% 17%;
+}
+.robot-antenna-star {
+    transform-origin: 47% 96%;
+}
+/* Seen from every side while it turns. src/scripts/robot.js chooses the picture, and the fire makes it brighter */
+.robot-key {
+    position: absolute;
+    pointer-events: none;
+    background-image: var(--key);
+    filter: brightness(calc(1 + (var(--blaze, 0) * 0.26 + var(--dance, 0) * 0.14) * var(--most)));
+}
+.robot [data-joint="balance"] {
+    transform-origin: 68% 61.6%;
+}
+.robot [data-joint="wave"] {
+    transform-origin: 69% 62%;
+}
+.robot-right-claw {
+    transform-origin: 17% 23%;
+}
+
+/* These two originals are single paintings. Leave the block and the arch in place
+   by showing the stationary side of the same file behind its moving side */
+[data-toy="gavel"] .toy-body::before,
+[data-toy="door"] .toy-body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--paint) center / contain no-repeat;
+}
+[data-toy="gavel"] .toy-body::before {
+    clip-path: polygon(0 57%, 12% 62%, 17% 66%, 28% 69%, 38% 69%, 38% 61%, 46% 58%, 61% 71%, 61% 100%, 0 100%);
+}
+.toy-gavel {
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 100%,
+        61% 100%,
+        61% 71%,
+        46% 58%,
+        38% 61%,
+        34% 69%,
+        28% 69%,
+        17% 66%,
+        12% 62%,
+        0 57%
+    );
+}
+[data-toy="gavel"] .toy-body::after {
+    /* The lower half of the block's rim fills the spot the gavel covered */
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        radial-gradient(15% 5% at 29% 71%, #246eae, transparent),
+        var(--paint) center / contain no-repeat;
+    clip-path: ellipse(24% 9% at 29% 68%);
+    transform: scaleY(-1);
+    transform-origin: center 68%;
+}
+[data-toy="door"] .toy-body::before {
+    clip-path: polygon(0 0, 100% 0, 100% 14%, 72% 14%, 62% 32%, 62% 84%, 91% 92%, 100% 92%, 100% 100%, 0 100%);
+}
+.toy-door {
+    clip-path: polygon(72% 14%, 100% 14%, 100% 92%, 91% 92%, 62% 84%, 62% 32%);
+}
+[data-toy="door"]::before {
+    background: radial-gradient(closest-side at 60% 55%, #ffc765a3, transparent);
+}

@@ -1,0 +1,11 @@
+---
+// A part of the page that stands on painted soil, the same as around the fire
+import art from "../art.json"
+
+const { flip = false, class: className, ...rest } = Astro.props
+---
+
+<section class:list={["ledge", flip && "flip", className]} {...rest}>
+    <img class="step-paint" src={art.ground.src} srcset={art.ground.srcset} sizes="(max-width: 1100px) 1100px, 124vw" width={art.ground.width} height={art.ground.height} alt="" loading="lazy" decoding="async" />
+    <slot />
+</section>

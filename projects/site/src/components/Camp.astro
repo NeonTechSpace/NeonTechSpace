@@ -1,0 +1,53 @@
+---
+// The painted camp. The first two projects sit at the fire, and one seat is free
+// Everything here stands still and complete without script: two pictures of the painting, one behind the figures and one in front of them.
+// src/scripts/camp.js brings it to life and draws the same painting on the two canvases
+import Guest from "./Guest.astro"
+import Name from "./Name.astro"
+
+const { title, projects } = Astro.props
+// More would crowd the fire on a phone. Every project still has its own place further down
+const GUESTS = 2
+const guests = projects.slice(0, GUESTS)
+---
+
+<section class="camp" id="camp" aria-label={title}>
+    <div class="scene">
+        {["back", "front"].map((side) => (
+            <div class={`painting painting-${side}`} aria-hidden="true">
+                <picture>
+                    <source media="(max-aspect-ratio: 27/25)" srcset={`/art/still/${side}-tall.avif`} />
+                    <img src={`/art/still/${side}-wide.avif`} alt="" draggable="false" decoding="async" fetchpriority={side === "back" ? "high" : undefined} />
+                </picture>
+                <canvas class={`stage-${side}`}></canvas>
+            </div>
+        ))}
+        {/* Where the middle of the fire and the horizon are, and a thousand pixels of the painting. src/scripts/camp.js reads it */}
+        <i class="ruler"></i>
+        <div class="opening">
+            <h1>{title.split(/(?=[A-Z])/).map((part, i) => <>{i > 0 && <wbr />}{part}</>)}</h1>
+            <slot />
+        </div>
+        {
+            guests.map(({ id, data }, i) => (
+                <a class={`guest guest-${i + 1}`} href={`#${id}`}>
+                    <span class="figure">
+                        <Guest who={data.guest} />
+                    </span>
+                    <span class="label">
+                        <Name name={data.name} wordmark={data.wordmark} />
+                        <span class="role">{data.role}</span>
+                    </span>
+                </a>
+            ))
+        }
+        <i class="flames" aria-hidden="true"></i>
+        {/* No words at the fire: the stack of wood is the button */}
+        <button class="fire" type="button" id="fire" aria-label="Put a piece of wood on the fire" disabled></button>
+        <a class="seat" href="#seat">
+            <span data-taken="This seat is yours">I saved you a seat</span>
+        </a>
+        <button class="motion" id="motion" type="button" role="switch" aria-checked="false" aria-label="Motion" hidden>Motion<i></i></button>
+        <p class="sr-only" id="told" aria-live="polite"></p>
+    </div>
+</section>

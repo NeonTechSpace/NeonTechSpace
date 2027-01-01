@@ -1,0 +1,18 @@
+---
+// A project's name, in its own typeface and colors where it has them
+const { name, wordmark } = Astro.props
+---
+
+{
+    wordmark === "fluxerly" ? (
+        <span class="mark fluxerly">
+            Fluxerly<span>.js</span>
+        </span>
+    ) : wordmark === "neonflux" ? (
+        <span class="mark neonflux">
+            Neon<span>Flux</span>
+        </span>
+    ) : (
+        <span class="mark">{name}</span>
+    )
+}

@@ -1,0 +1,25 @@
+---
+// A painted figure in its separate parts, stacked as in the original. src/art.json says where each part sits.
+// Each part carries the figure's name in its class, so that no style meant for something else can ever move or squeeze it
+import art from "../art.json"
+
+const { of, only, without = [], eager = false } = Astro.props
+const { parts } = art[of]
+const shown = parts.filter(({ part }) => (only ? only.includes(part) : !without.includes(part)))
+---
+
+{
+    shown.map(({ part, src, width, height, left, top, wide, high }) => (
+        <img
+            class={`part ${of}-${part}`}
+            {src}
+            {width}
+            {height}
+            alt=""
+            draggable="false"
+            decoding="async"
+            fetchpriority={eager ? "high" : undefined}
+            style={`left:${left}%;top:${top}%;width:${wide}%;height:${high}%`}
+        />
+    ))
+}

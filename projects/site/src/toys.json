@@ -1,0 +1,439 @@
+{
+    "rocket": {
+        "ratio": 0.8403,
+        "parts": [
+            {
+                "part": "rocket",
+                "src": "/art/toys/rocket/rocket.avif",
+                "width": 252,
+                "height": 300,
+                "left": 0,
+                "top": 0,
+                "wide": 100,
+                "high": 100,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "launch"
+            }
+        ]
+    },
+    "key": {
+        "ratio": 1.1096,
+        "parts": [
+            {
+                "part": "base",
+                "src": "/art/toys/key/base.avif",
+                "width": 300,
+                "height": 262,
+                "left": 0,
+                "top": 2.983,
+                "wide": 100,
+                "high": 97.017,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "fixed"
+            },
+            {
+                "part": "top",
+                "src": "/art/toys/key/top.avif",
+                "width": 227,
+                "height": 176,
+                "left": 9.61,
+                "top": 0,
+                "wide": 75.739,
+                "high": 65.25,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "press"
+            }
+        ]
+    },
+    "terminal": {
+        "ratio": 0.9212,
+        "parts": [
+            {
+                "part": "foot",
+                "src": "/art/toys/terminal/foot.avif",
+                "width": 149,
+                "height": 51,
+                "left": 27.586,
+                "top": 63.596,
+                "wide": 54.069,
+                "high": 17.154,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "fixed"
+            },
+            {
+                "part": "monitor",
+                "src": "/art/toys/terminal/monitor.avif",
+                "width": 255,
+                "height": 202,
+                "left": 7.862,
+                "top": 0,
+                "wide": 92.138,
+                "high": 67.471,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "fixed"
+            },
+            {
+                "part": "prompt",
+                "src": "/art/toys/terminal/prompt.avif",
+                "width": 40,
+                "height": 54,
+                "left": 20.897,
+                "top": 21.601,
+                "wide": 14.414,
+                "high": 17.853,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "fixed"
+            },
+            {
+                "part": "cursor",
+                "src": "/art/toys/terminal/cursor.avif",
+                "width": 38,
+                "height": 14,
+                "left": 39.931,
+                "top": 32.592,
+                "wide": 13.586,
+                "high": 4.511,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "cursor"
+            },
+            {
+                "part": "output",
+                "src": "/art/toys/terminal/output.avif",
+                "width": 87,
+                "height": 27,
+                "left": 23.517,
+                "top": 40.661,
+                "wide": 31.655,
+                "high": 9.085,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "lines"
+            },
+            {
+                "part": "controls",
+                "src": "/art/toys/terminal/controls.avif",
+                "width": 45,
+                "height": 24,
+                "left": 57.241,
+                "top": 54.892,
+                "wide": 16.207,
+                "high": 7.942,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "fixed"
+            },
+            {
+                "part": "keyboard",
+                "src": "/art/toys/terminal/keyboard.avif",
+                "width": 267,
+                "height": 78,
+                "left": 0,
+                "top": 74.142,
+                "wide": 96.69,
+                "high": 25.858,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "type"
+            }
+        ]
+    },
+    "flask": {
+        "ratio": 0.6791,
+        "parts": [
+            {
+                "part": "flask",
+                "src": "/art/toys/flask/flask.avif",
+                "width": 204,
+                "height": 231,
+                "left": 0,
+                "top": 23.023,
+                "wide": 100,
+                "high": 76.977,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "fixed"
+            },
+            {
+                "part": "water",
+                "src": "/art/toys/flask/water.avif",
+                "width": 177,
+                "height": 79,
+                "left": 6.849,
+                "top": 72.209,
+                "wide": 86.815,
+                "high": 26.395,
+                "aroundX": 50.296,
+                "aroundY": 53.744,
+                "action": "slosh"
+            },
+            {
+                "part": "check",
+                "src": "/art/toys/flask/check.avif",
+                "width": 92,
+                "height": 86,
+                "left": 27.397,
+                "top": 46.977,
+                "wide": 45.377,
+                "high": 28.721,
+                "aroundX": 50,
+                "aroundY": 50.202,
+                "action": "float"
+            },
+            {
+                "part": "glass",
+                "src": "/art/toys/flask/glass.avif",
+                "width": 140,
+                "height": 250,
+                "left": 3.767,
+                "top": 12.093,
+                "wide": 68.493,
+                "high": 83.198,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "fixed"
+            },
+            {
+                "part": "stopper",
+                "src": "/art/toys/flask/stopper.avif",
+                "width": 92,
+                "height": 45,
+                "left": 27.397,
+                "top": 0,
+                "wide": 45.205,
+                "high": 14.884,
+                "aroundX": 50,
+                "aroundY": 100,
+                "action": "pop"
+            }
+        ]
+    },
+    "beacon": {
+        "ratio": 0.8675,
+        "parts": [
+            {
+                "part": "dome",
+                "src": "/art/toys/beacon/dome.avif",
+                "width": 229,
+                "height": 240,
+                "left": 6.231,
+                "top": 0,
+                "wide": 88.146,
+                "high": 80.026,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "fixed"
+            },
+            {
+                "part": "mark",
+                "src": "/art/toys/beacon/mark.avif",
+                "width": 62,
+                "height": 170,
+                "left": 37.614,
+                "top": 15.887,
+                "wide": 23.86,
+                "high": 56.757,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "signal"
+            },
+            {
+                "part": "rays",
+                "src": "/art/toys/beacon/rays.avif",
+                "width": 146,
+                "height": 51,
+                "left": 21.125,
+                "top": 34.674,
+                "wide": 56.231,
+                "high": 16.875,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "pulse"
+            },
+            {
+                "part": "base",
+                "src": "/art/toys/beacon/base.avif",
+                "width": 260,
+                "height": 81,
+                "left": 0,
+                "top": 73.039,
+                "wide": 100,
+                "high": 26.961,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "fixed"
+            }
+        ]
+    },
+    "balloon": {
+        "ratio": 0.6249,
+        "parts": [
+            {
+                "part": "balloon",
+                "src": "/art/toys/balloon/balloon.avif",
+                "width": 187,
+                "height": 248,
+                "left": 0,
+                "top": 0,
+                "wide": 100,
+                "high": 82.572,
+                "aroundX": 51.19,
+                "aroundY": 75.676,
+                "action": "lift"
+            },
+            {
+                "part": "parcel",
+                "src": "/art/toys/balloon/parcel.avif",
+                "width": 88,
+                "height": 105,
+                "left": 29.592,
+                "top": 64.931,
+                "wide": 46.769,
+                "high": 35.069,
+                "aroundX": 46.182,
+                "aroundY": 2.121,
+                "action": "swing"
+            }
+        ]
+    },
+    "gavel": {
+        "ratio": 1.4159,
+        "parts": [
+            {
+                "part": "gavel",
+                "src": "/art/toys/gavel/gavel.avif",
+                "width": 300,
+                "height": 212,
+                "left": 0,
+                "top": 0,
+                "wide": 100,
+                "high": 100,
+                "aroundX": 89.375,
+                "aroundY": 83.85,
+                "action": "strike"
+            }
+        ]
+    },
+    "ticket": {
+        "ratio": 1.4826,
+        "parts": [
+            {
+                "part": "ticket-behind",
+                "src": "/art/toys/ticket/ticket-behind.avif",
+                "width": 277,
+                "height": 145,
+                "left": 7.718,
+                "top": 0,
+                "wide": 92.282,
+                "high": 71.476,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "fixed"
+            },
+            {
+                "part": "front-ticket",
+                "src": "/art/toys/ticket/front-ticket.avif",
+                "width": 215,
+                "height": 161,
+                "left": 0,
+                "top": 20.564,
+                "wide": 71.7,
+                "high": 79.436,
+                "aroundX": 50,
+                "aroundY": 50,
+                "action": "fixed"
+            },
+            {
+                "part": "stub",
+                "src": "/art/toys/ticket/stub.avif",
+                "width": 97,
+                "height": 134,
+                "left": 62.864,
+                "top": 12.272,
+                "wide": 32.438,
+                "high": 66.003,
+                "aroundX": 25.172,
+                "aroundY": 96.734,
+                "action": "flutter"
+            }
+        ]
+    },
+    "tags": {
+        "ratio": 1.0142,
+        "parts": [
+            {
+                "part": "tags",
+                "src": "/art/toys/tags/tags.avif",
+                "width": 300,
+                "height": 296,
+                "left": 0,
+                "top": 0,
+                "wide": 100,
+                "high": 100,
+                "aroundX": 25.868,
+                "aroundY": 12.323,
+                "action": "dangle"
+            }
+        ]
+    },
+    "door": {
+        "ratio": 0.7344,
+        "parts": [
+            {
+                "part": "door",
+                "src": "/art/toys/door/door.avif",
+                "width": 220,
+                "height": 300,
+                "left": 0,
+                "top": 0,
+                "wide": 100,
+                "high": 100,
+                "aroundX": 62.128,
+                "aroundY": 53.438,
+                "action": "open"
+            }
+        ]
+    },
+    "trophy": {
+        "ratio": 1.1658,
+        "parts": [
+            {
+                "part": "trophy",
+                "src": "/art/toys/trophy/trophy.avif",
+                "width": 300,
+                "height": 257,
+                "left": 0,
+                "top": 0,
+                "wide": 100,
+                "high": 100,
+                "aroundX": 50,
+                "aroundY": 93.443,
+                "action": "rock"
+            }
+        ]
+    },
+    "headphones": {
+        "ratio": 0.7953,
+        "parts": [
+            {
+                "part": "headphones",
+                "src": "/art/toys/headphones/headphones.avif",
+                "width": 239,
+                "height": 300,
+                "left": 0,
+                "top": 0,
+                "wide": 100,
+                "high": 100,
+                "aroundX": 50.098,
+                "aroundY": 11.719,
+                "action": "sway"
+            }
+        ]
+    }
+}
