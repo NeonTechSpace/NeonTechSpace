@@ -1,0 +1,2333 @@
+{
+ "artboard": [
+  3840,
+  1600
+ ],
+ "bleed": 1060,
+ "background": "#070818",
+ "avifScale": 0.6,
+ "phone": {
+  "viewport": [
+   390,
+   844
+  ],
+  "source": [
+   1110,
+   0,
+   1460,
+   1600
+  ],
+  "target": [
+   0,
+   0,
+   390,
+   427.39726
+  ],
+  "anchor": "center",
+  "heading": [
+   195,
+   107
+  ],
+  "headingLinesY": [
+   107,
+   145
+  ],
+  "backdrop": "#070818",
+  "manifest": "mobile/layers.json"
+ },
+ "parallax": {
+  "axis": "xy",
+  "min": -240,
+  "max": 240,
+  "minY": -130,
+  "maxY": 130,
+  "x": [
+   -240,
+   240
+  ],
+  "y": [
+   -130,
+   130
+  ],
+  "unit": "artboard px",
+  "rule": "x + travelX * depth, y + travelY * depth",
+  "clip": "viewport"
+ },
+ "light": {
+  "a": "lamp@a",
+  "b": "lamp@b",
+  "seconds": 8,
+  "curve": "cosine",
+  "opacity": [
+   "1-t",
+   "t"
+  ],
+  "color": "#ff9d59",
+  "composite": "screen",
+  "webColor": "#ff9e59",
+  "support": "lip"
+ },
+ "reducedMotion": {
+  "travel": 0,
+  "t": 0,
+  "frame": 0
+ },
+ "layers": [
+  {
+   "name": "basin",
+   "file": "png/basin.png",
+   "avif": "web/basin.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.0,
+   "ground": "valley floor",
+   "move": {
+    "x": [
+     -0.0,
+     0.0
+    ],
+    "y": [
+     -0.0,
+     0.0
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 58712,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "lake",
+   "file": "png/lake.png",
+   "avif": "web/lake.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.0,
+   "ground": "water",
+   "move": {
+    "x": [
+     -0.0,
+     0.0
+    ],
+    "y": [
+     -0.0,
+     0.0
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 17059,
+   "pixels": [
+    3576,
+    960
+   ],
+   "water": [
+    355,
+    669
+   ]
+  },
+  {
+   "name": "return",
+   "file": "png/return.png",
+   "avif": "web/return.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.175,
+   "ground": "lower road",
+   "move": {
+    "x": [
+     -42.0,
+     42.0
+    ],
+    "y": [
+     -22.75,
+     22.75
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 92861,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "ravine",
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.245,
+   "file": "png/ravine.png",
+   "avif": "web/ravine.avif",
+   "ground": "air between ledges",
+   "move": {
+    "x": [
+     -58.8,
+     58.8
+    ],
+    "y": [
+     -31.85,
+     31.85
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "pixels": [
+    3576,
+    960
+   ],
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "bytes": 12946
+  },
+  {
+   "name": "bend",
+   "file": "png/bend.png",
+   "avif": "web/bend.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.313,
+   "ground": "second shelf",
+   "move": {
+    "x": [
+     -75.12,
+     75.12
+    ],
+    "y": [
+     -40.69,
+     40.69
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 96548,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "mist",
+   "file": "png/mist.png",
+   "avif": "web/mist.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.405,
+   "ground": "air above ravine",
+   "move": {
+    "x": [
+     -97.2,
+     97.2
+    ],
+    "y": [
+     -52.65,
+     52.65
+    ],
+    "driftX": 22,
+    "seconds": 18,
+    "curve": "sine"
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 17736,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "rise",
+   "file": "png/rise.png",
+   "avif": "web/rise.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.552,
+   "ground": "first shelf",
+   "move": {
+    "x": [
+     -132.48,
+     132.48
+    ],
+    "y": [
+     -71.76,
+     71.76
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 54451,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "lip",
+   "file": "png/lip.png",
+   "avif": "web/lip.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.714,
+   "ground": "camp ledge",
+   "move": {
+    "x": [
+     -171.36,
+     171.36
+    ],
+    "y": [
+     -92.82,
+     92.82
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 78633,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "lamp@a",
+   "file": "png/lamp@a.png",
+   "avif": "web/lamp@a.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.714,
+   "ground": "pod light",
+   "move": {
+    "x": [
+     -171.36,
+     171.36
+    ],
+    "y": [
+     -92.82,
+     92.82
+    ]
+   },
+   "blend": "screen",
+   "opacity": 1,
+   "bytes": 10274,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "lamp@b",
+   "file": "png/lamp@b.png",
+   "avif": "web/lamp@b.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.714,
+   "ground": "pod light",
+   "move": {
+    "x": [
+     -171.36,
+     171.36
+    ],
+    "y": [
+     -92.82,
+     92.82
+    ]
+   },
+   "blend": "screen",
+   "opacity": 0,
+   "bytes": 15361,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "quiet",
+   "file": "png/quiet.png",
+   "avif": "web/quiet.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.0,
+   "ground": "text field",
+   "move": {
+    "x": [
+     -0.0,
+     0.0
+    ],
+    "y": [
+     -0.0,
+     0.0
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 9657,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "fringe",
+   "file": "png/fringe.png",
+   "avif": "web/fringe.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 1.0,
+   "ground": "near leaves",
+   "move": {
+    "x": [
+     -240.0,
+     240.0
+    ],
+    "y": [
+     -130.0,
+     130.0
+    ],
+    "driftX": 6,
+    "seconds": 11,
+    "curve": "sine"
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 45862,
+   "pixels": [
+    3576,
+    960
+   ]
+  }
+ ],
+ "loops": [
+  {
+   "name": "silk",
+   "file": "png/silk.png",
+   "avif": "web/silk.avif",
+   "x": 2690,
+   "y": 1065,
+   "w": 210,
+   "h": 160,
+   "box": [
+    2690,
+    1065,
+    210,
+    160
+   ],
+   "depth": 0.714,
+   "ground": "camp ledge",
+   "move": {
+    "x": [
+     -171.36,
+     171.36
+    ],
+    "y": [
+     -92.82,
+     92.82
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 6038,
+   "pixels": [
+    126,
+    96
+   ],
+   "frames": 8,
+   "columns": 8,
+   "seconds": 6.4,
+   "curve": "linear",
+   "crossfade": true,
+   "after": "lip"
+  }
+ ],
+ "files": {
+  "desktop": "final.png",
+  "phone": "phone.png",
+  "proof": "checks.png",
+  "desktopWithHeading": "headline.png",
+  "phoneWithHeading": "phone-title.png",
+  "phoneStacked": "phone-stacked.png",
+  "withoutQuiet": "without-quiet.png",
+  "parts": "parts.png",
+  "comparison": "details.png",
+  "movement": "motion.png",
+  "smallPhone": "mobile-view.png",
+  "phoneLayers": "mobile/layers.json",
+  "verification": "verification.json",
+  "edges": "edges.png",
+  "lampProof": "halos.png"
+ },
+ "avifBytes": 758459,
+ "site": {
+  "omit": [
+   "quiet"
+  ],
+  "clipY": [
+   0,
+   1600
+  ],
+  "testedBasinOffset": [
+   20,
+   11
+  ],
+  "night": "1590 - 130 * depth",
+  "light": "Use the phase property to crossfade screen cuts with the same lamp state",
+  "bottom": "night by floor(1590 - 130 * depth)",
+  "top": "night through ceil(10 + 130 * depth)"
+ },
+ "parts": [
+  {
+   "name": "bend-bank",
+   "sheet": "bend",
+   "box": [
+    -1060,
+    15,
+    3080,
+    930
+   ],
+   "pivot": null,
+   "kind": "fixed",
+   "position": "behind",
+   "order": 0,
+   "degrees": 0,
+   "seconds": 0,
+   "blend": "normal",
+   "file": "png/bend-bank.png",
+   "avif": "web/bend-bank.avif",
+   "pixels": [
+    1848,
+    558
+   ],
+   "depth": 0.313,
+   "x": -1060,
+   "y": 15,
+   "w": 3080,
+   "h": 930,
+   "opacity": 1,
+   "bytes": 19386,
+   "hang": false
+  },
+  {
+   "name": "single-reed",
+   "sheet": "bend",
+   "box": [
+    485,
+    265,
+    515,
+    340
+   ],
+   "pivot": [
+    609,
+    564
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 1,
+   "degrees": 4.3,
+   "seconds": 9.6,
+   "blend": "normal",
+   "file": "png/single-reed.png",
+   "avif": "web/single-reed.avif",
+   "pixels": [
+    309,
+    204
+   ],
+   "depth": 0.313,
+   "x": 485,
+   "y": 265,
+   "w": 515,
+   "h": 340,
+   "opacity": 1,
+   "bytes": 4991,
+   "hang": false
+  },
+  {
+   "name": "high-reeds",
+   "sheet": "bend",
+   "box": [
+    690,
+    290,
+    495,
+    425
+   ],
+   "pivot": [
+    1025,
+    634
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 2,
+   "degrees": 3.8,
+   "seconds": 11.4,
+   "blend": "normal",
+   "file": "png/high-reeds.png",
+   "avif": "web/high-reeds.avif",
+   "pixels": [
+    297,
+    255
+   ],
+   "depth": 0.313,
+   "x": 690,
+   "y": 290,
+   "w": 495,
+   "h": 425,
+   "opacity": 1,
+   "bytes": 7028,
+   "hang": false
+  },
+  {
+   "name": "behind-stone",
+   "sheet": "bend",
+   "box": [
+    1300,
+    300,
+    565,
+    425
+   ],
+   "pivot": [
+    1643,
+    550
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 3,
+   "degrees": 4.2,
+   "seconds": 9.1,
+   "blend": "normal",
+   "file": "png/behind-stone.png",
+   "avif": "web/behind-stone.avif",
+   "pixels": [
+    339,
+    255
+   ],
+   "depth": 0.313,
+   "x": 1300,
+   "y": 300,
+   "w": 565,
+   "h": 425,
+   "opacity": 1,
+   "bytes": 8770,
+   "hang": false
+  },
+  {
+   "name": "bend-reeds",
+   "sheet": "bend",
+   "box": [
+    1905,
+    610,
+    260,
+    190
+   ],
+   "pivot": [
+    2010,
+    744
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 4,
+   "degrees": 4.0,
+   "seconds": 10.1,
+   "blend": "normal",
+   "file": "png/bend-reeds.png",
+   "avif": "web/bend-reeds.avif",
+   "pixels": [
+    156,
+    114
+   ],
+   "depth": 0.313,
+   "x": 1905,
+   "y": 610,
+   "w": 260,
+   "h": 190,
+   "opacity": 1,
+   "bytes": 3220,
+   "hang": false
+  },
+  {
+   "name": "bend-pod",
+   "sheet": "bend",
+   "box": [
+    1710,
+    505,
+    165,
+    220
+   ],
+   "pivot": [
+    1792.39,
+    541.94
+   ],
+   "kind": "hang",
+   "position": "front",
+   "order": 6,
+   "degrees": 5.2,
+   "seconds": 7.1,
+   "blend": "normal",
+   "file": "png/bend-pod.png",
+   "avif": "web/bend-pod.avif",
+   "pixels": [
+    99,
+    132
+   ],
+   "depth": 0.313,
+   "x": 1710,
+   "y": 505,
+   "w": 165,
+   "h": 220,
+   "opacity": 1,
+   "bytes": 2756,
+   "hang": true
+  },
+  {
+   "name": "bend-pod@a",
+   "sheet": "bend",
+   "box": [
+    1710,
+    505,
+    165,
+    220
+   ],
+   "pivot": [
+    1792.39,
+    541.94
+   ],
+   "kind": "hang",
+   "position": "front",
+   "order": 7,
+   "degrees": 5.2,
+   "seconds": 7.1,
+   "blend": "screen",
+   "follow": "bend-pod",
+   "phase": "a",
+   "opacity": 1,
+   "file": "png/bend-pod@a.png",
+   "avif": "web/bend-pod@a.avif",
+   "pixels": [
+    99,
+    132
+   ],
+   "depth": 0.313,
+   "x": 1710,
+   "y": 505,
+   "w": 165,
+   "h": 220,
+   "bytes": 2723,
+   "hang": true
+  },
+  {
+   "name": "bend-pod@b",
+   "sheet": "bend",
+   "box": [
+    1710,
+    505,
+    165,
+    220
+   ],
+   "pivot": [
+    1792.39,
+    541.94
+   ],
+   "kind": "hang",
+   "position": "front",
+   "order": 8,
+   "degrees": 5.2,
+   "seconds": 7.1,
+   "blend": "screen",
+   "follow": "bend-pod",
+   "phase": "b",
+   "opacity": 0,
+   "file": "png/bend-pod@b.png",
+   "avif": "web/bend-pod@b.avif",
+   "pixels": [
+    99,
+    132
+   ],
+   "depth": 0.313,
+   "x": 1710,
+   "y": 505,
+   "w": 165,
+   "h": 220,
+   "bytes": 3556,
+   "hang": true
+  },
+  {
+   "name": "rise-bank",
+   "sheet": "rise",
+   "box": [
+    -1060,
+    500,
+    3230,
+    1090
+   ],
+   "pivot": null,
+   "kind": "fixed",
+   "position": "behind",
+   "order": 0,
+   "degrees": 0,
+   "seconds": 0,
+   "blend": "normal",
+   "file": "png/rise-bank.png",
+   "avif": "web/rise-bank.avif",
+   "pixels": [
+    1938,
+    654
+   ],
+   "depth": 0.552,
+   "x": -1060,
+   "y": 500,
+   "w": 3230,
+   "h": 1090,
+   "opacity": 1,
+   "bytes": 15586,
+   "hang": false
+  },
+  {
+   "name": "slope-teal",
+   "sheet": "rise",
+   "box": [
+    -355,
+    285,
+    345,
+    600
+   ],
+   "pivot": [
+    -288,
+    805
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 1,
+   "degrees": 3.7,
+   "seconds": 10.6,
+   "blend": "normal",
+   "file": "png/slope-teal.png",
+   "avif": "web/slope-teal.avif",
+   "pixels": [
+    207,
+    360
+   ],
+   "depth": 0.552,
+   "x": -355,
+   "y": 285,
+   "w": 345,
+   "h": 600,
+   "opacity": 1,
+   "bytes": 4964,
+   "hang": false
+  },
+  {
+   "name": "slope-blue",
+   "sheet": "rise",
+   "box": [
+    -190,
+    360,
+    365,
+    655
+   ],
+   "pivot": [
+    78,
+    856
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 2,
+   "degrees": 3.6,
+   "seconds": 9.3,
+   "blend": "normal",
+   "file": "png/slope-blue.png",
+   "avif": "web/slope-blue.avif",
+   "pixels": [
+    219,
+    393
+   ],
+   "depth": 0.552,
+   "x": -190,
+   "y": 360,
+   "w": 365,
+   "h": 655,
+   "opacity": 1,
+   "bytes": 5021,
+   "hang": false
+  },
+  {
+   "name": "indigo",
+   "sheet": "rise",
+   "box": [
+    660,
+    390,
+    540,
+    670
+   ],
+   "pivot": [
+    929,
+    931
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 3,
+   "degrees": 3.75,
+   "seconds": 9.2,
+   "blend": "normal",
+   "file": "png/indigo.png",
+   "avif": "web/indigo.avif",
+   "pixels": [
+    324,
+    402
+   ],
+   "depth": 0.552,
+   "x": 660,
+   "y": 390,
+   "w": 540,
+   "h": 670,
+   "opacity": 1,
+   "bytes": 7063,
+   "hang": false
+  },
+  {
+   "name": "teal",
+   "sheet": "rise",
+   "box": [
+    1075,
+    660,
+    530,
+    420
+   ],
+   "pivot": [
+    1310,
+    958
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 4,
+   "degrees": 4.7,
+   "seconds": 10.6,
+   "blend": "normal",
+   "file": "png/teal.png",
+   "avif": "web/teal.avif",
+   "pixels": [
+    318,
+    252
+   ],
+   "depth": 0.552,
+   "x": 1075,
+   "y": 660,
+   "w": 530,
+   "h": 420,
+   "opacity": 1,
+   "bytes": 6437,
+   "hang": false
+  },
+  {
+   "name": "cattail",
+   "sheet": "rise",
+   "box": [
+    970,
+    330,
+    170,
+    655
+   ],
+   "pivot": [
+    1114,
+    923
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 5,
+   "degrees": 4.1,
+   "seconds": 7.7,
+   "blend": "normal",
+   "file": "png/cattail.png",
+   "avif": "web/cattail.avif",
+   "pixels": [
+    102,
+    393
+   ],
+   "depth": 0.552,
+   "x": 970,
+   "y": 330,
+   "w": 170,
+   "h": 655,
+   "opacity": 1,
+   "bytes": 3683,
+   "hang": false
+  },
+  {
+   "name": "rise-rocks",
+   "sheet": "rise",
+   "box": [
+    1020,
+    810,
+    610,
+    275
+   ],
+   "pivot": null,
+   "kind": "fixed",
+   "position": "behind",
+   "order": 6,
+   "degrees": 0,
+   "seconds": 0,
+   "blend": "normal",
+   "file": "png/rise-rocks.png",
+   "avif": "web/rise-rocks.avif",
+   "pixels": [
+    366,
+    165
+   ],
+   "depth": 0.552,
+   "x": 1020,
+   "y": 810,
+   "w": 610,
+   "h": 275,
+   "opacity": 1,
+   "bytes": 6229,
+   "hang": false
+  },
+  {
+   "name": "arch",
+   "sheet": "rise",
+   "box": [
+    350,
+    260,
+    790,
+    880
+   ],
+   "pivot": [
+    1029,
+    1018
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 7,
+   "degrees": 3.6,
+   "seconds": 9.4,
+   "blend": "normal",
+   "file": "png/arch.png",
+   "avif": "web/arch.avif",
+   "pixels": [
+    474,
+    528
+   ],
+   "depth": 0.552,
+   "x": 350,
+   "y": 260,
+   "w": 790,
+   "h": 880,
+   "opacity": 1,
+   "bytes": 9690,
+   "hang": false
+  },
+  {
+   "name": "outer-rush",
+   "sheet": "lip",
+   "box": [
+    -855,
+    140,
+    475,
+    1065
+   ],
+   "pivot": [
+    -770,
+    1157
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 0,
+   "degrees": 3.7,
+   "seconds": 11.8,
+   "blend": "normal",
+   "file": "png/outer-rush.png",
+   "avif": "web/outer-rush.avif",
+   "pixels": [
+    285,
+    639
+   ],
+   "depth": 0.714,
+   "x": -855,
+   "y": 140,
+   "w": 475,
+   "h": 1065,
+   "opacity": 1,
+   "bytes": 5790,
+   "hang": false
+  },
+  {
+   "name": "heather",
+   "sheet": "lip",
+   "box": [
+    -540,
+    215,
+    655,
+    1015
+   ],
+   "pivot": [
+    -267,
+    915
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 1,
+   "degrees": 3.3,
+   "seconds": 9.3,
+   "blend": "normal",
+   "file": "png/heather.png",
+   "avif": "web/heather.avif",
+   "pixels": [
+    393,
+    609
+   ],
+   "depth": 0.714,
+   "x": -540,
+   "y": 215,
+   "w": 655,
+   "h": 1015,
+   "opacity": 1,
+   "bytes": 9227,
+   "hang": false
+  },
+  {
+   "name": "blue-rush",
+   "sheet": "lip",
+   "box": [
+    -375,
+    235,
+    650,
+    1055
+   ],
+   "pivot": [
+    123,
+    1065
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 2,
+   "degrees": 3.9,
+   "seconds": 10.6,
+   "blend": "normal",
+   "file": "png/blue-rush.png",
+   "avif": "web/blue-rush.avif",
+   "pixels": [
+    390,
+    633
+   ],
+   "depth": 0.714,
+   "x": -375,
+   "y": 235,
+   "w": 650,
+   "h": 1055,
+   "opacity": 1,
+   "bytes": 11203,
+   "hang": false
+  },
+  {
+   "name": "lip-tail",
+   "sheet": "lip",
+   "box": [
+    -220,
+    80,
+    220,
+    1220
+   ],
+   "pivot": [
+    -179,
+    975
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 3,
+   "degrees": 4.4,
+   "seconds": 8.9,
+   "blend": "normal",
+   "file": "png/lip-tail.png",
+   "avif": "web/lip-tail.avif",
+   "pixels": [
+    132,
+    732
+   ],
+   "depth": 0.714,
+   "x": -220,
+   "y": 80,
+   "w": 220,
+   "h": 1220,
+   "opacity": 1,
+   "bytes": 5723,
+   "hang": false
+  },
+  {
+   "name": "fan",
+   "sheet": "lip",
+   "box": [
+    160,
+    665,
+    615,
+    690
+   ],
+   "pivot": [
+    300,
+    1121
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 4,
+   "degrees": 4.6,
+   "seconds": 8.1,
+   "blend": "normal",
+   "file": "png/fan.png",
+   "avif": "web/fan.avif",
+   "pixels": [
+    369,
+    414
+   ],
+   "depth": 0.714,
+   "x": 160,
+   "y": 665,
+   "w": 615,
+   "h": 690,
+   "opacity": 1,
+   "bytes": 10650,
+   "hang": false
+  },
+  {
+   "name": "curl",
+   "sheet": "lip",
+   "box": [
+    10,
+    90,
+    730,
+    1270
+   ],
+   "pivot": [
+    162,
+    1050
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 5,
+   "degrees": 3.25,
+   "seconds": 10.2,
+   "blend": "normal",
+   "file": "png/curl.png",
+   "avif": "web/curl.avif",
+   "pixels": [
+    438,
+    762
+   ],
+   "depth": 0.714,
+   "x": 10,
+   "y": 90,
+   "w": 730,
+   "h": 1270,
+   "opacity": 1,
+   "bytes": 12638,
+   "hang": false
+  },
+  {
+   "name": "crest",
+   "sheet": "lip",
+   "box": [
+    120,
+    760,
+    425,
+    570
+   ],
+   "pivot": [
+    232,
+    1085
+   ],
+   "kind": "stand",
+   "position": "behind",
+   "order": 6,
+   "degrees": 3.45,
+   "seconds": 8.5,
+   "blend": "normal",
+   "file": "png/crest.png",
+   "avif": "web/crest.avif",
+   "pixels": [
+    255,
+    342
+   ],
+   "depth": 0.714,
+   "x": 120,
+   "y": 760,
+   "w": 425,
+   "h": 570,
+   "opacity": 1,
+   "bytes": 5510,
+   "hang": false
+  },
+  {
+   "name": "fan@a",
+   "sheet": "lip",
+   "box": [
+    160,
+    665,
+    615,
+    690
+   ],
+   "pivot": [
+    300,
+    1121
+   ],
+   "kind": "stand",
+   "position": "front",
+   "order": 8,
+   "degrees": 4.6,
+   "seconds": 8.1,
+   "blend": "screen",
+   "follow": "fan",
+   "phase": "a",
+   "opacity": 1,
+   "file": "png/fan@a.png",
+   "avif": "web/fan@a.avif",
+   "pixels": [
+    369,
+    414
+   ],
+   "depth": 0.714,
+   "x": 160,
+   "y": 665,
+   "w": 615,
+   "h": 690,
+   "bytes": 1745,
+   "hang": false
+  },
+  {
+   "name": "fan@b",
+   "sheet": "lip",
+   "box": [
+    160,
+    665,
+    615,
+    690
+   ],
+   "pivot": [
+    300,
+    1121
+   ],
+   "kind": "stand",
+   "position": "front",
+   "order": 9,
+   "degrees": 4.6,
+   "seconds": 8.1,
+   "blend": "screen",
+   "follow": "fan",
+   "phase": "b",
+   "opacity": 0,
+   "file": "png/fan@b.png",
+   "avif": "web/fan@b.avif",
+   "pixels": [
+    369,
+    414
+   ],
+   "depth": 0.714,
+   "x": 160,
+   "y": 665,
+   "w": 615,
+   "h": 690,
+   "bytes": 2786,
+   "hang": false
+  },
+  {
+   "name": "curl@a",
+   "sheet": "lip",
+   "box": [
+    10,
+    90,
+    730,
+    1270
+   ],
+   "pivot": [
+    162,
+    1050
+   ],
+   "kind": "stand",
+   "position": "front",
+   "order": 10,
+   "degrees": 3.25,
+   "seconds": 10.2,
+   "blend": "screen",
+   "follow": "curl",
+   "phase": "a",
+   "opacity": 1,
+   "file": "png/curl@a.png",
+   "avif": "web/curl@a.avif",
+   "pixels": [
+    438,
+    762
+   ],
+   "depth": 0.714,
+   "x": 10,
+   "y": 90,
+   "w": 730,
+   "h": 1270,
+   "bytes": 4178,
+   "hang": false
+  },
+  {
+   "name": "curl@b",
+   "sheet": "lip",
+   "box": [
+    10,
+    90,
+    730,
+    1270
+   ],
+   "pivot": [
+    162,
+    1050
+   ],
+   "kind": "stand",
+   "position": "front",
+   "order": 11,
+   "degrees": 3.25,
+   "seconds": 10.2,
+   "blend": "screen",
+   "follow": "curl",
+   "phase": "b",
+   "opacity": 0,
+   "file": "png/curl@b.png",
+   "avif": "web/curl@b.avif",
+   "pixels": [
+    438,
+    762
+   ],
+   "depth": 0.714,
+   "x": 10,
+   "y": 90,
+   "w": 730,
+   "h": 1270,
+   "bytes": 5781,
+   "hang": false
+  },
+  {
+   "name": "crest@a",
+   "sheet": "lip",
+   "box": [
+    120,
+    760,
+    425,
+    570
+   ],
+   "pivot": [
+    232,
+    1085
+   ],
+   "kind": "stand",
+   "position": "front",
+   "order": 12,
+   "degrees": 3.45,
+   "seconds": 8.5,
+   "blend": "screen",
+   "follow": "crest",
+   "phase": "a",
+   "opacity": 1,
+   "file": "png/crest@a.png",
+   "avif": "web/crest@a.avif",
+   "pixels": [
+    255,
+    342
+   ],
+   "depth": 0.714,
+   "x": 120,
+   "y": 760,
+   "w": 425,
+   "h": 570,
+   "bytes": 1631,
+   "hang": false
+  },
+  {
+   "name": "crest@b",
+   "sheet": "lip",
+   "box": [
+    120,
+    760,
+    425,
+    570
+   ],
+   "pivot": [
+    232,
+    1085
+   ],
+   "kind": "stand",
+   "position": "front",
+   "order": 13,
+   "degrees": 3.45,
+   "seconds": 8.5,
+   "blend": "screen",
+   "follow": "crest",
+   "phase": "b",
+   "opacity": 0,
+   "file": "png/crest@b.png",
+   "avif": "web/crest@b.avif",
+   "pixels": [
+    255,
+    342
+   ],
+   "depth": 0.714,
+   "x": 120,
+   "y": 760,
+   "w": 425,
+   "h": 570,
+   "bytes": 1950,
+   "hang": false
+  },
+  {
+   "name": "gate-pod",
+   "sheet": "lip",
+   "box": [
+    235,
+    410,
+    250,
+    350
+   ],
+   "pivot": [
+    362.23,
+    446.41
+   ],
+   "kind": "hang",
+   "position": "front",
+   "order": 14,
+   "degrees": 5.5,
+   "seconds": 6.6,
+   "blend": "normal",
+   "file": "png/gate-pod.png",
+   "avif": "web/gate-pod.avif",
+   "pixels": [
+    150,
+    210
+   ],
+   "depth": 0.714,
+   "x": 235,
+   "y": 410,
+   "w": 250,
+   "h": 350,
+   "opacity": 1,
+   "bytes": 5512,
+   "hang": true
+  },
+  {
+   "name": "gate-pod@a",
+   "sheet": "lip",
+   "box": [
+    235,
+    410,
+    250,
+    350
+   ],
+   "pivot": [
+    362.23,
+    446.41
+   ],
+   "kind": "hang",
+   "position": "front",
+   "order": 15,
+   "degrees": 5.5,
+   "seconds": 6.6,
+   "blend": "screen",
+   "follow": "gate-pod",
+   "phase": "a",
+   "opacity": 1,
+   "file": "png/gate-pod@a.png",
+   "avif": "web/gate-pod@a.avif",
+   "pixels": [
+    150,
+    210
+   ],
+   "depth": 0.714,
+   "x": 235,
+   "y": 410,
+   "w": 250,
+   "h": 350,
+   "bytes": 5368,
+   "hang": true
+  },
+  {
+   "name": "gate-pod@b",
+   "sheet": "lip",
+   "box": [
+    235,
+    410,
+    250,
+    350
+   ],
+   "pivot": [
+    362.23,
+    446.41
+   ],
+   "kind": "hang",
+   "position": "front",
+   "order": 16,
+   "degrees": 5.5,
+   "seconds": 6.6,
+   "blend": "screen",
+   "follow": "gate-pod",
+   "phase": "b",
+   "opacity": 0,
+   "file": "png/gate-pod@b.png",
+   "avif": "web/gate-pod@b.avif",
+   "pixels": [
+    150,
+    210
+   ],
+   "depth": 0.714,
+   "x": 235,
+   "y": 410,
+   "w": 250,
+   "h": 350,
+   "bytes": 7357,
+   "hang": true
+  },
+  {
+   "name": "willow",
+   "sheet": "basin",
+   "box": [
+    3530,
+    140,
+    365,
+    520
+   ],
+   "pivot": [
+    3800,
+    561
+   ],
+   "kind": "stand",
+   "position": "front",
+   "order": 1,
+   "degrees": 3.3,
+   "seconds": 12.2,
+   "blend": "normal",
+   "opacity": 1,
+   "file": "png/willow.png",
+   "avif": "web/willow.avif",
+   "pixels": [
+    219,
+    312
+   ],
+   "depth": 0.0,
+   "x": 3530,
+   "y": 140,
+   "w": 365,
+   "h": 520,
+   "hang": false,
+   "bytes": 4130
+  },
+  {
+   "name": "ribbon",
+   "sheet": "basin",
+   "box": [
+    3610,
+    230,
+    340,
+    450
+   ],
+   "pivot": [
+    3854,
+    557
+   ],
+   "kind": "stand",
+   "position": "front",
+   "order": 2,
+   "degrees": 4.6,
+   "seconds": 10.4,
+   "blend": "normal",
+   "opacity": 1,
+   "file": "png/ribbon.png",
+   "avif": "web/ribbon.avif",
+   "pixels": [
+    204,
+    270
+   ],
+   "depth": 0.0,
+   "x": 3610,
+   "y": 230,
+   "w": 340,
+   "h": 450,
+   "hang": false,
+   "bytes": 4079
+  },
+  {
+   "name": "waterline",
+   "sheet": "basin",
+   "box": [
+    3570,
+    410,
+    470,
+    275
+   ],
+   "pivot": null,
+   "kind": "fixed",
+   "position": "front",
+   "order": 3,
+   "degrees": 0,
+   "seconds": 0,
+   "blend": "normal",
+   "opacity": 1,
+   "file": "png/waterline.png",
+   "avif": "web/waterline.avif",
+   "pixels": [
+    282,
+    165
+   ],
+   "depth": 0.0,
+   "x": 3570,
+   "y": 410,
+   "w": 470,
+   "h": 275,
+   "hang": false,
+   "bytes": 4328
+  },
+  {
+   "name": "shore@a",
+   "sheet": "basin",
+   "box": [
+    2730,
+    365,
+    690,
+    320
+   ],
+   "pivot": null,
+   "kind": "fixed",
+   "position": "front",
+   "order": 20,
+   "degrees": 0,
+   "seconds": 0,
+   "blend": "screen",
+   "opacity": 1,
+   "file": "png/shore@a.png",
+   "avif": "web/shore@a.avif",
+   "pixels": [
+    414,
+    192
+   ],
+   "depth": 0.0,
+   "x": 2730,
+   "y": 365,
+   "w": 690,
+   "h": 320,
+   "hang": false,
+   "phase": "a",
+   "follow": "basin",
+   "bytes": 2370
+  },
+  {
+   "name": "shore@b",
+   "sheet": "basin",
+   "box": [
+    2730,
+    365,
+    690,
+    320
+   ],
+   "pivot": null,
+   "kind": "fixed",
+   "position": "front",
+   "order": 21,
+   "degrees": 0,
+   "seconds": 0,
+   "blend": "screen",
+   "opacity": 0,
+   "file": "png/shore@b.png",
+   "avif": "web/shore@b.avif",
+   "pixels": [
+    414,
+    192
+   ],
+   "depth": 0.0,
+   "x": 2730,
+   "y": 365,
+   "w": 690,
+   "h": 320,
+   "hang": false,
+   "phase": "b",
+   "follow": "basin",
+   "bytes": 5719
+  },
+  {
+   "name": "terrace@a",
+   "sheet": "return",
+   "box": [
+    1960,
+    440,
+    1990,
+    610
+   ],
+   "pivot": null,
+   "kind": "fixed",
+   "position": "front",
+   "order": 20,
+   "degrees": 0,
+   "seconds": 0,
+   "blend": "screen",
+   "opacity": 1,
+   "file": "png/terrace@a.png",
+   "avif": "web/terrace@a.avif",
+   "pixels": [
+    1194,
+    366
+   ],
+   "depth": 0.175,
+   "x": 1960,
+   "y": 440,
+   "w": 1990,
+   "h": 610,
+   "hang": false,
+   "phase": "a",
+   "follow": "return",
+   "bytes": 8882
+  },
+  {
+   "name": "terrace@b",
+   "sheet": "return",
+   "box": [
+    1960,
+    440,
+    1990,
+    610
+   ],
+   "pivot": null,
+   "kind": "fixed",
+   "position": "front",
+   "order": 21,
+   "degrees": 0,
+   "seconds": 0,
+   "blend": "screen",
+   "opacity": 0,
+   "file": "png/terrace@b.png",
+   "avif": "web/terrace@b.avif",
+   "pixels": [
+    1194,
+    366
+   ],
+   "depth": 0.175,
+   "x": 1960,
+   "y": 440,
+   "w": 1990,
+   "h": 610,
+   "hang": false,
+   "phase": "b",
+   "follow": "return",
+   "bytes": 20175
+  },
+  {
+   "name": "turn@a",
+   "sheet": "bend",
+   "box": [
+    1540,
+    620,
+    515,
+    255
+   ],
+   "pivot": null,
+   "kind": "fixed",
+   "position": "front",
+   "order": 20,
+   "degrees": 0,
+   "seconds": 0,
+   "blend": "screen",
+   "opacity": 1,
+   "file": "png/turn@a.png",
+   "avif": "web/turn@a.avif",
+   "pixels": [
+    309,
+    153
+   ],
+   "depth": 0.313,
+   "x": 1540,
+   "y": 620,
+   "w": 515,
+   "h": 255,
+   "hang": false,
+   "phase": "a",
+   "follow": "bend",
+   "bytes": 1115
+  },
+  {
+   "name": "turn@b",
+   "sheet": "bend",
+   "box": [
+    1540,
+    620,
+    515,
+    255
+   ],
+   "pivot": null,
+   "kind": "fixed",
+   "position": "front",
+   "order": 21,
+   "degrees": 0,
+   "seconds": 0,
+   "blend": "screen",
+   "opacity": 0,
+   "file": "png/turn@b.png",
+   "avif": "web/turn@b.avif",
+   "pixels": [
+    309,
+    153
+   ],
+   "depth": 0.313,
+   "x": 1540,
+   "y": 620,
+   "w": 515,
+   "h": 255,
+   "hang": false,
+   "phase": "b",
+   "follow": "bend",
+   "bytes": 1851
+  }
+ ],
+ "partsBytes": 260801,
+ "siteBytes": 748802,
+ "partOrder": "For each parent, draw behind parts by ascending order, the sheet itself, then front parts by ascending order. Draw silk after the complete lip group.",
+ "partMotion": "Rotate in degrees about pivot, in original artboard coordinates. Apply parent travel to the entire group. A fixed overlap moves only with that group. A screen part shares the rotation of its follow target and uses the opacity of the matching phase.",
+ "partUnits": {
+  "box": "artboard px, x y width height",
+  "pivot": "absolute artboard px, x y",
+  "degrees": "peak angle in either direction",
+  "seconds": "full cycle"
+ },
+ "drawOrder": [
+  "basin",
+  "lake",
+  "willow",
+  "ribbon",
+  "waterline",
+  "shore@a",
+  "shore@b",
+  "return",
+  "terrace@a",
+  "terrace@b",
+  "ravine",
+  "bend-bank",
+  "single-reed",
+  "high-reeds",
+  "behind-stone",
+  "bend-reeds",
+  "bend",
+  "bend-pod",
+  "bend-pod@a",
+  "bend-pod@b",
+  "turn@a",
+  "turn@b",
+  "mist",
+  "rise-bank",
+  "slope-teal",
+  "slope-blue",
+  "indigo",
+  "teal",
+  "cattail",
+  "rise-rocks",
+  "arch",
+  "rise",
+  "outer-rush",
+  "heather",
+  "blue-rush",
+  "lip-tail",
+  "fan",
+  "curl",
+  "crest",
+  "lip",
+  "fan@a",
+  "fan@b",
+  "curl@a",
+  "curl@b",
+  "crest@a",
+  "crest@b",
+  "gate-pod",
+  "gate-pod@a",
+  "gate-pod@b",
+  "silk",
+  "lamp@a",
+  "lamp@b",
+  "quiet",
+  "fringe"
+ ],
+ "mobileBytes": 245394,
+ "changed": [
+  "lip"
+ ],
+ "small": {
+  "use": "phones and narrow screens: same pictures, cut to what is visible there",
+  "layers": [
+   {
+    "file": "small/basin.avif",
+    "of": "web/basin.avif",
+    "x": 740.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/lake.avif",
+    "of": "web/lake.avif",
+    "x": 740.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/return.avif",
+    "of": "web/return.avif",
+    "x": 740.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/ravine.avif",
+    "of": "web/ravine.avif",
+    "x": 740.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/bend.avif",
+    "of": "web/bend.avif",
+    "x": 740.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/mist.avif",
+    "of": "web/mist.avif",
+    "x": 740.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/rise.avif",
+    "of": "web/rise.avif",
+    "x": 740.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/lamp@a.avif",
+    "of": "web/lamp@a.avif",
+    "x": 740.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/lamp@b.avif",
+    "of": "web/lamp@b.avif",
+    "x": 740.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/quiet.avif",
+    "of": "web/quiet.avif",
+    "x": 740.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/fringe.avif",
+    "of": "web/fringe.avif",
+    "x": 740.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/silk.avif",
+    "of": "web/silk.avif",
+    "x": 2690,
+    "y": 1065,
+    "w": 210,
+    "h": 160
+   },
+   {
+    "file": "small/bend-bank.avif",
+    "of": "web/bend-bank.avif",
+    "x": 740.0,
+    "y": 15,
+    "w": 1280.0,
+    "h": 930
+   },
+   {
+    "file": "small/single-reed.avif",
+    "of": "web/single-reed.avif",
+    "x": 740.0,
+    "y": 265,
+    "w": 260.0,
+    "h": 340
+   },
+   {
+    "file": "small/high-reeds.avif",
+    "of": "web/high-reeds.avif",
+    "x": 740.0,
+    "y": 290,
+    "w": 445.0,
+    "h": 425
+   },
+   {
+    "file": "small/behind-stone.avif",
+    "of": "web/behind-stone.avif",
+    "x": 1300,
+    "y": 300,
+    "w": 565,
+    "h": 425
+   },
+   {
+    "file": "small/bend-reeds.avif",
+    "of": "web/bend-reeds.avif",
+    "x": 1905,
+    "y": 610,
+    "w": 260,
+    "h": 190
+   },
+   {
+    "file": "small/bend-pod.avif",
+    "of": "web/bend-pod.avif",
+    "x": 1710,
+    "y": 505,
+    "w": 165,
+    "h": 220
+   },
+   {
+    "file": "small/bend-pod@a.avif",
+    "of": "web/bend-pod@a.avif",
+    "x": 1710,
+    "y": 505,
+    "w": 165,
+    "h": 220
+   },
+   {
+    "file": "small/bend-pod@b.avif",
+    "of": "web/bend-pod@b.avif",
+    "x": 1710,
+    "y": 505,
+    "w": 165,
+    "h": 220
+   },
+   {
+    "file": "small/rise-bank.avif",
+    "of": "web/rise-bank.avif",
+    "x": 740.0,
+    "y": 500,
+    "w": 1430.0,
+    "h": 1090
+   },
+   {
+    "file": "small/indigo.avif",
+    "of": "web/indigo.avif",
+    "x": 740.0,
+    "y": 390,
+    "w": 460.0,
+    "h": 670
+   },
+   {
+    "file": "small/teal.avif",
+    "of": "web/teal.avif",
+    "x": 1075,
+    "y": 660,
+    "w": 530,
+    "h": 420
+   },
+   {
+    "file": "small/cattail.avif",
+    "of": "web/cattail.avif",
+    "x": 970,
+    "y": 330,
+    "w": 170,
+    "h": 655
+   },
+   {
+    "file": "small/rise-rocks.avif",
+    "of": "web/rise-rocks.avif",
+    "x": 1020,
+    "y": 810,
+    "w": 610,
+    "h": 275
+   },
+   {
+    "file": "small/arch.avif",
+    "of": "web/arch.avif",
+    "x": 740.0,
+    "y": 260,
+    "w": 400.0,
+    "h": 880
+   },
+   {
+    "file": "small/fan.avif",
+    "of": "web/fan.avif",
+    "x": 740.0,
+    "y": 665,
+    "w": 35.0,
+    "h": 690
+   },
+   {
+    "file": "small/fan@a.avif",
+    "of": "web/fan@a.avif",
+    "x": 740.0,
+    "y": 665,
+    "w": 35.0,
+    "h": 690
+   },
+   {
+    "file": "small/fan@b.avif",
+    "of": "web/fan@b.avif",
+    "x": 740.0,
+    "y": 665,
+    "w": 35.0,
+    "h": 690
+   },
+   {
+    "file": "small/shore@a.avif",
+    "of": "web/shore@a.avif",
+    "x": 2730,
+    "y": 365,
+    "w": 230.0,
+    "h": 320
+   },
+   {
+    "file": "small/shore@b.avif",
+    "of": "web/shore@b.avif",
+    "x": 2730,
+    "y": 365,
+    "w": 230.0,
+    "h": 320
+   },
+   {
+    "file": "small/terrace@a.avif",
+    "of": "web/terrace@a.avif",
+    "x": 1960,
+    "y": 440,
+    "w": 1000.0,
+    "h": 610
+   },
+   {
+    "file": "small/terrace@b.avif",
+    "of": "web/terrace@b.avif",
+    "x": 1960,
+    "y": 440,
+    "w": 1000.0,
+    "h": 610
+   },
+   {
+    "file": "small/turn@a.avif",
+    "of": "web/turn@a.avif",
+    "x": 1540,
+    "y": 620,
+    "w": 515,
+    "h": 255
+   },
+   {
+    "file": "small/turn@b.avif",
+    "of": "web/turn@b.avif",
+    "x": 1540,
+    "y": 620,
+    "w": 515,
+    "h": 255
+   },
+   {
+    "file": "small/lip.avif",
+    "of": "web/lip.avif",
+    "x": 740.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   }
+  ]
+ }
+}

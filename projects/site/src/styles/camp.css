@@ -1,0 +1,645 @@
+/* The opening: one painting of 3840 x 2160, whose own pixels everything here is measured in. --unit is the size of one of them on this
+   screen, and --x and --line say where the middle of the fire and the horizon are. Nothing that belongs to the painting is placed in any other
+   way, or it would float. On a tall screen the same things stand closer together: each group has a --name-size, which takes it nearer or
+   further away along the ground, and --name-right and --name-low. src/scripts/camp.js reads the same numbers for the canvases */
+.camp {
+    container: camp / size;
+    position: relative;
+    /* A line grows with phone text scaling too, even where rem stays the same */
+    font-size: 1rem;
+    line-height: 1;
+    height: clamp(32lh, 100svh, 2160px);
+}
+.scene {
+    --unit: calc(100cqh / 2160);
+    --x: calc(50cqw - 8 * var(--unit));
+    --line: calc(var(--unit) * 1050);
+    /* Where the painting at rest begins, and how large it is, in its own pixels */
+    --still-left: -294;
+    --still-top: 0;
+    --still-wide: 4428;
+    --still-high: 2160;
+    /* How far a usual screen of this shape reaches from the middle of the fire, to the left, to the right and down from the horizon. What frames
+       the camp stands there on all of them, in the first picture as in the living camp */
+    --first-left: 1912;
+    --first-right: 1928;
+    --first-below: 1110;
+    --wood-right: -60;
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+    isolation: isolate;
+    background: linear-gradient(#0d0b2c, #2a1a5c 46%, #15102e 60%, #070818);
+}
+.painting {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+.painting-front {
+    z-index: 2;
+}
+.painting canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+/* The whole camp as one picture, until the living one can take its place, which looks the same. Nothing fades in */
+.first {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    overflow: clip;
+    pointer-events: none;
+}
+.first img {
+    position: absolute;
+    left: calc(var(--x) + (var(--still-left) - 1912) * var(--unit));
+    top: calc(var(--line) + (var(--still-top) - 1050) * var(--unit));
+    width: calc(var(--still-wide) * var(--unit));
+    max-width: none;
+    height: calc(var(--still-high) * var(--unit));
+    background-size: 100% 100%;
+}
+.alive .first {
+    display: none;
+}
+/* Not to be seen yet, but the two can be pressed already */
+.scene:not(.alive) :is(.painting, .figure) {
+    opacity: 0;
+}
+/* The ground goes on below the camp, and the light of the fire ends before it does */
+.scene::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    z-index: 2;
+    height: 15cqh;
+    background: linear-gradient(transparent, var(--night));
+    pointer-events: none;
+}
+.ruler {
+    position: absolute;
+    left: var(--x);
+    top: var(--line);
+    width: calc(var(--unit) * 1000);
+}
+
+/* ---------- what stands in the painting ---------- */
+.figure,
+.label,
+.flames,
+.fire,
+.seat {
+    position: absolute;
+    left: calc(var(--x) + ((var(--at-x) - 1912) * var(--size, 1) + var(--right, 0)) * var(--unit));
+    top: calc(var(--line) + ((var(--at-y) - 1050) * var(--size, 1) + var(--low, 0)) * var(--unit));
+}
+.figure,
+.flames,
+.fire {
+    width: calc(var(--wide) * var(--size, 1) * var(--unit));
+    height: calc(var(--high) * var(--size, 1) * var(--unit));
+}
+.guest-1 {
+    --size: var(--conductor-size, 1);
+    --right: var(--conductor-right, 0);
+    --low: var(--conductor-low, 0);
+    --label-x: 1060;
+}
+.guest-2 {
+    --size: var(--robot-size, 1);
+    --right: var(--robot-right, 0);
+    --low: var(--robot-low, 0);
+    --label-x: 2975;
+}
+.guest-1 .figure {
+    --at-x: 849.8;
+    --at-y: 721.8;
+    --wide: 608.5;
+    --high: 873.2;
+}
+.guest-2 .figure {
+    --at-x: 2327;
+    --at-y: 763;
+    --wide: 769;
+    --high: 844;
+}
+.flames {
+    --size: var(--fire-size, 1);
+    --right: var(--fire-right, 0);
+    --low: var(--fire-low, 0);
+    --at-x: 1640;
+    --at-y: 1080;
+    --wide: 560;
+    --high: 480;
+}
+.fire {
+    --size: var(--wood-size, 1);
+    --right: var(--wood-right, 0);
+    --low: var(--wood-low, 0);
+    --at-x: 2360;
+    --at-y: 1570;
+    --wide: 440;
+    --high: 340;
+}
+.seat {
+    --size: var(--bench-size, 1);
+    --right: var(--bench-right, 0);
+    --low: var(--bench-low, 0);
+    --at-x: 1747;
+    --at-y: 2052;
+}
+
+/* ---------- what it says ---------- */
+.opening {
+    position: absolute;
+    top: calc(var(--unit) * 92);
+    left: 0;
+    right: 0;
+    z-index: 3;
+    margin-inline: auto;
+    width: fit-content;
+    max-width: calc(100% - 32px);
+    text-align: center;
+}
+.opening h1 {
+    width: fit-content;
+    margin: 0 auto;
+    font-size: max(1.875rem, var(--unit) * 204);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 0.95;
+    color: #f6f1ff;
+}
+.opening p {
+    margin: 0.3em 0 0;
+    font-size: max(1.0625rem, var(--unit) * 61);
+    font-weight: 500;
+    line-height: 1.35;
+    color: #f6f1ff;
+    text-wrap: balance;
+}
+/* A shadow of its own for each word would fall on the word before it */
+.opening,
+.label,
+.seat span {
+    filter: drop-shadow(0 max(1px, calc(var(--unit) * 3)) max(1.5px, calc(var(--unit) * 5)) #070620)
+        drop-shadow(0 0 max(5px, calc(var(--unit) * 22)) #070620e6);
+}
+.seat span {
+    display: block;
+}
+
+/* ---------- who sits at the fire ---------- */
+.guest {
+    color: #f6f1ff;
+    text-decoration: none;
+}
+.figure {
+    z-index: 1;
+}
+.figure > * {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.fx-conductor {
+    position: relative;
+    display: block;
+}
+.fx-art {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.fx-face {
+    position: absolute;
+}
+.fx-conductor[data-drawn] > :not(.drawn) {
+    visibility: hidden;
+}
+.object {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.part {
+    position: absolute;
+    max-width: none;
+}
+.label {
+    --at-x: var(--label-x);
+    --at-y: 1628;
+    z-index: 3;
+    width: max-content;
+    text-align: center;
+    line-height: 1.1;
+    translate: -50% 0;
+}
+.label .mark {
+    display: block;
+    font-size: max(1.125rem, var(--unit) * 96);
+    line-height: 1.05;
+}
+.role {
+    display: block;
+    margin-top: 0.15em;
+    font-size: max(0.9375rem, var(--unit) * 58);
+    font-weight: 500;
+}
+.label::after {
+    content: "";
+    position: absolute;
+    inset: -6px -14px;
+}
+
+/* ---------- the fire ---------- */
+.flames,
+.fire {
+    z-index: 3;
+    cursor: pointer;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+/* Where the robot's hand is before the flames, the robot takes the press */
+.flames {
+    z-index: 0;
+}
+.fire {
+    z-index: 4;
+    padding: 0;
+    border: 0;
+    border-radius: calc(var(--unit) * 54);
+    background: none;
+}
+/* Large enough for a finger on every screen */
+.fire::after {
+    content: "";
+    position: absolute;
+    inset: 50% auto auto 50%;
+    width: max(100%, 48px);
+    height: max(100%, 48px);
+    translate: -50% -50%;
+}
+.fire:focus-visible {
+    outline: 3px solid #8af0ff;
+    outline-offset: 3px;
+}
+.fire:is(:disabled, [aria-disabled="true"]) {
+    cursor: default;
+}
+
+/* ---------- the free seat ---------- */
+.seat {
+    z-index: 3;
+    width: max-content;
+    color: #ffe6bd;
+    font-size: max(1.125rem, var(--unit) * 67);
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    translate: -50% -50%;
+}
+/* The bench belongs to it */
+.seat::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -12px;
+    width: max(calc(var(--unit) * var(--size) * 830), 100%);
+    height: calc(var(--unit) * var(--size) * 500);
+    translate: calc(-50% + var(--unit) * 10) 0;
+}
+
+/* ---------- the switch for motion ---------- */
+.motion:not([hidden]) {
+    position: absolute;
+    z-index: 4;
+    top: calc(env(safe-area-inset-top) + 8px);
+    right: calc(env(safe-area-inset-right) + max(18px, 2cqw));
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 44px;
+    font: inherit;
+    font-size: max(0.9375rem, 1.65cqh);
+    color: #e2e5ff;
+    text-shadow: 0 1px 5px #05061a;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+}
+/* Without script there is nothing to switch. Its state is that of the page, which is known before the first paint */
+html:not(.scripted) .motion {
+    display: none;
+}
+.motion i {
+    position: relative;
+    width: 36px;
+    height: 20px;
+    border-radius: 999px;
+    background: #505574;
+}
+.motion i::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #fff;
+    transition: transform 180ms var(--ease);
+}
+html:not([data-still]) .motion i {
+    background: #6b57f0;
+}
+html:not([data-still]) .motion i::before {
+    transform: translateX(16px);
+}
+
+/* ---------- other wide screens: only the first picture is another one ---------- */
+@container camp (max-aspect-ratio: 3/2) {
+    .scene {
+        --still-left: 300;
+        --still-wide: 3240;
+        --first-left: 1432;
+        --first-right: 1448;
+    }
+}
+@container camp (min-aspect-ratio: 41/20) {
+    .scene {
+        --still-left: -996;
+        --still-wide: 5832;
+        --first-left: 2552;
+        --first-right: 2568;
+    }
+}
+
+/* Nearly as high as wide: the second name and the wood move closer together */
+@container camp (min-aspect-ratio: 27/25) and (max-aspect-ratio: 5/4) {
+    .scene {
+        --wood-size: 0.9;
+        --wood-right: -75;
+    }
+    .guest-2 {
+        --label-x: 2880;
+    }
+}
+
+/* ---------- tall, as a phone in the hand or an open foldable: the two sit further back, the fire and the bench come closer ---------- */
+@container camp (max-aspect-ratio: 27/25) {
+    .scene {
+        --unit: min(100cqw / 1660, 100cqh / 2420);
+        --line: 43cqh;
+        --x: 50cqw;
+        --still-left: 578.7;
+        --still-top: -616.7;
+        --still-wide: 2666.7;
+        --still-high: 4000;
+        --first-left: 830;
+        --first-right: 830;
+        --first-below: 1698;
+        --conductor-size: 0.72;
+        --conductor-right: 45;
+        --robot-size: 0.72;
+        /* Room for his key, also when he hops */
+        --robot-right: -88;
+        --bench-size: 1.2;
+        --bench-right: 60;
+        --bench-low: 90;
+        --wood-size: 0.9;
+        --wood-right: 17;
+        --wood-low: 170;
+        /* A little nearer, or the far galaxy would be cut in half above */
+        --sky-size: 1.25;
+        --hole-size: 0.82;
+        --lake-size: 0.82;
+        --moon-size: 0;
+        --planet-size: 0;
+        --leaves-left-size: 0;
+        --leaves-right-size: 0;
+    }
+    .guest-1 {
+        --label-x: 1152;
+    }
+    .guest-2 {
+        --label-x: 2738;
+    }
+    .opening {
+        top: max(env(safe-area-inset-top) + 52px, 7.5cqh);
+    }
+    .opening h1 {
+        font-size: max(1.875rem, min(11.9cqw, 8.4cqh));
+    }
+}
+
+/* An open foldable has more room at the sides than below */
+@container camp (min-aspect-ratio: 7/10) and (max-aspect-ratio: 27/25) {
+    .scene {
+        --first-left: 1089;
+        --first-right: 1089;
+        --first-below: 1379;
+        --conductor-right: -40;
+        --robot-right: 30;
+        --bench-size: 1.08;
+        --bench-right: 60;
+        --bench-low: 50;
+        --wood-size: 0.9;
+        --wood-right: 17;
+        --hole-size: 0.74;
+        --lake-size: 0.74;
+        --wood-low: 140;
+    }
+}
+
+/* ---------- wide and low, as a phone lying down: words and the seat on the left, the fire on the right ---------- */
+@media (max-height: 480px) and (min-aspect-ratio: 17/10) {
+    .camp {
+        height: max(20lh, 100svh);
+    }
+}
+@container camp (max-height: 480px) and (min-aspect-ratio: 17/10) {
+    .scene {
+        --unit: calc(100cqh / 1750);
+        --line: 46cqh;
+        --x: min(69cqw - env(safe-area-inset-right) * 0.5, 100cqw - 1030 * var(--unit) - env(safe-area-inset-right));
+        --still-left: -870;
+        --still-top: 245;
+        --still-wide: 4200;
+        --still-high: 1750;
+        --first-left: 2613;
+        --first-right: 1175;
+        --first-below: 945;
+        --conductor-size: 0.84;
+        --conductor-right: 40;
+        --robot-size: 0.84;
+        --robot-right: 0;
+        --bench-size: 0.76;
+        --bench-right: -1540;
+        --bench-low: 30;
+        --leaves-left-size: 0;
+        --leaves-right-size: 0;
+        --wood-size: 0.8;
+        --wood-right: -215;
+        --wood-low: 125;
+        --hole-size: 0.86;
+        --lake-size: 0.86;
+        --planet-size: 0;
+        --moon-size: 0;
+    }
+    .guest-1 {
+        --label-x: 1100;
+    }
+    .guest-2 {
+        --label-x: 2800;
+    }
+    .opening {
+        top: 15cqh;
+        left: max(env(safe-area-inset-left), 4cqw);
+        right: auto;
+        width: 36cqw;
+        text-align: left;
+    }
+    .opening h1 {
+        margin: 0;
+        font-size: min(5.2cqw, 14cqh);
+    }
+}
+
+/* ---------- a foldable with its hinge in the middle: nothing may lie on it ---------- */
+/* Open like a book: the words on the left half, the camp on the right one */
+@media (horizontal-viewport-segments: 2) {
+    .scene {
+        --half: env(viewport-segment-width 1 0, 50vw);
+        --unit: min(var(--half) / 1660, 100cqh / 2420);
+        --line: 43cqh;
+        --x: calc(env(viewport-segment-left 1 0, 50vw) + var(--half) * 0.5);
+        --still-left: -1037.2;
+        --still-top: 9.4;
+        --still-wide: 3900.1;
+        --still-high: 2420;
+        --first-left: 2840;
+        --first-right: 900;
+        --first-below: 1380;
+        --conductor-size: 0.72;
+        --conductor-right: 45;
+        --robot-size: 0.72;
+        --robot-right: -60;
+        --bench-size: 1.2;
+        --bench-right: 60;
+        --bench-low: 40;
+        --wood-size: 0.9;
+        --wood-right: 17;
+        --wood-low: 120;
+        --hole-size: 0.82;
+        --lake-size: 0.82;
+        --planet-size: 0;
+        --moon-size: 0;
+        --leaves-left-size: 0;
+        --leaves-right-size: 0;
+    }
+    .guest-1 {
+        --label-x: 1152;
+    }
+    .guest-2 {
+        --label-x: 2711;
+    }
+    .opening {
+        top: 13cqh;
+        right: auto;
+        width: calc(env(viewport-segment-right 0 0, 50vw) - 48px);
+        margin-left: 24px;
+    }
+    .opening h1 {
+        font-size: min(9cqh, env(viewport-segment-width 0 0, 50vw) * 0.13);
+    }
+}
+/* Standing on a table: the sky above the hinge, and below it everybody at the fire, with nobody's face on the hinge */
+@media (vertical-viewport-segments: 2) {
+    .scene {
+        --unit: min(100cqw / 1660, env(viewport-segment-height 0 1, 50vh) / 1660);
+        --line: calc(env(viewport-segment-top 0 1, 50vh) + 250 * var(--unit));
+        --x: 50cqw;
+        --still-left: -288;
+        --still-top: -1050;
+        --still-wide: 4400;
+        --still-high: 3510;
+        --first-left: 1107;
+        --first-right: 1107;
+        --first-below: 1410;
+        --conductor-size: 0.72;
+        --conductor-right: 45;
+        --robot-size: 0.72;
+        --robot-right: -88;
+        --bench-size: 1.2;
+        --bench-right: 60;
+        --bench-low: 40;
+        --wood-size: 0.9;
+        --wood-right: 17;
+        --wood-low: 120;
+        /* Nearer, so that the far galaxy is not behind the title */
+        --sky-size: 1.45;
+        /* All of it above the hinge */
+        --hole-size: 1;
+        --hole-low: -290;
+        --planet-size: 0;
+        --moon-size: 0;
+        --leaves-left-size: 0;
+        --leaves-right-size: 0;
+    }
+    .guest-1 {
+        --label-x: 1152;
+    }
+    .guest-2 {
+        --label-x: 2738;
+    }
+}
+
+/* ---------- what moves ---------- */
+.campfire {
+    position: relative;
+    display: block;
+}
+.campfire .flames {
+    inset: 0;
+    width: auto;
+    height: auto;
+    pointer-events: none;
+}
+.campfire :is(.campfire-flame-outer, .campfire-flame-middle, .campfire-flame-inner) {
+    transform-origin: 50% 100%;
+    animation: burn 2.3s ease-in-out infinite;
+}
+.campfire .campfire-flame-middle {
+    animation-duration: 1.7s;
+}
+.campfire .campfire-flame-inner {
+    animation-duration: 1.2s;
+}
+@keyframes burn {
+    0%,
+    100% {
+        transform: scale(1) skewX(0);
+    }
+    35% {
+        transform: scale(0.97, 1.05) skewX(-2.2deg);
+    }
+    70% {
+        transform: scale(1.025, 0.96) skewX(1.8deg);
+    }
+}
+[data-still] *,
+[data-still] *::before,
+[data-still] *::after {
+    animation: none !important;
+    transition: none !important;
+}

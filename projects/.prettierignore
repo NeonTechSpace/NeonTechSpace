@@ -1,0 +1,9 @@
+pnpm-lock.yaml
+# Astro's generated types and Wrangler state, which site/.gitignore lists
+site/.astro/
+site/.wrangler/
+site/www/.wrangler/
+# The living face of the conductor stays as NeonFlux keeps it, so a newer one can be copied over
+site/src/scripts/conductor-face.js
+# The painting and its list come as they are
+site/art-source/

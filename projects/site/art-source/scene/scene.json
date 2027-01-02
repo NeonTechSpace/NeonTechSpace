@@ -1,0 +1,78 @@
+{
+ "throw": {
+  "to": [
+   [
+    6,
+    112,
+    2120,
+    -13
+   ],
+   [
+    -62,
+    86,
+    2104,
+    17
+   ],
+   [
+    58,
+    90,
+    2100,
+    -24
+   ],
+   [
+    -8,
+    132,
+    2112,
+    8
+   ]
+  ],
+  "seconds": 0.8,
+  "holdFirst": 0.14,
+  "arc": 165,
+  "spin": "one turn backwards at constant speed, ends at the 4th number in degrees"
+ },
+ "layers": [
+  {
+   "order": 15,
+   "file": "wide/15-gem-moon.webp",
+   "name": "Gem moon",
+   "contains": [
+    "Gem moon"
+   ],
+   "x": 3219,
+   "y": 319,
+   "w": 224,
+   "h": 252,
+   "blend": "normal",
+   "opacity": 1.0,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.02
+  },
+  {
+   "order": 16,
+   "file": "wide/16-night-side-of-the-moon.webp",
+   "name": "Night side of the moon",
+   "contains": [
+    "Night side of the moon"
+   ],
+   "x": 3220,
+   "y": 320,
+   "w": 223,
+   "h": 251,
+   "blend": "multiply",
+   "opacity": 0.45,
+   "g": [
+    0.0,
+    0.0,
+    10.4
+   ],
+   "kind": "sky",
+   "depth": 0.02
+  }
+ ]
+}

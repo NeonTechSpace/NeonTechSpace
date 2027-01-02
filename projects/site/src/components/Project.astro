@@ -1,0 +1,31 @@
+---
+// What a project is, and the things it can do with the guide to each. Projects stand beside each other as far as there is room
+import { render } from "astro:content"
+import Name from "./Name.astro"
+import Toy from "./Toy.astro"
+
+const { project } = Astro.props
+const { name, role, wordmark, site, code, start, color, things } = project.data
+const { Content } = await render(project)
+---
+
+<article class="project" id={project.id} style={`--c:${color}`}>
+    <h2><Name {name} {wordmark} /><span class="role">{role}</span></h2>
+    <Content />
+    <div class="ways">
+        <a class="main" href={site}>Visit {name}</a>
+        <a class="quiet" href={start.href} aria-label={`${start.name}, ${name}`}><span>{start.name}</span></a>
+        <a class="quiet" href={code} aria-label={`Code of ${name}`}><span>Code</span></a>
+    </div>
+    <ul class="things">
+        {things.map((thing) => (
+            <li>
+                <Toy of={thing.toy} />
+                <div>
+                    <h3><a href={thing.href}>{thing.name}</a></h3>
+                    <p>{thing.text}</p>
+                </div>
+            </li>
+        ))}
+    </ul>
+</article>

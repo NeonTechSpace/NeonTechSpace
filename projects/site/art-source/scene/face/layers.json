@@ -1,0 +1,331 @@
+{
+ "about": "Approved layers stay in final/mascot/layers. The new passes lie here. depth: 0 far inside, 1 the face, above 1 the front pane",
+ "order": [
+  {
+   "name": "frame",
+   "file": "layers/frame.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "new": false
+  },
+  {
+   "name": "atmosphere",
+   "file": "layers/atmosphere.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "note": "unchanged original, its alpha is the shape of the glass",
+   "new": false
+  },
+  {
+   "name": "cap-shade",
+   "file": "layers/cap-shade.png",
+   "blend": "normal",
+   "opacity": 0.42,
+   "group": "Sky",
+   "note": "shade of the cap in the glass",
+   "new": false
+  },
+  {
+   "name": "evening-violet",
+   "file": "layers/evening-violet.png",
+   "blend": "screen",
+   "opacity": 0.32,
+   "group": "Sky",
+   "new": false
+  },
+  {
+   "name": "cloud-far",
+   "file": "layers/cloud-far.png",
+   "blend": "screen",
+   "opacity": 0.34,
+   "depth": 0.15,
+   "note": "clouds deep inside",
+   "new": true
+  },
+  {
+   "name": "evening-rose",
+   "file": "layers/evening-rose.png",
+   "blend": "screen",
+   "opacity": 0.25,
+   "group": "Sky",
+   "new": false
+  },
+  {
+   "name": "evening-gold",
+   "file": "layers/evening-gold.png",
+   "blend": "screen",
+   "opacity": 0.4,
+   "group": "Sky",
+   "new": false
+  },
+  {
+   "name": "hole-halo",
+   "file": "layers/hole-halo.png",
+   "blend": "screen",
+   "opacity": 0.45,
+   "group": "Sky",
+   "note": "warm light around the black hole",
+   "new": false
+  },
+  {
+   "name": "stars-extra",
+   "file": "layers/stars-extra.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "group": "Sky",
+   "new": false
+  },
+  {
+   "name": "cloud-near",
+   "file": "layers/cloud-near.png",
+   "blend": "screen",
+   "opacity": 0.26,
+   "depth": 0.3,
+   "note": "nearer cloud",
+   "new": true
+  },
+  {
+   "name": "water-far-body",
+   "file": "layers/water-far-body.png",
+   "blend": "normal",
+   "opacity": 0.9,
+   "group": "Water, far",
+   "new": false
+  },
+  {
+   "name": "water-far-light",
+   "file": "layers/water-far-light.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "group": "Water, far",
+   "new": false
+  },
+  {
+   "name": "water-far-crest",
+   "file": "layers/water-far-crest.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "group": "Water, far",
+   "new": false
+  },
+  {
+   "name": "water-mid-body",
+   "file": "layers/water-mid-body.png",
+   "blend": "normal",
+   "opacity": 0.9,
+   "group": "Water, mid",
+   "new": false
+  },
+  {
+   "name": "water-mid-light",
+   "file": "layers/water-mid-light.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "group": "Water, mid",
+   "new": false
+  },
+  {
+   "name": "water-mid-crest",
+   "file": "layers/water-mid-crest.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "group": "Water, mid",
+   "new": false
+  },
+  {
+   "name": "black-hole",
+   "file": "layers/black-hole.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "note": "unchanged original",
+   "new": false
+  },
+  {
+   "name": "hole-gold-rim",
+   "file": "layers/hole-gold-rim.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "note": "gold light on the rim, over the unchanged hole",
+   "new": false
+  },
+  {
+   "name": "water-near-body",
+   "file": "layers/water-near-body.png",
+   "blend": "normal",
+   "opacity": 0.93,
+   "group": "Water, near",
+   "new": false
+  },
+  {
+   "name": "water-near-light",
+   "file": "layers/water-near-light.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "group": "Water, near",
+   "new": false
+  },
+  {
+   "name": "water-near-crest",
+   "file": "layers/water-near-crest.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "group": "Water, near",
+   "new": false
+  },
+  {
+   "name": "room-shade",
+   "file": "layers/room-shade.png",
+   "blend": "normal",
+   "opacity": 0.72,
+   "depth": 0.5,
+   "note": "the walls throw their shade into the room",
+   "new": true
+  },
+  {
+   "name": "glass-wall",
+   "file": "layers/glass-wall.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "depth": 0.85,
+   "note": "inner walls of the glass box, they turn the flat pane into a room",
+   "new": true
+  },
+  {
+   "name": "glass-inner-edge",
+   "file": "layers/glass-inner-edge.png",
+   "blend": "screen",
+   "opacity": 0.4,
+   "depth": 0.85,
+   "note": "where the walls end",
+   "new": true
+  },
+  {
+   "name": "face-glow",
+   "file": "layers/face-glow.png",
+   "blend": "screen",
+   "opacity": 0.2,
+   "depth": 0.5,
+   "note": "light the face gives to the air around it",
+   "new": true
+  },
+  {
+   "name": "eyes",
+   "file": "layers/eyes.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "note": "unchanged original",
+   "new": false
+  },
+  {
+   "name": "eyes-light",
+   "file": "layers/eyes-light.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "group": "Eyes",
+   "new": false
+  },
+  {
+   "name": "eyes-water",
+   "file": "layers/eyes-water.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "group": "Eyes",
+   "new": false
+  },
+  {
+   "name": "eyes-shine",
+   "file": "layers/eyes-shine.png",
+   "blend": "normal",
+   "opacity": 0.96,
+   "group": "Eyes",
+   "new": false
+  },
+  {
+   "name": "brow-cyan",
+   "file": "layers/brow-cyan.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "note": "unchanged original",
+   "new": false
+  },
+  {
+   "name": "brow-violet",
+   "file": "layers/brow-violet.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "note": "unchanged original",
+   "new": false
+  },
+  {
+   "name": "waves",
+   "file": "layers/waves.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "note": "unchanged original",
+   "new": false
+  },
+  {
+   "name": "crescents",
+   "file": "layers/crescents.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "note": "unchanged original",
+   "new": false
+  },
+  {
+   "name": "face-volume",
+   "file": "layers/face-volume.png",
+   "blend": "normal",
+   "opacity": 0.52,
+   "depth": 1.0,
+   "note": "the side of each piece that turns away from the light",
+   "new": true
+  },
+  {
+   "name": "face-light",
+   "file": "layers/face-light.png",
+   "blend": "screen",
+   "opacity": 0.42,
+   "depth": 1.0,
+   "note": "light on the upper left edge of each piece",
+   "new": true
+  },
+  {
+   "name": "glass-reflections",
+   "file": "layers/glass-reflections.png",
+   "blend": "screen",
+   "opacity": 1.0,
+   "note": "unchanged original",
+   "new": false
+  },
+  {
+   "name": "cap-shadow",
+   "file": "layers/cap-shadow.png",
+   "blend": "normal",
+   "opacity": 0.92,
+   "note": "shadow the cap throws on the head",
+   "new": false
+  },
+  {
+   "name": "cap",
+   "file": "layers/cap.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "new": false
+  },
+  {
+   "name": "bow-shadow",
+   "file": "layers/bow-shadow.png",
+   "blend": "normal",
+   "opacity": 0.92,
+   "new": false
+  },
+  {
+   "name": "bow",
+   "file": "layers/bow.png",
+   "blend": "normal",
+   "opacity": 1.0,
+   "new": false
+  }
+ ]
+}

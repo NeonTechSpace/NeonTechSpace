@@ -1,0 +1,56 @@
+---
+// The painted camp. The first two projects sit at the fire, and one seat is free
+// Everything here stands still and complete without script, as one picture of all of it. Until that is there, a tiny one of the same colors shows.
+// src/scripts/camp.js draws the same painting on two canvases, one behind the living figures and one in front of them, and shows it in one step
+import first from "../first.json"
+import Guest from "./Guest.astro"
+import { shapes } from "../shapes.js"
+import Name from "./Name.astro"
+
+const { title, projects } = Astro.props
+// More would crowd the fire on a phone. Every project still has its own place further down
+const GUESTS = 2
+const guests = projects.slice(0, GUESTS)
+---
+
+<section class="camp" id="camp" aria-label={title}>
+    <div class="scene">
+        {["back", "front"].map((side) => (
+            <div class={`painting painting-${side}`} aria-hidden="true">
+                <canvas class={`stage-${side}`}></canvas>
+            </div>
+        ))}
+        <Fragment set:html={`<style>${shapes.toReversed().map(({ name, media }) => `@media ${media ?? "all"}{.first img{background-image:url(${first[name]})}}`).join("")}</style>`} />
+        <picture class="first" aria-hidden="true">
+            {shapes.slice(0, -1).map(({ media, src, srcset, sizes }) => <source media={media} srcset={srcset ?? src} sizes={sizes} />)}
+            <img src={shapes.at(-1).src} srcset={shapes.at(-1).srcset} sizes={shapes.at(-1).sizes} alt="" draggable="false" fetchpriority="high" />
+        </picture>
+        {/* Where the middle of the fire and the horizon are, and a thousand pixels of the painting. src/scripts/camp.js reads it */}
+        <i class="ruler"></i>
+        <div class="opening">
+            <h1>{title.split(/(?=[A-Z])/).map((part, i) => <>{i > 0 && <wbr />}{part}</>)}</h1>
+            <slot />
+        </div>
+        {
+            guests.map(({ id, data }, i) => (
+                <a class={`guest guest-${i + 1}`} href={`#${id}`}>
+                    <span class="figure">
+                        <Guest who={data.guest} />
+                    </span>
+                    <span class="label">
+                        <Name name={data.name} wordmark={data.wordmark} />
+                        <span class="role">{data.role}</span>
+                    </span>
+                </a>
+            ))
+        }
+        <i class="flames" aria-hidden="true"></i>
+        {/* No words at the fire: the stack of wood is the button */}
+        <button class="fire" type="button" id="fire" aria-label="Put a piece of wood on the fire" disabled></button>
+        <a class="seat" href="#seat">
+            <span>This seat is yours</span>
+        </a>
+        <button class="motion" id="motion" type="button" role="switch" aria-checked="false" aria-label="Motion">Motion<i></i></button>
+        <p class="sr-only" id="told" aria-live="polite"></p>
+    </div>
+</section>

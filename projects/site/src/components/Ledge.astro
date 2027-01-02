@@ -1,0 +1,8 @@
+---
+// A part of the page below the camp, with a painted place behind it where there is one
+const { class: className, ...rest } = Astro.props
+---
+
+<section class:list={["ledge", className]} {...rest}>
+    <slot />
+</section>

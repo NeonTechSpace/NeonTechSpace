@@ -1,0 +1,16 @@
+---
+// A painted place behind a part of the page. The picture stands there by itself, and src/scripts/place.js gives it its depth once it comes near
+import places from "../places.json"
+
+const { name } = Astro.props
+const files = import.meta.glob("../packs/place-*.avif", { query: "?url", import: "default", eager: true })
+const url = (size) => files[`../packs/place-${name}-${size}.avif`]
+const { boxes } = places[name]
+---
+
+<div class="place" data-place={name} aria-hidden="true" style={`--from:${boxes.normal[0]};--from-small:${boxes.small[0]}`}>
+    {/* Only the one for this screen loads. A phone gets the other as well later on, so that it is there when somebody turns it */}
+    {["normal", "small"].map((size) => (
+        <img class={`place-${size}`} src={url(size)} alt="" width={boxes[size][2]} height={boxes[size][3]} loading="lazy" decoding="async" draggable="false" />
+    ))}
+</div>

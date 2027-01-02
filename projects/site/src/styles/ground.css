@@ -1,0 +1,297 @@
+/* What lies below the camp: words, the projects, and two painted places behind them */
+:root {
+    /* How tall a painted place is */
+    --tall: min(max(17.8vw + 344px, 41.67vw), max(82svh, 27.6vw));
+}
+main {
+    overflow-x: clip;
+}
+.hello,
+.ledge {
+    position: relative;
+    isolation: isolate;
+    padding-inline: var(--side);
+}
+:is(.hello, .project, .join) p {
+    margin: 0.7em 0 0;
+    max-width: 38em;
+    color: #d9ddf4;
+}
+:is(.hello, .join) p a {
+    color: #fff;
+    --dim: rgb(255 255 255 / 0.5);
+}
+
+/* ---------- hello, still in the light of the fire ---------- */
+.hello {
+    padding-block: clamp(20px, 4svh, 52px) clamp(36px, 5vw, 76px);
+}
+.hello h2,
+.join h2 {
+    color: #ffe3bd;
+}
+
+/* ---------- the projects, side by side where there is room ---------- */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+    gap: 0 clamp(40px, 6vw, 130px);
+    /* The place is seen first. The words begin where it is calm */
+    padding-top: calc(var(--tall) * 0.56);
+    padding-bottom: clamp(44px, 6vw, 96px);
+}
+/* Their titles, words, buttons and objects stand in the same rows, however long each text is */
+.project {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    align-content: start;
+    scroll-margin-top: 28px;
+}
+.project + .project {
+    margin-top: 56px;
+}
+.project h2 {
+    font-size: clamp(2.3rem, 1.6rem + 2.3vw, 5.2rem);
+}
+/* Both names take the same height, though each has a typeface of its own */
+.project h2 .mark {
+    display: block;
+    height: 1.08em;
+}
+.project .role {
+    display: block;
+    margin-top: 0.35em;
+    color: #e9ebfd;
+    font-size: clamp(1.15rem, 1rem + 0.45vw, 2rem);
+    font-weight: 450;
+    letter-spacing: 0;
+}
+.project .ways {
+    margin-top: 20px;
+}
+
+/* ---------- what each can do: painted objects lying on the ground, each beside its sentence ---------- */
+.things {
+    display: grid;
+    gap: clamp(20px, 1.5vw, 34px);
+    align-content: start;
+    margin: clamp(30px, 3vw, 56px) 0 0;
+    padding: 0;
+    list-style: none;
+}
+.things li {
+    position: relative;
+    display: grid;
+    grid-template-columns: clamp(80px, 5.4vw, 128px) 1fr;
+    gap: clamp(16px, 1.5vw, 30px);
+    align-items: center;
+    /* A title and two lines, so that the rows of two projects stay level */
+    min-height: 6.1em;
+}
+.things .toy {
+    width: 100%;
+    max-height: clamp(88px, 5.9vw, 140px);
+    margin: auto;
+    cursor: pointer;
+    /* It lies over the link of its row, so a press on it still plays with it */
+    z-index: 1;
+}
+.things h3 {
+    font-size: 1.2em;
+}
+.things h3 a {
+    display: inline-block;
+    padding-top: 4px;
+    /* Its frame must not cut through the sentence under it */
+    margin-bottom: 0;
+    color: color-mix(in srgb, rgb(var(--c)) 84%, white);
+    --dim: rgb(var(--c) / 0.45);
+}
+/* The whole row answers to the mouse, so the whole row is the link */
+.things h3 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+.things p {
+    margin: 8px 0 0;
+    color: var(--soft);
+}
+/* ---------- how to join in ---------- */
+.join {
+    padding-top: clamp(40px, 5vw, 90px);
+}
+.join .ways {
+    margin-top: 24px;
+}
+
+/* ---------- a painted place, as wide as the screen. src/scripts/place.js lays its sheets over the picture ---------- */
+.place {
+    /* Which place of the painting is in the middle of the screen, in its own pixels */
+    --middle: 1305;
+    --pixel: calc(var(--tall) / 1600);
+    position: relative;
+    z-index: -1;
+    grid-column: 1 / -1;
+    /* It begins under the last words, where it is dark and calm */
+    margin: 6px calc(var(--side) * -1) 0;
+    height: var(--tall);
+    overflow: clip;
+    pointer-events: none;
+}
+.place img {
+    position: absolute;
+    top: 0;
+    left: calc(50% + (var(--from) - var(--middle)) * var(--pixel));
+    width: auto;
+    max-width: none;
+    height: 100%;
+    aspect-ratio: 5960 / 1600;
+}
+.place .place-small {
+    left: calc(50% + (var(--from-small) - var(--middle)) * var(--pixel));
+    aspect-ratio: 2220 / 1600;
+}
+.place:not([data-turns]) .place-normal {
+    display: none;
+}
+.place-live {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--night);
+}
+/* The way down lies behind the projects */
+.projects .place {
+    --middle: 1840;
+    position: absolute;
+    /* In no cell of the grid, so that it reaches the edges of the screen */
+    grid-column: auto;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: 0;
+}
+/* Out of the night above, and into it again where the words are */
+.projects .place::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(var(--night), rgb(7 8 24 / 0.55) 7%, rgb(7 8 24 / 0) 24%),
+        linear-gradient(
+            rgb(7 8 24 / 0) 38%,
+            rgb(7 8 24 / 0.5) 56%,
+            rgb(7 8 24 / 0.68) 68%,
+            rgb(7 8 24 / 0.8) 84%,
+            var(--night)
+        );
+}
+@media (min-width: 600px) {
+    .join .place {
+        --middle: 1650;
+    }
+    .place:not([data-turns]) .place-normal {
+        display: block;
+    }
+    .place .place-small {
+        display: none;
+    }
+}
+@media (min-width: 1000px) {
+    .projects .place {
+        --middle: 1920;
+    }
+    .join .place {
+        --middle: 1920;
+        margin-top: calc(var(--tall) * -0.17);
+    }
+}
+@media (min-width: 1000px) {
+    .hello,
+    .join {
+        display: grid;
+        grid-template-columns: 1fr 1.5fr;
+        gap: clamp(28px, 5vw, 90px);
+    }
+    :is(.hello, .join) p:first-child {
+        margin-top: 0.2em;
+    }
+}
+
+@media (min-width: 1000px), (horizontal-viewport-segments: 2) {
+    .project + .project {
+        margin-top: 0;
+    }
+}
+
+/* ---------- the end ---------- */
+.foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 40px;
+    padding: 6px var(--side) calc(env(safe-area-inset-bottom) + 18px);
+    color: #aab0d3;
+    font-size: 0.95em;
+}
+.foot nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 24px;
+}
+.foot a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--soft);
+    text-decoration: none;
+}
+.foot p {
+    margin: 0;
+}
+.lost {
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    gap: 10px;
+    min-height: 100svh;
+    padding: 32px var(--side);
+    text-align: center;
+}
+.lost .campfire {
+    width: min(52vw, 260px);
+}
+.lost h1 {
+    margin: 18px 0 0;
+    font-size: clamp(2rem, 1.6rem + 2vw, 3.6rem);
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+}
+.lost p {
+    margin: 0 0 14px;
+    color: var(--soft);
+}
+
+/* ---------- a fold that stands upright: two columns that meet at the hinge, so nothing to read lies on it ---------- */
+@media (horizontal-viewport-segments: 2) {
+    :root {
+        --left: env(viewport-segment-right 0 0, 50vw);
+        --right: env(viewport-segment-left 1 0, 50vw);
+        --side: max(24px, env(safe-area-inset-left), env(safe-area-inset-right));
+    }
+    .hello,
+    .projects,
+    .join {
+        display: grid;
+        grid-template-columns: calc(var(--left) - var(--side) - 20px) minmax(0, 1fr);
+        column-gap: calc(var(--right) - var(--left) + 40px);
+    }
+    .project .ways {
+        column-gap: 14px;
+    }
+}

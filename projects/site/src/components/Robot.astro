@@ -1,0 +1,74 @@
+---
+import art from "../art.json"
+import "../styles/toys.css"
+
+import key from "../packs/key.avif?url"
+import sheet from "../packs/robot.avif?url"
+
+// The front and side of the marshmallows use the same picture. As one turns edge-on, we see the other
+const { stick } = art
+// All parts lie on one sheet
+const paint = (name) => {
+    const { left, top, wide, high, size, place } = art.robot.parts.find(({ part }) => part === name)
+    return {
+        class: `robot-part robot-${name}`,
+        style: `left:${left}%;top:${top}%;width:${wide}%;height:${high}%;background-size:${size};background-position:${place}`,
+    }
+}
+const turning = art.robot.key
+// Only what lies on his screen can be mirrored in it
+const glass = art.robot.parts.find(({ part }) => part === "screen")
+---
+
+<span class="robot" data-robot aria-hidden="true" style={`aspect-ratio:${art.robot.ratio};--sheet:url(${sheet});--key:url(${key})`}>
+    <span class="robot-joint" data-joint="hop">
+        <i {...paint("left-foot")}></i>
+        <i {...paint("left-leg")} data-joint="leftLeg"></i>
+        <i {...paint("right-foot")}></i>
+        <i {...paint("right-leg")} data-joint="rightLeg"></i>
+        <span class="robot-joint" data-joint="hips">
+            <span class="robot-joint" data-joint="chest">
+                <span class="robot-joint" data-joint="reach">
+                    <i {...paint("left-shoulder")}></i>
+                    <span class="robot-joint" data-joint="elbow">
+                        <span class="robot-joint" data-joint="grip">
+                            <img class="robot-stick" data-joint="stick" src="/art/robot/stick.avif" {...stick} alt="" draggable="false" />
+                            <img class="robot-stick robot-side" data-joint="side" src="/art/robot/stick.avif" {...stick} alt="" draggable="false" />
+                            <i {...paint("left-claw")}></i>
+                        </span>
+                        <i {...paint("left-forearm")}></i>
+                    </span>
+                </span>
+                <i {...paint("body")}></i>
+                <i {...paint("medallion")}></i>
+                <i {...paint("chest-shade")}></i>
+                <span class="robot-joint" data-joint="neck">
+                    <i {...paint("neck")}></i>
+                    <span class="robot-joint" data-joint="head">
+                        <i {...paint("head")}></i>
+                        <i {...paint("face")}></i>
+                        <i {...paint("screen")}></i>
+                        <i {...paint("left-eye")} data-joint="leftEye"></i>
+                        <i {...paint("right-eye")} data-joint="rightEye"></i>
+                        <span class="robot-glass" style={`left:${glass.left}%;top:${glass.top}%;width:${glass.wide}%;height:${glass.high}%;mask-size:${glass.size};mask-position:${glass.place}`}>
+                            <span class="robot-joint" data-joint="mirror"><img class="robot-flame" src="/art/robot/flame.avif" alt="" draggable="false" /></span>
+                        </span>
+                        <span class="robot-joint" data-joint="mast">
+                            <i {...paint("antenna")}></i>
+                            <i {...paint("antenna-star")} data-joint="star"></i>
+                        </span>
+                        <i {...paint("axle")}></i>
+                        <i class="robot-key" data-key={`${turning.columns} ${turning.rows}`} style={`left:${turning.left}%;top:${turning.top}%;width:${turning.wide}%;height:${turning.high}%;background-size:${turning.columns * 100}% ${turning.rows * 100}%`}></i>
+                    </span>
+                </span>
+                <span class="robot-joint" data-joint="balance">
+                    <i {...paint("right-shoulder")}></i>
+                    <span class="robot-joint" data-joint="wave">
+                        <i {...paint("right-claw")} data-joint="wrist"></i>
+                        <i {...paint("right-forearm")}></i>
+                    </span>
+                </span>
+            </span>
+        </span>
+    </span>
+</span>

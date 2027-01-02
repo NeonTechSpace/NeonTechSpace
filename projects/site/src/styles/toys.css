@@ -1,0 +1,168 @@
+.toy,
+.robot {
+    position: relative;
+    display: block;
+    isolation: isolate;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+.toy-body,
+.robot-joint {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+.toy {
+    container-type: size;
+}
+/* A row may cap the height on a tall toy. Fit all its layers to the same painting */
+.toy-body {
+    margin: auto;
+    width: min(100cqw, 100cqh * var(--ratio));
+    height: min(100cqh, 100cqw / var(--ratio));
+}
+.toy-paint,
+.toy-lit {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+/* The same part with its own light on, painted. It comes quickly, and goes slowly as a lamp does */
+.toy-lit {
+    opacity: 0;
+    transition: opacity 800ms ease-in-out;
+}
+.toy.lit .toy-lit,
+li:has(:focus-visible) .toy-lit {
+    opacity: 1;
+    transition: opacity 260ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@media (hover: hover) {
+    li:hover .toy-lit {
+        opacity: 1;
+        transition: opacity 260ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+}
+[data-toy="trophy"] .toy-body {
+    transform-origin: 50% 96%;
+}
+[data-toy="headphones"] .toy-body {
+    transform-origin: 50% 10%;
+}
+.toy-part,
+.toy-paint,
+.toy-lit,
+.robot-part {
+    position: absolute;
+    display: block;
+    max-width: none;
+    max-height: none;
+    padding: 0;
+    border: 0;
+    pointer-events: none;
+    object-fit: contain;
+}
+.robot::before {
+    content: "";
+    position: absolute;
+    inset: -35%;
+    background: radial-gradient(closest-side, rgb(var(--c, 82 206 255) / 0.6), transparent);
+    opacity: var(--toy-light, 0);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.robot {
+    cursor: pointer;
+}
+/* Where he moves, src/scripts/robot-drawing.js draws all of him on one canvas */
+.drawn {
+    position: absolute;
+    z-index: 1;
+    max-width: none;
+    pointer-events: none;
+}
+.robot[data-drawn] > .robot-joint {
+    display: none;
+}
+.robot-part {
+    background-image: var(--sheet);
+}
+/* The fire in the glass of his screen. It stands at the lower left, clear of his eyes, and src/scripts/camp.js moves it with the flame */
+.robot-glass {
+    position: absolute;
+    overflow: clip;
+    mask-image: var(--sheet);
+    mix-blend-mode: screen;
+    pointer-events: none;
+}
+/* src/scripts/robot-drawing.js draws the flames from this picture of all twelve */
+.robot-flame {
+    display: none;
+}
+.robot-side {
+    opacity: 0;
+}
+/* In its place in the painting, see art-source/scene/stick/stick.json */
+.robot-stick {
+    position: absolute;
+    left: -37.71%;
+    top: 37.2%;
+    width: 55.53%;
+    height: auto;
+    max-width: none;
+    pointer-events: none;
+    /* His hand */
+    transform-origin: 97% 90%;
+}
+/* Every joint spans the whole painting. These are the bolts in the painting's own coordinates */
+.robot [data-joint="hop"] {
+    transform-origin: 50% 98%;
+}
+.robot-left-leg,
+.robot-right-leg {
+    transform-origin: 50% 77%;
+}
+.robot [data-joint="hips"] {
+    transform-origin: 49.8% 79%;
+}
+.robot [data-joint="chest"] {
+    transform-origin: 49% 77%;
+}
+.robot [data-joint="reach"] {
+    transform-origin: 29.7% 59%;
+}
+.robot [data-joint="elbow"] {
+    transform-origin: 28% 60%;
+}
+.robot [data-joint="grip"] {
+    transform-origin: 14.8% 55%;
+}
+.robot [data-joint="neck"] {
+    transform-origin: 50% 53%;
+}
+.robot [data-joint="head"] {
+    transform-origin: 49.8% 50%;
+}
+.robot [data-joint="mast"] {
+    transform-origin: 58% 17%;
+}
+.robot-antenna-star {
+    transform-origin: 47% 96%;
+}
+/* Seen from every side while it turns. src/scripts/robot.js chooses the picture */
+.robot-key {
+    position: absolute;
+    pointer-events: none;
+    background-image: var(--key);
+}
+.robot [data-joint="balance"] {
+    transform-origin: 68% 61.6%;
+}
+.robot [data-joint="wave"] {
+    transform-origin: 69% 62%;
+}
+.robot-right-claw {
+    transform-origin: 17% 23%;
+}

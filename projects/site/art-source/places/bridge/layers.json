@@ -1,0 +1,1673 @@
+{
+ "artboard": [
+  3840,
+  1600
+ ],
+ "bleed": 1060,
+ "background": "#070818",
+ "avifScale": 0.6,
+ "phone": {
+  "viewport": [
+   390,
+   844
+  ],
+  "source": [
+   550,
+   0,
+   1510,
+   1600
+  ],
+  "target": [
+   0,
+   156,
+   390,
+   413.24503
+  ],
+  "heading": [
+   195,
+   133
+  ],
+  "anchor": "center",
+  "headingLinesY": [
+   114,
+   151
+  ],
+  "backdrop": "#070818"
+ },
+ "parallax": {
+  "axis": "xy",
+  "min": -240,
+  "max": 240,
+  "minY": -130,
+  "maxY": 130,
+  "x": [
+   -240,
+   240
+  ],
+  "y": [
+   -130,
+   130
+  ],
+  "unit": "artboard px",
+  "rule": "x + travelX * depth, y + travelY * depth",
+  "clip": "viewport"
+ },
+ "light": {
+  "a": "lamp@a",
+  "b": "lamp@b",
+  "seconds": 8,
+  "curve": "cosine",
+  "opacity": [
+   "1-t",
+   "t"
+  ],
+  "color": "#ffa452",
+  "composite": "screen",
+  "webColor": "#ffa452",
+  "pendantColor": "#ff9952"
+ },
+ "reducedMotion": {
+  "travel": 0,
+  "t": 0,
+  "frame": 0
+ },
+ "layers": [
+  {
+   "name": "deep",
+   "file": "png/deep.png",
+   "avif": "web/deep.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.0,
+   "ground": "cavern",
+   "move": {
+    "x": [
+     -0.0,
+     0.0
+    ],
+    "y": [
+     -0.0,
+     0.0
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 34531,
+   "pixels": [
+    3576,
+    960
+   ],
+   "pngBytes": 5736789,
+   "small": "small/deep.avif",
+   "smallBytes": 8321,
+   "smallPixels": [
+    1788,
+    480
+   ]
+  },
+  {
+   "name": "ridge",
+   "file": "png/ridge.png",
+   "avif": "web/ridge.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.14,
+   "ground": "far wall",
+   "move": {
+    "x": [
+     -33.6,
+     33.6
+    ],
+    "y": [
+     -18.2,
+     18.2
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 80659,
+   "pixels": [
+    3576,
+    960
+   ],
+   "pngBytes": 2246742,
+   "small": "small/ridge.avif",
+   "smallBytes": 33349,
+   "smallPixels": [
+    1788,
+    480
+   ]
+  },
+  {
+   "name": "shafts",
+   "file": "png/shafts.png",
+   "avif": "web/shafts.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.14,
+   "ground": "crystal light and reflected water",
+   "move": {
+    "x": [
+     -33.6,
+     33.6
+    ],
+    "y": [
+     -18.2,
+     18.2
+    ]
+   },
+   "blend": "screen",
+   "opacity": 1,
+   "bytes": 10202,
+   "pixels": [
+    3576,
+    960
+   ],
+   "pngBytes": 331550,
+   "small": "small/shafts.avif",
+   "smallBytes": 5315,
+   "smallPixels": [
+    1788,
+    480
+   ]
+  },
+  {
+   "name": "landing",
+   "file": "png/landing.png",
+   "avif": "web/landing.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.25,
+   "ground": "far shelf",
+   "move": {
+    "x": [
+     -60.0,
+     60.0
+    ],
+    "y": [
+     -32.5,
+     32.5
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 56167,
+   "pixels": [
+    3576,
+    960
+   ],
+   "pngBytes": 1408414,
+   "small": "small/landing.avif",
+   "smallBytes": 20818,
+   "smallPixels": [
+    1788,
+    480
+   ]
+  },
+  {
+   "name": "falling",
+   "file": "png/falling.png",
+   "avif": "web/falling.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.32,
+   "ground": "mist",
+   "move": {
+    "x": [
+     -76.8,
+     76.8
+    ],
+    "y": [
+     -41.6,
+     41.6
+    ],
+    "driftX": 16,
+    "seconds": 16,
+    "curve": "sine"
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 18869,
+   "pixels": [
+    3576,
+    960
+   ],
+   "pngBytes": 684752,
+   "small": "small/falling.avif",
+   "smallBytes": 6762,
+   "smallPixels": [
+    1788,
+    480
+   ]
+  },
+  {
+   "name": "pool",
+   "file": "png/pool.png",
+   "avif": "web/pool.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.32,
+   "ground": "water",
+   "move": {
+    "x": [
+     -76.8,
+     76.8
+    ],
+    "y": [
+     -41.6,
+     41.6
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 11962,
+   "pixels": [
+    3576,
+    960
+   ],
+   "water": [
+    1130,
+    1470
+   ]
+  },
+  {
+   "name": "vault",
+   "file": "png/vault.png",
+   "avif": "web/vault.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.45,
+   "ground": "overhang",
+   "move": {
+    "x": [
+     -108.0,
+     108.0
+    ],
+    "y": [
+     -58.5,
+     58.5
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 86023,
+   "pixels": [
+    3576,
+    960
+   ],
+   "pngBytes": 1754879,
+   "small": "small/vault.avif",
+   "smallBytes": 31453,
+   "smallPixels": [
+    1788,
+    480
+   ]
+  },
+  {
+   "name": "island",
+   "file": "png/island.png",
+   "avif": "web/island.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.56,
+   "ground": "table court",
+   "move": {
+    "x": [
+     -134.4,
+     134.4
+    ],
+    "y": [
+     -72.8,
+     72.8
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 66238,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "bridge",
+   "file": "png/bridge.png",
+   "avif": "web/bridge.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.68,
+   "ground": "crossing",
+   "move": {
+    "x": [
+     -163.2,
+     163.2
+    ],
+    "y": [
+     -88.4,
+     88.4
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 89685,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "mist",
+   "file": "png/mist.png",
+   "avif": "web/mist.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.79,
+   "ground": "low mist",
+   "move": {
+    "x": [
+     -189.6,
+     189.6
+    ],
+    "y": [
+     -102.7,
+     102.7
+    ]
+   },
+   "blend": "screen",
+   "opacity": 1,
+   "bytes": 3033,
+   "pixels": [
+    3576,
+    960
+   ],
+   "pngBytes": 406777,
+   "small": "small/mist.avif",
+   "smallBytes": 2002,
+   "smallPixels": [
+    1788,
+    480
+   ]
+  },
+  {
+   "name": "lamp@a",
+   "file": "png/lamp@a.png",
+   "avif": "web/lamp@a.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.68,
+   "ground": "lantern light",
+   "move": {
+    "x": [
+     -163.2,
+     163.2
+    ],
+    "y": [
+     -88.4,
+     88.4
+    ]
+   },
+   "blend": "screen",
+   "opacity": 1,
+   "bytes": 5412,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "lamp@b",
+   "file": "png/lamp@b.png",
+   "avif": "web/lamp@b.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 0.68,
+   "ground": "lantern light",
+   "move": {
+    "x": [
+     -163.2,
+     163.2
+    ],
+    "y": [
+     -88.4,
+     88.4
+    ]
+   },
+   "blend": "screen",
+   "opacity": 0,
+   "bytes": 6439,
+   "pixels": [
+    3576,
+    960
+   ]
+  },
+  {
+   "name": "near",
+   "file": "png/near.png",
+   "avif": "web/near.avif",
+   "x": -1060,
+   "y": 0,
+   "w": 5960,
+   "h": 1600,
+   "box": [
+    -1060,
+    0,
+    5960,
+    1600
+   ],
+   "depth": 1.0,
+   "ground": "entrance",
+   "move": {
+    "x": [
+     -240.0,
+     240.0
+    ],
+    "y": [
+     -130.0,
+     130.0
+    ]
+   },
+   "blend": "normal",
+   "opacity": 1,
+   "bytes": 51536,
+   "pixels": [
+    3576,
+    960
+   ],
+   "pngBytes": 1452900,
+   "small": "small/near.avif",
+   "smallBytes": 21955,
+   "smallPixels": [
+    1788,
+    480
+   ]
+  }
+ ],
+ "loops": [
+  {
+   "name": "steam",
+   "file": "png/steam.png",
+   "avif": "web/steam.avif",
+   "x": 1020,
+   "y": 680,
+   "w": 480,
+   "h": 145,
+   "box": [
+    1020,
+    680,
+    480,
+    145
+   ],
+   "depth": 0.56,
+   "move": {
+    "x": [
+     -134.4,
+     134.4
+    ],
+    "y": [
+     -72.8,
+     72.8
+    ]
+   },
+   "ground": "table court",
+   "blend": "normal",
+   "opacity": 1,
+   "frames": 8,
+   "columns": 8,
+   "seconds": 5.6,
+   "curve": "linear",
+   "crossfade": true,
+   "after": "island",
+   "bytes": 14942,
+   "pixels": [
+    288,
+    87
+   ],
+   "pngBytes": 52104,
+   "small": "small/steam.avif",
+   "smallBytes": 4352,
+   "smallPixels": [
+    144,
+    44
+   ]
+  }
+ ],
+ "files": {
+  "desktop": "final.png",
+  "phone": "phone.png",
+  "proof": "checks.png",
+  "desktopWithHeading": "headline.png",
+  "phoneWithHeading": "phone-title.png",
+  "parts": "parts.png",
+  "closeups": "closeups.png",
+  "edge": "left-motion.png",
+  "table": "table-300.png",
+  "right": "right-300.png",
+  "footings": "post.png",
+  "middle": "middle-motion.png",
+  "nearAlone": "near-alone.png",
+  "corners": "footings.png",
+  "leftPillar": "pier-left.png",
+  "rightPillar": "pier-right.png",
+  "bright": "bright.png"
+ },
+ "avifBytes": 707779,
+ "parts": [
+  {
+   "name": "vine1",
+   "file": "png/vine1.png",
+   "avif": "web/vine1.avif",
+   "sheet": "vault",
+   "box": [
+    135,
+    835,
+    100,
+    305
+   ],
+   "x": 135,
+   "y": 835,
+   "w": 100,
+   "h": 305,
+   "pivot": [
+    175,
+    845
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "vault",
+   "order": 0,
+   "degrees": 3.5,
+   "seconds": 6.4,
+   "depth": 0.45,
+   "blend": "normal",
+   "bytes": 4286,
+   "pixels": [
+    60,
+    183
+   ],
+   "position": "front"
+  },
+  {
+   "name": "vine2",
+   "file": "png/vine2.png",
+   "avif": "web/vine2.avif",
+   "sheet": "vault",
+   "box": [
+    165,
+    795,
+    85,
+    145
+   ],
+   "x": 165,
+   "y": 795,
+   "w": 85,
+   "h": 145,
+   "pivot": [
+    220,
+    805
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "vault",
+   "order": 1,
+   "degrees": 4.2,
+   "seconds": 4.9,
+   "depth": 0.45,
+   "blend": "normal",
+   "bytes": 2077,
+   "pixels": [
+    51,
+    87
+   ],
+   "position": "front"
+  },
+  {
+   "name": "vine3",
+   "file": "png/vine3.png",
+   "avif": "web/vine3.avif",
+   "sheet": "vault",
+   "box": [
+    210,
+    755,
+    85,
+    295
+   ],
+   "x": 210,
+   "y": 755,
+   "w": 85,
+   "h": 295,
+   "pivot": [
+    265,
+    765
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "vault",
+   "order": 2,
+   "degrees": 3.8,
+   "seconds": 6.1,
+   "depth": 0.45,
+   "blend": "normal",
+   "bytes": 3914,
+   "pixels": [
+    51,
+    177
+   ],
+   "position": "front"
+  },
+  {
+   "name": "vine4",
+   "file": "png/vine4.png",
+   "avif": "web/vine4.avif",
+   "sheet": "vault",
+   "box": [
+    280,
+    715,
+    85,
+    165
+   ],
+   "x": 280,
+   "y": 715,
+   "w": 85,
+   "h": 165,
+   "pivot": [
+    310,
+    725
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "vault",
+   "order": 3,
+   "degrees": 4.0,
+   "seconds": 5.2,
+   "depth": 0.45,
+   "blend": "normal",
+   "bytes": 2415,
+   "pixels": [
+    51,
+    99
+   ],
+   "position": "front"
+  },
+  {
+   "name": "vine5",
+   "file": "png/vine5.png",
+   "avif": "web/vine5.avif",
+   "sheet": "vault",
+   "box": [
+    320,
+    675,
+    100,
+    270
+   ],
+   "x": 320,
+   "y": 675,
+   "w": 100,
+   "h": 270,
+   "pivot": [
+    355,
+    685
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "vault",
+   "order": 4,
+   "degrees": 3.4,
+   "seconds": 5.9,
+   "depth": 0.45,
+   "blend": "normal",
+   "bytes": 3957,
+   "pixels": [
+    60,
+    162
+   ],
+   "position": "front"
+  },
+  {
+   "name": "vine6",
+   "file": "png/vine6.png",
+   "avif": "web/vine6.avif",
+   "sheet": "vault",
+   "box": [
+    355,
+    635,
+    75,
+    195
+   ],
+   "x": 355,
+   "y": 635,
+   "w": 75,
+   "h": 195,
+   "pivot": [
+    400,
+    645
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "vault",
+   "order": 5,
+   "degrees": 4.6,
+   "seconds": 5.35,
+   "depth": 0.45,
+   "blend": "normal",
+   "bytes": 2630,
+   "pixels": [
+    45,
+    117
+   ],
+   "position": "front"
+  },
+  {
+   "name": "vine7",
+   "file": "png/vine7.png",
+   "avif": "web/vine7.avif",
+   "sheet": "vault",
+   "box": [
+    405,
+    595,
+    90,
+    235
+   ],
+   "x": 405,
+   "y": 595,
+   "w": 90,
+   "h": 235,
+   "pivot": [
+    445,
+    605
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "vault",
+   "order": 6,
+   "degrees": 4.1,
+   "seconds": 5.7,
+   "depth": 0.45,
+   "blend": "normal",
+   "bytes": 3405,
+   "pixels": [
+    54,
+    141
+   ],
+   "position": "front"
+  },
+  {
+   "name": "isle-tassel",
+   "file": "png/isle-tassel.png",
+   "avif": "web/isle-tassel.avif",
+   "sheet": "island",
+   "box": [
+    1715,
+    805,
+    40,
+    80
+   ],
+   "x": 1715,
+   "y": 805,
+   "w": 40,
+   "h": 80,
+   "pivot": [
+    1729.814,
+    815.407
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "island",
+   "order": 0,
+   "degrees": 5.0,
+   "seconds": 4.0,
+   "depth": 0.56,
+   "blend": "normal",
+   "bytes": 1001,
+   "pixels": [
+    24,
+    48
+   ],
+   "position": "front"
+  },
+  {
+   "name": "walk-tassel",
+   "file": "png/walk-tassel.png",
+   "avif": "web/walk-tassel.avif",
+   "sheet": "bridge",
+   "box": [
+    2175,
+    920,
+    45,
+    95
+   ],
+   "x": 2175,
+   "y": 920,
+   "w": 45,
+   "h": 95,
+   "pivot": [
+    2193.01,
+    932.009
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "bridge",
+   "order": 0,
+   "degrees": 4.7,
+   "seconds": 3.7,
+   "depth": 0.68,
+   "blend": "normal",
+   "bytes": 1212,
+   "pixels": [
+    27,
+    57
+   ],
+   "position": "front"
+  },
+  {
+   "name": "lip-tassel",
+   "file": "png/lip-tassel.png",
+   "avif": "web/lip-tassel.avif",
+   "sheet": "bridge",
+   "box": [
+    3565,
+    590,
+    50,
+    160
+   ],
+   "x": 3565,
+   "y": 590,
+   "w": 50,
+   "h": 160,
+   "pivot": [
+    3584.007,
+    597.447
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "bridge",
+   "order": 1,
+   "degrees": 4.1,
+   "seconds": 4.7,
+   "depth": 0.68,
+   "blend": "normal",
+   "bytes": 2161,
+   "pixels": [
+    30,
+    96
+   ],
+   "pngBytes": 6161,
+   "position": "front",
+   "small": "small/lip-tassel.avif",
+   "smallBytes": 1192,
+   "smallPixels": [
+    15,
+    48
+   ]
+  },
+  {
+   "name": "pendant@a",
+   "file": "png/pendant@a.png",
+   "avif": "web/pendant@a.avif",
+   "sheet": "lamp@a",
+   "box": [
+    -275,
+    195,
+    770,
+    700
+   ],
+   "x": -275,
+   "y": 195,
+   "w": 770,
+   "h": 700,
+   "pivot": [
+    65,
+    0
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "lamp@a",
+   "order": 0,
+   "degrees": 2.85,
+   "seconds": 7.6,
+   "depth": 1,
+   "blend": "screen",
+   "follow": "pendant",
+   "travelSheet": "near",
+   "opacityFrom": "lamp@a",
+   "bytes": 12014,
+   "pixels": [
+    462,
+    420
+   ],
+   "pngBytes": 50726,
+   "position": "front",
+   "phase": "a",
+   "small": "small/pendant@a.avif",
+   "smallBytes": 4754,
+   "smallPixels": [
+    231,
+    210
+   ]
+  },
+  {
+   "name": "pendant@b",
+   "file": "png/pendant@b.png",
+   "avif": "web/pendant@b.avif",
+   "sheet": "lamp@b",
+   "box": [
+    -275,
+    195,
+    770,
+    700
+   ],
+   "x": -275,
+   "y": 195,
+   "w": 770,
+   "h": 700,
+   "pivot": [
+    65,
+    0
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "lamp@b",
+   "order": 0,
+   "degrees": 2.85,
+   "seconds": 7.6,
+   "depth": 1,
+   "blend": "screen",
+   "follow": "pendant",
+   "travelSheet": "near",
+   "opacityFrom": "lamp@b",
+   "bytes": 14785,
+   "pixels": [
+    462,
+    420
+   ],
+   "pngBytes": 60627,
+   "position": "front",
+   "phase": "b",
+   "small": "small/pendant@b.avif",
+   "smallBytes": 5707,
+   "smallPixels": [
+    231,
+    210
+   ]
+  },
+  {
+   "name": "pendant",
+   "file": "png/pendant.png",
+   "avif": "web/pendant.avif",
+   "sheet": "near",
+   "box": [
+    -250,
+    -10,
+    695,
+    950
+   ],
+   "x": -250,
+   "y": -10,
+   "w": 695,
+   "h": 950,
+   "pivot": [
+    65,
+    0
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "near",
+   "order": 0,
+   "degrees": 2.85,
+   "seconds": 7.6,
+   "depth": 1,
+   "blend": "normal",
+   "bytes": 18150,
+   "pixels": [
+    417,
+    570
+   ],
+   "pngBytes": 343649,
+   "position": "front",
+   "small": "small/pendant.avif",
+   "smallBytes": 6316,
+   "smallPixels": [
+    208,
+    285
+   ]
+  },
+  {
+   "name": "pendant-tassel",
+   "file": "png/pendant-tassel.png",
+   "avif": "web/pendant-tassel.avif",
+   "sheet": "near",
+   "box": [
+    140,
+    880,
+    225,
+    480
+   ],
+   "x": 140,
+   "y": 880,
+   "w": 225,
+   "h": 480,
+   "pivot": [
+    164.499,
+    904.852
+   ],
+   "kind": "hang",
+   "hang": true,
+   "placement": "front",
+   "behind": false,
+   "after": "pendant",
+   "order": 1,
+   "degrees": 5.3,
+   "seconds": 3.4,
+   "depth": 1,
+   "blend": "normal",
+   "parent": "pendant",
+   "bytes": 7293,
+   "pixels": [
+    135,
+    288
+   ],
+   "pngBytes": 61600,
+   "position": "front",
+   "small": "small/pendant-tassel.avif",
+   "smallBytes": 3125,
+   "smallPixels": [
+    68,
+    144
+   ]
+  },
+  {
+   "name": "landing-lamp@a",
+   "file": "png/landing-lamp@a.png",
+   "avif": "web/landing-lamp@a.avif",
+   "sheet": "landing",
+   "box": [
+    2700,
+    300,
+    660,
+    430
+   ],
+   "x": 2700,
+   "y": 300,
+   "w": 660,
+   "h": 430,
+   "pivot": null,
+   "kind": "fixed",
+   "hang": false,
+   "placement": "front",
+   "behind": false,
+   "after": "landing",
+   "order": 10,
+   "degrees": 0,
+   "seconds": 0,
+   "depth": 0.25,
+   "blend": "screen",
+   "opacity": 1,
+   "follow": "landing",
+   "opacityFrom": "lamp@a",
+   "phase": "a",
+   "position": "front",
+   "bytes": 2317,
+   "pixels": [
+    396,
+    258
+   ]
+  },
+  {
+   "name": "island-lamp@a",
+   "file": "png/island-lamp@a.png",
+   "avif": "web/island-lamp@a.avif",
+   "sheet": "island",
+   "box": [
+    620,
+    620,
+    1280,
+    440
+   ],
+   "x": 620,
+   "y": 620,
+   "w": 1280,
+   "h": 440,
+   "pivot": null,
+   "kind": "fixed",
+   "hang": false,
+   "placement": "front",
+   "behind": false,
+   "after": "steam",
+   "order": 10,
+   "degrees": 0,
+   "seconds": 0,
+   "depth": 0.56,
+   "blend": "screen",
+   "opacity": 1,
+   "follow": "island",
+   "opacityFrom": "lamp@a",
+   "phase": "a",
+   "position": "front",
+   "bytes": 4087,
+   "pixels": [
+    768,
+    264
+   ]
+  },
+  {
+   "name": "landing-lamp@b",
+   "file": "png/landing-lamp@b.png",
+   "avif": "web/landing-lamp@b.avif",
+   "sheet": "landing",
+   "box": [
+    2700,
+    300,
+    660,
+    430
+   ],
+   "x": 2700,
+   "y": 300,
+   "w": 660,
+   "h": 430,
+   "pivot": null,
+   "kind": "fixed",
+   "hang": false,
+   "placement": "front",
+   "behind": false,
+   "after": "landing",
+   "order": 11,
+   "degrees": 0,
+   "seconds": 0,
+   "depth": 0.25,
+   "blend": "screen",
+   "opacity": 0,
+   "follow": "landing",
+   "opacityFrom": "lamp@b",
+   "phase": "b",
+   "position": "front",
+   "bytes": 2706,
+   "pixels": [
+    396,
+    258
+   ]
+  },
+  {
+   "name": "island-lamp@b",
+   "file": "png/island-lamp@b.png",
+   "avif": "web/island-lamp@b.avif",
+   "sheet": "island",
+   "box": [
+    620,
+    620,
+    1280,
+    440
+   ],
+   "x": 620,
+   "y": 620,
+   "w": 1280,
+   "h": 440,
+   "pivot": null,
+   "kind": "fixed",
+   "hang": false,
+   "placement": "front",
+   "behind": false,
+   "after": "steam",
+   "order": 11,
+   "degrees": 0,
+   "seconds": 0,
+   "depth": 0.56,
+   "blend": "screen",
+   "opacity": 0,
+   "follow": "island",
+   "opacityFrom": "lamp@b",
+   "phase": "b",
+   "position": "front",
+   "bytes": 4961,
+   "pixels": [
+    768,
+    264
+   ]
+  }
+ ],
+ "partSpace": {
+  "origin": "artboard",
+  "pivot": "absolute",
+  "degrees": "symmetric",
+  "seconds": "full cycle",
+  "transform": "Use part depth for travel. Rotate in artboard space, then apply parent rotation if present, then translate once. A follower takes its angle from follow.",
+  "order": "after sheet in ascending order",
+  "opacity": "The two screen cutouts use the same phase weights as their matching lamp sheets",
+  "rest": {
+   "light": "a",
+   "steam": 0,
+   "mistX": -16,
+   "travel": [
+    0,
+    0
+   ],
+   "degrees": 0
+  }
+ },
+ "still": {
+  "mode": "rest",
+  "useParts": true,
+  "avifBytes": 635517,
+  "avif": {}
+ },
+ "partsBytes": 81809,
+ "drawOrder": [
+  "deep",
+  "ridge",
+  "shafts",
+  "landing",
+  "landing-lamp@a",
+  "landing-lamp@b",
+  "falling",
+  "pool",
+  "vault",
+  "vine1",
+  "vine2",
+  "vine3",
+  "vine4",
+  "vine5",
+  "vine6",
+  "vine7",
+  "island",
+  "isle-tassel",
+  "steam",
+  "island-lamp@a",
+  "island-lamp@b",
+  "bridge",
+  "walk-tassel",
+  "lip-tassel",
+  "mist",
+  "lamp@a",
+  "pendant@a",
+  "lamp@b",
+  "pendant@b",
+  "near",
+  "pendant",
+  "pendant-tassel"
+ ],
+ "smallAvifScale": 0.3,
+ "smallAvifBytes": 265188,
+ "solids": {
+  "night": "#070818",
+  "endY": "floor(1590 - 130 * depth)",
+  "travelX": 240,
+  "travelY": 130,
+  "rule": "Darken pigment without reducing material coverage"
+ },
+ "small": {
+  "use": "phones and narrow screens: same pictures, cut to what is visible there",
+  "layers": [
+   {
+    "file": "small/deep.avif",
+    "of": "web/deep.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/ridge.avif",
+    "of": "web/ridge.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/shafts.avif",
+    "of": "web/shafts.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/landing.avif",
+    "of": "web/landing.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/falling.avif",
+    "of": "web/falling.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/pool.avif",
+    "of": "web/pool.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/vault.avif",
+    "of": "web/vault.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/mist.avif",
+    "of": "web/mist.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/near.avif",
+    "of": "web/near.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/steam.avif",
+    "of": "web/steam.avif",
+    "x": 1020,
+    "y": 680,
+    "w": 480,
+    "h": 145
+   },
+   {
+    "file": "small/pendant@a.avif",
+    "of": "web/pendant@a.avif",
+    "x": 200.0,
+    "y": 195,
+    "w": 295.0,
+    "h": 700
+   },
+   {
+    "file": "small/pendant@b.avif",
+    "of": "web/pendant@b.avif",
+    "x": 200.0,
+    "y": 195,
+    "w": 295.0,
+    "h": 700
+   },
+   {
+    "file": "small/pendant.avif",
+    "of": "web/pendant.avif",
+    "x": 200.0,
+    "y": -10,
+    "w": 245.0,
+    "h": 950
+   },
+   {
+    "file": "small/pendant-tassel.avif",
+    "of": "web/pendant-tassel.avif",
+    "x": 200.0,
+    "y": 880,
+    "w": 165.0,
+    "h": 480
+   },
+   {
+    "file": "small/bridge.avif",
+    "of": "web/bridge.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/island.avif",
+    "of": "web/island.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/walk-tassel.avif",
+    "of": "web/walk-tassel.avif",
+    "x": 2175.0,
+    "y": 920,
+    "w": 45.0,
+    "h": 95
+   },
+   {
+    "file": "small/isle-tassel.avif",
+    "of": "web/isle-tassel.avif",
+    "x": 1715.0,
+    "y": 805,
+    "w": 40.0,
+    "h": 80
+   },
+   {
+    "file": "small/vine1.avif",
+    "of": "web/vine1.avif",
+    "x": 200.0,
+    "y": 835,
+    "w": 35.0,
+    "h": 305
+   },
+   {
+    "file": "small/vine2.avif",
+    "of": "web/vine2.avif",
+    "x": 200.0,
+    "y": 795,
+    "w": 50.0,
+    "h": 145
+   },
+   {
+    "file": "small/vine3.avif",
+    "of": "web/vine3.avif",
+    "x": 210.0,
+    "y": 755,
+    "w": 85.0,
+    "h": 295
+   },
+   {
+    "file": "small/vine4.avif",
+    "of": "web/vine4.avif",
+    "x": 280.0,
+    "y": 715,
+    "w": 85.0,
+    "h": 165
+   },
+   {
+    "file": "small/vine5.avif",
+    "of": "web/vine5.avif",
+    "x": 320.0,
+    "y": 675,
+    "w": 100.0,
+    "h": 270
+   },
+   {
+    "file": "small/vine6.avif",
+    "of": "web/vine6.avif",
+    "x": 355.0,
+    "y": 635,
+    "w": 75.0,
+    "h": 195
+   },
+   {
+    "file": "small/vine7.avif",
+    "of": "web/vine7.avif",
+    "x": 405.0,
+    "y": 595,
+    "w": 90.0,
+    "h": 235
+   },
+   {
+    "file": "small/lamp@a.avif",
+    "of": "web/lamp@a.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/island-lamp@a.avif",
+    "of": "web/island-lamp@a.avif",
+    "x": 620.0,
+    "y": 620,
+    "w": 1280.0,
+    "h": 440
+   },
+   {
+    "file": "small/lamp@b.avif",
+    "of": "web/lamp@b.avif",
+    "x": 200.0,
+    "y": 0,
+    "w": 2220.0,
+    "h": 1600
+   },
+   {
+    "file": "small/island-lamp@b.avif",
+    "of": "web/island-lamp@b.avif",
+    "x": 620.0,
+    "y": 620,
+    "w": 1280.0,
+    "h": 440
+   }
+  ]
+ },
+ "changed": [
+  "bridge",
+  "island",
+  "walk-tassel",
+  "isle-tassel",
+  "vine1",
+  "vine2",
+  "vine3",
+  "vine4",
+  "vine5",
+  "vine6",
+  "vine7",
+  "lamp@a",
+  "landing-lamp@a",
+  "island-lamp@a",
+  "lamp@b",
+  "landing-lamp@b",
+  "island-lamp@b"
+ ]
+}

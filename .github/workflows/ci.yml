@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  site:
+    name: Formatting, build and tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
+        with:
+          working-directory: projects
+          install: true
+          require-lockfile: true
+          cache: true
+      - name: Check formatting, build the site and test it
+        working-directory: projects
+        run: pnpm run check
+      - name: Install the browser
+        working-directory: projects/site
+        run: pnpm exec playwright install --with-deps --only-shell chromium
+      - name: Test the pages in a browser, phones first
+        working-directory: projects/site
+        run: pnpm run test:browser

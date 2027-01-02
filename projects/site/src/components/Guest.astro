@@ -1,0 +1,10 @@
+---
+// Who stands for a project: its own figure, or one of the painted objects
+import Conductor from "./Conductor.astro"
+import Robot from "./Robot.astro"
+import Toy from "./Toy.astro"
+
+const { who } = Astro.props
+---
+
+{who === "conductor" ? <Conductor watch="0.75 0.1" /> : who === "robot" ? <Robot /> : <Toy of={who} />}

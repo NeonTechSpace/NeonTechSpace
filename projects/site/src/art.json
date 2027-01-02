@@ -1,0 +1,292 @@
+{
+    "campfire": {
+        "ratio": 1.0763,
+        "parts": [
+            {
+                "part": "ground",
+                "src": "/art/campfire/ground.avif",
+                "width": 706,
+                "height": 253,
+                "left": 0,
+                "top": 59.23,
+                "wide": 93.51,
+                "high": 35.994
+            },
+            {
+                "part": "flame-outer",
+                "src": "/art/campfire/flame-outer.avif",
+                "width": 446,
+                "height": 578,
+                "left": 15.497,
+                "top": 0,
+                "wide": 59.007,
+                "high": 82.324
+            },
+            {
+                "part": "flame-middle",
+                "src": "/art/campfire/flame-middle.avif",
+                "width": 312,
+                "height": 406,
+                "left": 24.503,
+                "top": 23.592,
+                "wide": 41.325,
+                "high": 57.876
+            },
+            {
+                "part": "flame-inner",
+                "src": "/art/campfire/flame-inner.avif",
+                "width": 166,
+                "height": 241,
+                "left": 34.172,
+                "top": 46.472,
+                "wide": 21.987,
+                "high": 34.284
+            },
+            {
+                "part": "logs",
+                "src": "/art/campfire/logs.avif",
+                "width": 531,
+                "height": 197,
+                "left": 11.656,
+                "top": 62.295,
+                "wide": 70.331,
+                "high": 28.083
+            },
+            {
+                "part": "stones-front",
+                "src": "/art/campfire/stones-front.avif",
+                "width": 653,
+                "height": 171,
+                "left": 5.629,
+                "top": 75.624,
+                "wide": 86.49,
+                "high": 24.376
+            },
+            {
+                "part": "marshmallows",
+                "src": "/art/campfire/marshmallows.avif",
+                "width": 278,
+                "height": 232,
+                "left": 63.245,
+                "top": 10.406,
+                "wide": 36.755,
+                "high": 33.072
+            }
+        ]
+    },
+    "robot": {
+        "ratio": 0.9111,
+        "key": {
+            "columns": 8,
+            "rows": 6,
+            "left": 78.598,
+            "top": 22.611,
+            "wide": 27.073,
+            "high": 24.667
+        },
+        "parts": [
+            {
+                "part": "left-foot",
+                "left": 16.098,
+                "top": 80.278,
+                "wide": 32.073,
+                "high": 16.056,
+                "size": "314.05% 877.444%",
+                "place": "54.633% 79.304%"
+            },
+            {
+                "part": "left-leg",
+                "left": 29.207,
+                "top": 76.889,
+                "wide": 13.78,
+                "high": 6.778,
+                "size": "730.769% 2083.929%",
+                "place": "66.768% 98.29%"
+            },
+            {
+                "part": "right-foot",
+                "left": 48.78,
+                "top": 82.278,
+                "wide": 29.39,
+                "high": 17.722,
+                "size": "342.342% 793.878%",
+                "place": "88.29% 58.529%"
+            },
+            {
+                "part": "right-leg",
+                "left": 58.049,
+                "top": 78,
+                "wide": 12.317,
+                "high": 8,
+                "size": "817.204% 1768.182%",
+                "place": "41.379% 99.183%"
+            },
+            {
+                "part": "left-shoulder",
+                "left": 24.573,
+                "top": 53.167,
+                "wide": 10.488,
+                "high": 11.556,
+                "size": "962.025% 1215.625%",
+                "place": "60.94% 90.383%"
+            },
+            {
+                "part": "left-claw",
+                "left": 0,
+                "top": 41.944,
+                "wide": 18.11,
+                "high": 17.889,
+                "size": "554.745% 788.514%",
+                "place": "53.612% 58.587%"
+            },
+            {
+                "part": "left-forearm",
+                "left": 9.207,
+                "top": 52.111,
+                "wide": 18.049,
+                "high": 17,
+                "size": "558.824% 827.66%",
+                "place": "22.917% 79.922%"
+            },
+            {
+                "part": "body",
+                "left": 25.061,
+                "top": 50.111,
+                "wide": 48.598,
+                "high": 31.444,
+                "size": "207.084% 448.846%",
+                "place": "0% 36.714%"
+            },
+            {
+                "part": "medallion",
+                "left": 35.488,
+                "top": 58.667,
+                "wide": 15.732,
+                "high": 14.444,
+                "size": "638.655% 972.5%",
+                "place": "0% 92.455%"
+            },
+            {
+                "part": "chest-shade",
+                "left": 24.756,
+                "top": 70,
+                "wide": 36.037,
+                "high": 9,
+                "size": "279.412% 1556%",
+                "place": "0% 100%"
+            },
+            {
+                "part": "neck",
+                "left": 40.244,
+                "top": 48.944,
+                "wide": 19.085,
+                "high": 5.056,
+                "size": "527.778% 2778.571%",
+                "place": "88.636% 97.067%"
+            },
+            {
+                "part": "head",
+                "left": 16.829,
+                "top": 12.944,
+                "wide": 66.951,
+                "high": 39.778,
+                "size": "150.495% 354.711%",
+                "place": "0% 0%"
+            },
+            {
+                "part": "face",
+                "left": 22.317,
+                "top": 20.556,
+                "wide": 43.659,
+                "high": 26.5,
+                "size": "231.003% 532.877%",
+                "place": "86.079% 35.127%"
+            },
+            {
+                "part": "screen",
+                "left": 22.317,
+                "top": 20.556,
+                "wide": 43.72,
+                "high": 26.5,
+                "size": "230.303% 532.877%",
+                "place": "0% 62.975%"
+            },
+            {
+                "part": "left-eye",
+                "left": 28.659,
+                "top": 26.944,
+                "wide": 8.415,
+                "high": 10.778,
+                "size": "1206.349% 1311.236%",
+                "place": "86.801% 89.796%"
+            },
+            {
+                "part": "right-eye",
+                "left": 49.451,
+                "top": 29.944,
+                "wide": 9.085,
+                "high": 11.667,
+                "size": "1101.449% 1203.093%",
+                "place": "49.493% 90.467%"
+            },
+            {
+                "part": "antenna",
+                "left": 54.512,
+                "top": 10.611,
+                "wide": 8.11,
+                "high": 7.056,
+                "size": "1245.902% 2012.069%",
+                "place": "53.362% 98.467%"
+            },
+            {
+                "part": "antenna-star",
+                "left": 53.232,
+                "top": 0,
+                "wide": 13.659,
+                "high": 11.611,
+                "size": "737.864% 1215.625%",
+                "place": "75.799% 90.383%"
+            },
+            {
+                "part": "axle",
+                "left": 72.622,
+                "top": 29.444,
+                "wide": 14.878,
+                "high": 12.444,
+                "size": "678.571% 1133.01%",
+                "place": "34.877% 90.977%"
+            },
+            {
+                "part": "right-shoulder",
+                "left": 61.402,
+                "top": 55.5,
+                "wide": 13.171,
+                "high": 12.611,
+                "size": "767.677% 1122.115%",
+                "place": "18.608% 91.063%"
+            },
+            {
+                "part": "right-claw",
+                "left": 79.39,
+                "top": 64.611,
+                "wide": 18.476,
+                "high": 17.444,
+                "size": "546.763% 810.417%",
+                "place": "0% 80.156%"
+            },
+            {
+                "part": "right-forearm",
+                "left": 69.695,
+                "top": 58.667,
+                "wide": 18.537,
+                "high": 16.111,
+                "size": "542.857% 877.444%",
+                "place": "85.323% 79.304%"
+            }
+        ]
+    },
+    "stick": {
+        "width": 427,
+        "height": 170
+    }
+}
